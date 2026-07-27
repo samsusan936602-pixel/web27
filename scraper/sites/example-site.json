@@ -1,0 +1,27 @@
+{
+  "name": "example-supplier",
+  "delay": 1.2,
+  "js_render": false,
+  "selectors": {
+    "product_link": ".product-card a.product-link, a.product-item-link",
+    "title": "h1.page-title, h1.product-title",
+    "price": ".price-box .price, .product-price",
+    "sku": ".sku .value, [itemprop='sku']",
+    "description": ".product-description, #product-description",
+    "image": ".product-gallery img, .gallery img",
+    "variant_group": ".product-options .field, .variant-group",
+    "variant_name": "label, .variant-name",
+    "variant_option": "select option:not([value='']), .swatch-option",
+    "spec_row": ".additional-attributes tr, .specs tr",
+    "spec_key": "th, .spec-key",
+    "spec_value": "td, .spec-value"
+  },
+  "categories": [
+    { "name": "molds", "url": "https://example-supplier.com/soap-molds?page={page}", "max": 25 },
+    { "name": "cutting", "url": "https://example-supplier.com/soap-cutters?page={page}", "max": 25 },
+    { "name": "mixing", "url": "https://example-supplier.com/mixing-tools?page={page}", "max": 25 },
+    { "name": "packaging", "url": "https://example-supplier.com/soap-packaging?page={page}", "max": 25 },
+    { "name": "kits", "url": "https://example-supplier.com/starter-kits?page={page}", "max": 20 },
+    { "name": "business", "url": "https://example-supplier.com/business-supplies?page={page}", "max": 20 }
+  ]
+}

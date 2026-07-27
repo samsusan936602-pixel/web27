@@ -1,0 +1,112 @@
+{
+  "delay": 0.5,
+  "sources": [
+    {
+      "name": "Elysian Acres Soap",
+      "type": "shopify",
+      "baseUrl": "https://elysianacressoap.com",
+      "productHandles": [
+        "soapmaking-tools-round-soap-beveler",
+        "2-in-1-beveling-set"
+      ],
+      "categoryOverrides": {
+        "8007139197180": "cutting"
+      }
+    },
+    {
+      "name": "Soap & More",
+      "type": "shopify",
+      "baseUrl": "https://soapandmore.ca",
+      "productHandles": [
+        "mini-measuring-cups-3-pack",
+        "wisk"
+      ]
+    },
+    {
+      "name": "Nurture Handmade",
+      "type": "shopify",
+      "baseUrl": "https://nurturehandmade.com",
+      "productHandles": [
+        "4-way-measuring-spoon"
+      ]
+    },
+    {
+      "name": "Nutley's Kitchen Gardens",
+      "type": "shopify",
+      "baseUrl": "https://nutleyskitchengardens.co.uk",
+      "productHandles": [
+        "nutleys-flat-pack-kraft-soap-box"
+      ]
+    },
+    {
+      "name": "Bulk Apothecary",
+      "type": "generic",
+      "baseUrl": "https://www.bulkapothecary.com",
+      "productUrls": [
+        "https://www.bulkapothecary.com/shrink-wrap-flat-bags-4-inch-x-6-inch/",
+        "https://www.bulkapothecary.com/burlap-bags/",
+        "https://www.bulkapothecary.com/shrink-wrap-flat-bags-6-inch-x-6-inch/",
+        "https://www.bulkapothecary.com/kraft-brown-soap-boxes-with-oval-window/",
+        "https://www.bulkapothecary.com/premium-crystal-clear-cello-bags-4-75-inch-x-6-75inch/",
+        "https://www.bulkapothecary.com/kraft-brown-soap-boxes-with-no-window/",
+        "https://www.bulkapothecary.com/organza-bags/",
+        "https://www.bulkapothecary.com/kraft-brown-soap-boxes-with-rectangle-window/",
+        "https://www.bulkapothecary.com/shrink-wrap-flat-bags-6-inch-x-11-inch/",
+        "https://www.bulkapothecary.com/white-soap-boxes-with-rectangle-window/",
+        "https://www.bulkapothecary.com/white-soap-boxes-with-oval-window/",
+        "https://www.bulkapothecary.com/white-soap-boxes/",
+        "https://www.bulkapothecary.com/muslin-drawstring-bags-4-inch-x-6-inch/"
+      ]
+    },
+    {
+      "name": "Bramble Berry",
+      "type": "generic",
+      "baseUrl": "https://www.brambleberry.com",
+      "productUrls": [
+        "https://www.brambleberry.com/shop-by-product/packaging/boxes/soap-box---sleeve-and-tray/V000767.html",
+        "https://www.brambleberry.com/shop-by-product/packaging/shrink-wrap-soap-bands---large/V000699.html",
+        "https://www.brambleberry.com/shop-by-product/packaging/shrink-wrap-soap-bands---medium/V000702.html"
+      ]
+    },
+    {
+      "name": "EcoRoots",
+      "type": "shopify",
+      "baseUrl": "https://ecoroots.us",
+      "productHandles": [
+        "soap-saver-bag"
+      ]
+    },
+    {
+      "name": "EarthHero",
+      "type": "shopify",
+      "baseUrl": "https://earthhero.com",
+      "productHandles": [
+        "soap-saver-bag"
+      ]
+    },
+    {
+      "name": "Bamboo Switch",
+      "type": "shopify",
+      "baseUrl": "https://www.bambooswitch.com",
+      "productHandles": [
+        "sisal-soap-bag"
+      ]
+    },
+    {
+      "name": "Green Gaia Essentials",
+      "type": "shopify",
+      "baseUrl": "https://www.greengaiaessentials.com",
+      "productHandles": [
+        "sisal-soap-saver-bag"
+      ]
+    },
+    {
+      "name": "Be Green Bath and Body",
+      "type": "shopify",
+      "baseUrl": "https://begreenbathandbody.com",
+      "productHandles": [
+        "drawstring-bar-soap-bag"
+      ]
+    }
+  ]
+}

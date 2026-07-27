@@ -1,0 +1,48 @@
+[
+  {
+    "id": 301,
+    "name": "Loaf Soap Cutter",
+    "slug": "loaf-soap-cutter",
+    "permalink": "https://fixture-woo.example/product/loaf-soap-cutter/",
+    "sku": "CUT-301",
+    "short_description": "<p>Multi-bar cutter for soap loaves.</p>",
+    "description": "<p>Stainless steel cutting wires on an HDPE base. 17 x 15 inches.</p>",
+    "type": "simple",
+    "prices": {
+      "price": "29800",
+      "regular_price": "32500",
+      "sale_price": "29800",
+      "currency_code": "USD",
+      "currency_minor_unit": 2
+    },
+    "images": [
+      {
+        "src": "https://cdn.fixture.example/loaf-cutter.jpg",
+        "thumbnail": "https://cdn.fixture.example/loaf-cutter-300x300.jpg"
+      }
+    ],
+    "attributes": [
+      {
+        "id": 1,
+        "name": "Spacing",
+        "has_variations": false,
+        "terms": [
+          {
+            "id": 11,
+            "name": "1 inch",
+            "slug": "1-inch"
+          }
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "id": 4,
+        "name": "Soap Cutters",
+        "slug": "soap-cutters"
+      }
+    ],
+    "is_purchasable": true,
+    "is_in_stock": true
+  }
+]

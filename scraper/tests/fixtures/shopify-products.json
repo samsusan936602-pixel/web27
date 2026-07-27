@@ -1,0 +1,50 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "title": "Rectangle Silicone Soap Mold",
+      "handle": "rectangle-mold",
+      "body_html": "<p>Food-grade silicone mold. Measures 8 x 3 x 2.5 inches.</p>",
+      "product_type": "Molds",
+      "tags": ["soap", "silicone"],
+      "options": [
+        {
+          "name": "Amount",
+          "position": 1,
+          "values": ["1 pc", "5 pc"]
+        }
+      ],
+      "variants": [
+        {
+          "id": 201,
+          "title": "1 pc",
+          "option1": "1 pc",
+          "option2": null,
+          "option3": null,
+          "sku": "RECT-1",
+          "price": "12.50",
+          "compare_at_price": "15.00",
+          "available": true
+        },
+        {
+          "id": 202,
+          "title": "5 pc",
+          "option1": "5 pc",
+          "option2": null,
+          "option3": null,
+          "sku": "RECT-5",
+          "price": "55.00",
+          "compare_at_price": null,
+          "available": true
+        }
+      ],
+      "images": [
+        {
+          "src": "https://cdn.fixture.example/rectangle-mold.jpg",
+          "width": 1600,
+          "height": 1600
+        }
+      ]
+    }
+  ]
+}

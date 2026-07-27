@@ -1,0 +1,267 @@
+{
+  "delay": 0.6,
+  "shortlistExtraPerCategory": 30,
+  "denyProductIds": [
+    "SoapEquipment:983",
+    "SoapEquipment:5003",
+    "Wholesale Supplies Plus:7975151108130",
+    "Wholesale Supplies Plus:7975151796258",
+    "Wholesale Supplies Plus:7975124664354",
+    "Wholesale Supplies Plus:7975305248802",
+    "Wholesale Supplies Plus:7975179157538",
+    "Wholesale Supplies Plus:7975284670498",
+    "Wholesale Supplies Plus:7975076855842",
+    "Wholesale Supplies Plus:7975131742242",
+    "Wholesale Supplies Plus:7975142555682",
+    "Wholesale Supplies Plus:7975171948578",
+    "Wholesale Supplies Plus:7975287881762",
+    "Wholesale Supplies Plus:7975324483618",
+    "Wholesale Supplies Plus:7975332053026",
+    "Wholesale Supplies Plus:7975159070754",
+    "Wholesale Supplies Plus:7975315144738",
+    "Wholesale Supplies Plus:7975019479074",
+    "Wholesale Supplies Plus:7975067877410",
+    "Wholesale Supplies Plus:7975164444706",
+    "Wholesale Supplies Plus:7975164674082",
+    "Wholesale Supplies Plus:7975177027618",
+    "Wholesale Supplies Plus:7975177551906",
+    "Wholesale Supplies Plus:7975240925218",
+    "Wholesale Supplies Plus:7975246757922",
+    "Wholesale Supplies Plus:7975266517026",
+    "Wholesale Supplies Plus:7975273627682",
+    "Wholesale Supplies Plus:7975320027170",
+    "Wholesale Supplies Plus:7975406043170",
+    "Wholesale Supplies Plus:7975028752418",
+    "Winston & Walter:6226423382167",
+    "Wholesale Supplies Plus:7975269466146",
+    "Wholesale Supplies Plus:7975293255714",
+    "Voyageur Soap & Candle:7453431496773",
+    "Bamboo Switch:4438800629865",
+    "Voyageur Soap & Candle:6873789562949",
+    "Voyageur Soap & Candle:7964212625477"
+  ],
+  "denySourceCategories": [],
+  "categoryOverrides": {
+    "Elysian Acres Soap:8007139197180": "cutting"
+  },
+  "sources": [
+    {
+      "name": "Wholesale Supplies Plus",
+      "type": "shopify",
+      "baseUrl": "https://www.wholesalesuppliesplus.com",
+      "collections": [
+        "soap-molds",
+        "equipment",
+        "equipment-tools",
+        "soap-packaging",
+        "bags-boxes",
+        "soap-making-tools"
+      ],
+      "productHandles": [
+        "non-contact-infrared-thermometer",
+        "candle-making-thermometer",
+        "scale-digital-display-professional",
+        "mix-pour-funnel-pitcher",
+        "mix-pour-pitcher-3-liter",
+        "scoop-1-2-ounce-white",
+        "15-cc-scoops",
+        "muslin-drawstring-bags-traditional-4-x-6",
+        "muslin-drawstring-bags-large-5-x-7",
+        "muslin-bags-3x4",
+        "muslin-drawstring-bags-3-x-5",
+        "soap-box-oval-window-kraft-color",
+        "soap-box-square-with-round-window-kraft-color",
+        "soap-box-square-with-no-window-kraft-color",
+        "shrink-wrap-bands-102-x-102-soap-band"
+      ]
+    },
+    {
+      "name": "Nurture Handmade",
+      "type": "shopify",
+      "baseUrl": "https://nurturehandmade.com",
+      "collections": [
+        "premium-molds",
+        "silicone-molds",
+        "soap-cutters",
+        "soap-making-tools",
+        "soap-molds-and-liners",
+        "wood-molds"
+      ],
+      "categoryOverrides": {
+        "6331768582": "kits",
+        "6331905862": "kits",
+        "6332648966": "kits",
+        "7612234629367": "kits",
+        "7612267299063": "kits",
+        "7612274082039": "kits",
+        "7971329769719": "kits",
+        "7971329966327": "kits",
+        "7971330064631": "kits",
+        "6331971462": "kits",
+        "4650620026957": "kits"
+      }
+    },
+    {
+      "name": "CustomCraftTools",
+      "type": "shopify",
+      "baseUrl": "https://customcrafttools.com",
+      "allProducts": true
+    },
+    {
+      "name": "LiluSoapTools",
+      "type": "shopify",
+      "baseUrl": "https://lilusoaptools.com",
+      "allProducts": true
+    },
+    {
+      "name": "Winston & Walter",
+      "type": "shopify",
+      "baseUrl": "https://winstonandwalter.ca",
+      "productHandles": [
+        "hdpe-big-dee-15lbs-tall-skinny-slab-mold",
+        "hdpe-margaret-mold-31lbs-tall-skinny",
+        "hdpe-shauna-24-ibs-tall-skinny-everyday-slab-mold",
+        "hdpe-wendy-slab-mold-10lbs",
+        "hdpe-achiever-10lbs-tall-skinny-mold",
+        "b-pro-soaper-all-in-one-tall-skinny-standard-and-slab-mold",
+        "c-pro-soaper-triple-standard-width",
+        "a-pro-soaper-tall-skinny-triple-width",
+        "copy-of-s001-24-ibs-tall-gorgeous-everyday-slab-mold",
+        "tall-skinny-slab-mold",
+        "d-pro-soaper-extra-skinny-triple",
+        "scott-slab-mold",
+        "hdpe-trevor-mold-24lbs",
+        "hdpe-walter-tall-skinny-large-slab-mold",
+        "pre-order-end-june-delivery-hdpe-alissa-mold-28lbs",
+        "sneha-20-lbs-short-chubby-slab-mold",
+        "hdpe-john-mold-32lbs-tall-skinny"
+      ],
+      "categoryOverrides": {
+        "8205256392855": "business",
+        "8203781537943": "business",
+        "8203781013655": "business",
+        "8203778687127": "business",
+        "8203776393367": "business",
+        "6226417352855": "business",
+        "6226419286167": "business",
+        "6226417057943": "business",
+        "5396483047575": "business",
+        "4719813361709": "business",
+        "6226423382167": "business",
+        "8065086259351": "business",
+        "8995539746967": "business",
+        "9150445748375": "business",
+        "8377175408791": "business",
+        "8203782062231": "business",
+        "8203781832855": "business"
+      }
+    },
+    {
+      "name": "Soap & More",
+      "type": "shopify",
+      "baseUrl": "https://soapandmore.ca",
+      "productHandles": [
+        "straight-soap-cutter",
+        "soap-box-rectangle-w-top-window-white",
+        "soap-box-rectangle-w-top-window-kraft",
+        "soap-box-round-window-white",
+        "soap-box-squaare-round-window-kraft",
+        "whisk",
+        "copy-of-scale-kd7000-7-kilo-x-1-g-with-adapter",
+        "mini-measuring-cups-3-pack",
+        "funnel-small-natural"
+      ]
+    },
+    {
+      "name": "The Makers",
+      "type": "shopify",
+      "baseUrl": "https://themakerspr.com",
+      "productHandles": [
+        "wave-soap-cutter"
+      ]
+    },
+    {
+      "name": "Craftiviti",
+      "type": "shopify",
+      "baseUrl": "https://www.craftiviti.com",
+      "productHandles": [
+        "soap-cutter-with-wooden-handle",
+        "wavy-soap-cutter",
+        "wooden-block-soap-cutter-set",
+        "stainless-steel-soap-cutter-with-round-handle",
+        "soap-filer"
+      ]
+    },
+    {
+      "name": "VedaOils UK",
+      "type": "shopify",
+      "baseUrl": "https://www.vedaoils.co.uk",
+      "productHandles": [
+        "wooden-rectangle-silicone-soap-mould-soap-cutter",
+        "wooden-soap-crinkle-cutter-straight-steel-cutter-combo-pack",
+        "wooden-soap-cutter-crinkle-steel",
+        "wooden-soap-straight-steel-cutter"
+      ]
+    },
+    {
+      "name": "Voyageur Soap & Candle",
+      "type": "shopify",
+      "baseUrl": "https://www.voyageursoapandcandle.com",
+      "allProducts": true,
+      "productHandles": [
+        "stainless-steel-heavy-gauge-crinkle-edge-soap-cutter-with-wooden-handle",
+        "stainless-steel-heavy-guage-soap-cutter",
+        "silicone-spatula-11-inch",
+        "small-white-spatula",
+        "small-black-spatula",
+        "stainless-steel-whisk-9-inch",
+        "professional-digital-read-thermometer",
+        "easy-pour-measuring-cup",
+        "mini-silicone-measuring-cup",
+        "silicone-stir-and-pour-measuring-cup",
+        "escali-l125-maximum-precision-digital-scale",
+        "015-cc-plastic-scoop",
+        "stainless-steel-measuring-scoop",
+        "salt-scoop-modern-wooden"
+      ]
+    },
+    {
+      "name": "PureNature",
+      "type": "shopify",
+      "baseUrl": "https://www.purenature.co.nz",
+      "productHandles": [
+        "soap-cutter-metal-straight-blade",
+        "spatula-stainless-steel",
+        "glass-beaker-40ml",
+        "glass-beaker-200ml",
+        "glass-beaker-80ml",
+        "pouring-pitcher-small",
+        "pouring-pitcher-large",
+        "glass-thermometer"
+      ]
+    },
+    {
+      "name": "VEVOR",
+      "type": "generic",
+      "baseUrl": "https://www.vevor.com",
+      "productUrls": [
+        "https://www.vevor.com/soap-cutter-c_11865/vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-slicer-with-steel-wire-multi-handmade-soap-wire-cutter-for-loaf-candles-cheese-butter-diy-making-tool-p_010831384999",
+        "https://www.vevor.com/soap-cutter-c_11865/vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p_010306140793"
+      ]
+    },
+    {
+      "name": "SoapEquipment",
+      "type": "woocommerce",
+      "baseUrl": "https://soapequipment.com",
+      "endpoint": "/wp-json/wc/store/v1/products",
+      "enrichProductPages": true
+    },
+    {
+      "name": "Modish",
+      "type": "woocommerce",
+      "baseUrl": "https://modish.co.nz",
+      "endpoint": "/wp-json/wc/store/v1/products",
+      "enrichProductPages": true
+    }
+  ]
+}

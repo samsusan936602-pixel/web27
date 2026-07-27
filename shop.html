@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Soap Making Supplies — SoapCraft Studio</title>
+<meta name="description" content="Shop starter kits, silicone soap molds, cutting tools, mixing tools, packaging and soap business supplies. Free US shipping over $75.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="shop">
+<div id="chrome-header"></div>
+
+<section class="page-hero">
+  <div class="blob"></div>
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span id="crumbCat">Shop All</span></nav>
+    <h1 id="shopTitle">Shop All Supplies</h1>
+    <p class="lead" id="shopBlurb">Every tool on the workbench — kits, molds, cutters, packaging and business supplies.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px" id="catChips"></div>
+    <div class="shop-layout">
+      <aside class="filters" id="filters" aria-label="Filters"></aside>
+      <div>
+        <div class="shop-toolbar">
+          <span class="result-count" id="resultCount"></span>
+          <select id="sortSel" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+        <div class="products-grid" id="grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="data/makers.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>

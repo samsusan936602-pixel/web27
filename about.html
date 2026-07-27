@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — SoapCraft Studio</title>
+<meta name="description" content="SoapCraft Studio is a Colorado company building professional tools and supplies for handmade soap creators and small batch brands.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="about">
+<div id="chrome-header"></div>
+
+<section class="page-hero">
+  <div class="blob"></div>
+  <div class="container">
+    <nav class="crumbs"><a href="index.html">Home</a> <span>/</span> <span>About</span></nav>
+    <h1>Built By Makers, <em class="accent">For Makers</em></h1>
+    <p class="lead">A Colorado workshop supplying the handmade soap movement — one perfect bar at a time.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="grid" style="grid-template-columns:1fr 1fr;gap:56px;align-items:center" id="storyGrid">
+      <div class="reveal-l">
+        <span class="eyebrow">Our story</span>
+        <h2 class="h-1" style="margin:14px 0 18px">It Started With A Crumbly Loaf In A Boulder Kitchen</h2>
+        <p style="color:var(--bark-soft);margin-bottom:14px">In 2019, our founder ruined her fourth consecutive batch with a warped craft-store mold and a kitchen knife. The soap was fine. The tools were the problem. So she built better ones.</p>
+        <p style="color:var(--bark-soft);margin-bottom:14px">Today SoapCraft Studio designs, tests and stocks 150+ professional supplies — silicone molds that release clean, wire cutters that leave glass-smooth faces, and packaging that turns kitchen batches into shelf-ready brands.</p>
+        <p style="color:var(--bark-soft)">Every product is batch-tested in our working Colorado studio before it earns a place in the catalog. If it can't survive a production week here, it never ships to you.</p>
+      </div>
+      <div class="reveal-r"><img src="assets/img/scenes/hero.svg" alt="SoapCraft Studio workbench" style="border-radius:var(--r-lg);box-shadow:var(--shadow-lg)"></div>
+    </div>
+
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:72px" data-stagger>
+      <div class="panel"><h3 class="h-3" style="margin-bottom:8px">Craft-Grade Only</h3><p style="color:var(--bark-soft);font-size:.94rem">Food-grade silicone, hardwood, stainless wire. No craft-store compromises.</p></div>
+      <div class="panel"><h3 class="h-3" style="margin-bottom:8px">Maker Economics</h3><p style="color:var(--bark-soft);font-size:.94rem">Priced so a first Etsy shop can still turn a profit on bar one.</p></div>
+      <div class="panel"><h3 class="h-3" style="margin-bottom:8px">Colorado Roots</h3><p style="color:var(--bark-soft);font-size:.94rem">Designed, packed and shipped from Boulder County, Colorado, USA.</p></div>
+      <div class="panel"><h3 class="h-3" style="margin-bottom:8px">Community First</h3><p style="color:var(--bark-soft);font-size:.94rem">12,000+ makers sharing recipes, failures and wins. Pull up a stool.</p></div>
+    </div>
+
+    <div class="card reveal" style="margin-top:72px;padding:clamp(36px,5vw,64px);text-align:center">
+      <h2 class="h-1" style="margin-bottom:14px">Come Make Something</h2>
+      <p class="lead" style="margin:0 auto 30px">Starter kits from $59. Free US shipping over $75. 7-day easy returns.</p>
+      <a class="btn btn-primary btn-lg btn-magnetic" href="shop.html?cat=kits">Shop Starter Kits</a>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script>window.SCS_OBSERVE && window.SCS_OBSERVE();</script>
+<style>@media(max-width:900px){#storyGrid{grid-template-columns:1fr!important}}</style>
+</body>
+</html>

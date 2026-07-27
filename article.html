@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article — SoapCraft Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="learn">
+<div id="chrome-header"></div>
+
+<section class="section tight" style="padding-top:48px">
+  <div class="container prose" id="artRoot">
+    <div class="veil-loading"><div class="spinner"></div></div>
+  </div>
+</section>
+
+<section class="section tight" id="relSec" hidden>
+  <div class="container">
+    <div class="section-head"><div class="txt"><span class="eyebrow">Keep reading</span><h2 class="h-2">More From The Library</h2></div></div>
+    <div class="grid" id="relGrid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="data/articles.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script>
+const slug = new URLSearchParams(location.search).get('slug');
+const a = SCS_ARTICLES.find(x => x.slug === slug) || SCS_ARTICLES[0];
+document.title = a.title + ' — SoapCraft Studio';
+document.getElementById('artRoot').innerHTML = `
+  <nav class="crumbs" style="font-size:.85rem;color:var(--bark-soft);margin-bottom:22px;display:flex;gap:8px">
+    <a href="index.html">Home</a><span>/</span><a href="learn.html">Learn</a><span>/</span><span>${a.tag}</span>
+  </nav>
+  <span class="eyebrow">${a.tag} · ${a.mins} min read</span>
+  <h1 class="h-1" style="margin:14px 0 18px">${a.title}</h1>
+  <p class="lead" style="margin-bottom:30px">${a.excerpt}</p>
+  <img src="${a.img}" alt="${a.title}" style="border-radius:var(--r-lg);margin-bottom:36px;width:100%">
+  <h2>Why this matters</h2>
+  <p>Every maker hits the same fork in the road: keep guessing, or learn from benches that have already produced thousands of bars. This guide condenses what our studio — and our community of 12,000+ makers — has learned the hard way, so you don't have to.</p>
+  <h2>The short version</h2>
+  <ul>
+    <li>Start with the right foundation — quality tools pay for themselves within a few batches.</li>
+    <li>Measure everything. Soap making is chemistry; repeatability is what turns a hobby into a brand.</li>
+    <li>Presentation multiplies value. A clean cut and honest kraft packaging routinely doubles perceived quality at markets.</li>
+    <li>Track your batches from day one — your future wholesale self will thank you.</li>
+  </ul>
+  <h2>Putting it into practice</h2>
+  <p>Set up one complete station before you scale: a mold you trust, a cutter that leaves glass-smooth faces, and packaging that protects bars in transit. Makers who standardize their station early report fewer failed batches and dramatically faster production weeks.</p>
+  <div class="callout"><strong>Maker tip:</strong> the supplies in this guide are the same ones we stock and use daily in our Colorado workshop. If a tool can't survive a production week here, it never enters the catalog.</div>
+  <p>Ready to gear up? Browse the related supplies below, or jump into the next guide in the library.</p>
+  <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
+    <a class="btn btn-primary" href="shop.html">Shop the supplies</a>
+    <a class="btn btn-outline" href="learn.html">Back to library</a>
+  </div>`;
+const rel = SCS_ARTICLES.filter(x => x.slug !== a.slug).slice(0, 3);
+document.getElementById('relSec').hidden = false;
+document.getElementById('relGrid').innerHTML = rel.map(x => `
+  <a class="card article-card" href="article.html?slug=${x.slug}">
+    <div class="thumb"><img src="${x.img}" alt="${x.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="info"><div class="meta"><span class="tag">${x.tag}</span><span>${x.mins} min</span></div><h3 class="h-3">${x.title}</h3></div>
+  </a>`).join('');
+</script>
+</body>
+</html>

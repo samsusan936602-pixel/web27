@@ -1,0 +1,51 @@
+{
+  "capturedAt": "2026-07-27T09:28:13Z",
+  "sources": {
+    "metadata cache": {
+      "fetched": 630,
+      "error": null
+    }
+  },
+  "normalizedCandidates": 459,
+  "normalizedPerCategory": {
+    "business": 46,
+    "cutting": 42,
+    "kits": 33,
+    "mixing": 40,
+    "molds": 249,
+    "packaging": 49
+  },
+  "reusedMetadata": true,
+  "shortlisted": 270,
+  "withAcceptedImages": 183,
+  "imageAcceptedPerCategory": {
+    "business": 33,
+    "cutting": 25,
+    "kits": 28,
+    "mixing": 27,
+    "molds": 45,
+    "packaging": 25
+  },
+  "selection": {
+    "candidates": 183,
+    "unique_candidates": 183,
+    "duplicates_or_invalid": 0,
+    "selected": 150,
+    "available_per_category": {
+      "kits": 28,
+      "molds": 45,
+      "cutting": 25,
+      "mixing": 27,
+      "packaging": 25,
+      "business": 33
+    },
+    "selected_per_category": {
+      "kits": 20,
+      "molds": 30,
+      "cutting": 25,
+      "mixing": 25,
+      "packaging": 25,
+      "business": 25
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#EFE7D9"/>
+<ellipse cx="400" cy="640" rx="300" ry="46" fill="#00000010"/>
+<rect x="0" y="600" width="800" height="200" fill="#B08968" opacity="0.55"/><rect x="0" y="600" width="800" height="14" fill="#2E2A24" opacity="0.12"/><path d="M270 260 L530 260 L560 560 L240 560 Z" fill="#E8C4B8"/><path d="M270 260 L530 260 L560 560 L240 560 Z" fill="none" stroke="#00000018" stroke-width="4"/><path d="M330 260 Q400 150 470 260" fill="none" stroke="#2E2A24" stroke-width="10" opacity="0.5"/><g><rect x="330" y="348" width="140" height="80" rx="18" fill="#00000012" /><rect x="330" y="340" width="140" height="80" rx="18" fill="#D9C9A8" />
+  <rect x="340" y="350" width="120" height="14" rx="7" fill="#ffffff55" />
+  </g><circle cx="400" cy="500" r="26" fill="#D9A441" /><text x="400" y="508" font-family="Georgia, serif" font-size="18" fill="#2E2A24" text-anchor="middle">TY</text>
+</svg>

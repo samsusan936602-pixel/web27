@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In — SoapCraft Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="account">
+<div id="chrome-header"></div>
+
+<section class="auth-wrap">
+  <div class="auth-visual">
+    <img src="assets/img/scenes/maker-2.svg" alt="Fresh cut handmade soap bars">
+    <span class="hand-note">welcome back, maker</span>
+  </div>
+  <div class="auth-form">
+    <div class="box">
+      <span class="eyebrow">Sign in</span>
+      <h1 style="margin-top:12px">Back To The Workbench</h1>
+      <p class="lead" style="margin:8px 0 28px;font-size:1rem">Orders, addresses and your maker profile — all in one place.</p>
+      <form id="loginForm" novalidate>
+        <div class="field" data-f="email"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="err">Enter a valid email</span></div>
+        <div class="field" data-f="pass"><label for="pass">Password</label><input id="pass" type="password" autocomplete="current-password" placeholder="••••••••"><span class="err">Password is required</span></div>
+        <div class="check-row"><input type="checkbox" id="remember" checked><label for="remember">Keep me signed in</label><a href="#" style="margin-left:auto;color:var(--olive);font-weight:700" onclick="SCS.toast('Reset link sent if the email exists');return false">Forgot password?</a></div>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Sign In</button>
+      </form>
+      <div class="divider">new to SoapCraft</div>
+      <a class="btn btn-outline btn-block" href="register.html">Create an Account</a>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script>
+document.getElementById('loginForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = document.getElementById('email').value.trim();
+  const pass = document.getElementById('pass').value;
+  const okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  document.querySelector('[data-f="email"]').classList.toggle('invalid', !okE);
+  document.querySelector('[data-f="pass"]').classList.toggle('invalid', !pass);
+  if (!okE || !pass) return;
+  try {
+    const r = await SCS.auth.login(email, pass);
+    SCS.toast(`Welcome back, ${r.user.name.split(' ')[0]}!`);
+    setTimeout(() => location.href = 'account.html', 700);
+  } catch (err) { SCS.toast(err.message, false); }
+});
+if (SCS.auth.me()) location.href = 'account.html';
+</script>
+</body>
+</html>

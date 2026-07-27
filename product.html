@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — SoapCraft Studio</title>
+<meta name="description" content="Professional soap making supplies from SoapCraft Studio.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="shop">
+<div id="chrome-header"></div>
+
+<section class="section tight" style="padding-top:40px">
+  <div class="container">
+    <nav class="crumbs" id="crumbs" style="font-size:.85rem;color:var(--bark-soft);margin-bottom:26px;display:flex;gap:8px"></nav>
+    <div class="pd-layout" id="pdLayout">
+      <div class="veil-loading"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="relatedSec" hidden>
+  <div class="container">
+    <div class="section-head">
+      <div class="txt"><span class="eyebrow">Complete the workbench</span><h2 class="h-2">Makers Also Bought</h2></div>
+    </div>
+    <div class="products-grid" id="relatedGrid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))"></div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/product.js"></script>
+</body>
+</html>

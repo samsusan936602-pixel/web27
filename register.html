@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — SoapCraft Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="account">
+<div id="chrome-header"></div>
+
+<section class="auth-wrap">
+  <div class="auth-visual">
+    <img src="assets/img/scenes/maker-5.svg" alt="Homestead soap making scene">
+    <span class="hand-note">your first batch awaits</span>
+  </div>
+  <div class="auth-form">
+    <div class="box">
+      <span class="eyebrow">Join the studio</span>
+      <h1 style="margin-top:12px">Create Your Account</h1>
+      <p class="lead" style="margin:8px 0 28px;font-size:1rem">Faster checkout, order tracking and maker-only drops.</p>
+      <form id="regForm" novalidate>
+        <div class="field" data-f="name"><label for="name">Full name</label><input id="name" autocomplete="name" placeholder="Jordan Maker"><span class="err">Tell us your name</span></div>
+        <div class="field" data-f="email"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="err">Enter a valid email</span></div>
+        <div class="field" data-f="pass"><label for="pass">Password</label><input id="pass" type="password" autocomplete="new-password" placeholder="8+ characters"><span class="err">At least 8 characters</span></div>
+        <div class="check-row"><input type="checkbox" id="agree"><label for="agree">I agree to the <a href="terms.html" style="color:var(--olive);font-weight:700">Terms</a> and <a href="privacy.html" style="color:var(--olive);font-weight:700">Privacy Policy</a></label></div>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Create Account</button>
+      </form>
+      <div class="auth-alt">Already have an account? <a href="login.html">Sign in</a></div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script>
+document.getElementById('regForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const pass = document.getElementById('pass').value;
+  let ok = true;
+  ok = (document.querySelector('[data-f="name"]').classList.toggle('invalid', name.length < 2), name.length >= 2) && ok;
+  const okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  document.querySelector('[data-f="email"]').classList.toggle('invalid', !okE); ok = okE && ok;
+  document.querySelector('[data-f="pass"]').classList.toggle('invalid', pass.length < 8); ok = pass.length >= 8 && ok;
+  if (!document.getElementById('agree').checked) { SCS.toast('Please agree to the Terms first', false); return; }
+  if (!ok) return;
+  try {
+    const r = await SCS.auth.register(name, email, pass);
+    SCS.toast(`Welcome to the studio, ${r.user.name.split(' ')[0]}!`);
+    setTimeout(() => location.href = 'account.html', 700);
+  } catch (err) { SCS.toast(err.message, false); }
+});
+if (SCS.auth.me()) location.href = 'account.html';
+</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — SoapCraft Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="about">
+<div id="chrome-header"></div>
+
+<section class="page-hero">
+  <div class="blob"></div>
+  <div class="container">
+    <nav class="crumbs"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></nav>
+    <h1>Talk To A <em class="accent">Real Maker</em></h1>
+    <p class="lead">Questions about a batch, a bulk order, or which mold fits your recipe? We answer within one business day.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="grid" style="grid-template-columns:1fr 1.4fr;gap:48px;align-items:start" id="contactGrid">
+      <div>
+        <div class="panel" style="margin-bottom:18px">
+          <h3 class="h-3" style="margin-bottom:14px">The Workshop</h3>
+          <p style="color:var(--bark-soft);font-size:.95rem">
+            <b>SoapCraft Studio LLC</b><br>
+            2850 Iris Avenue, Suite F<br>
+            Boulder, CO 80301<br>
+            United States
+          </p>
+          <p style="color:var(--bark-soft);font-size:.95rem;margin-top:14px">
+            <b>Email</b> — hello@soapcraftstudio.com<br>
+            <b>Phone</b> — (303) 555-0142<br>
+            <b>Hours</b> — Mon–Fri, 9am–5pm MT
+          </p>
+        </div>
+        <div class="panel">
+          <h3 class="h-3" style="margin-bottom:10px">Wholesale &amp; Bulk</h3>
+          <p style="color:var(--bark-soft);font-size:.94rem">Supplying a studio, school or retail shop? Ask about maker-tier pricing on 10+ units.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 class="h-2" style="margin-bottom:20px">Send A Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field" data-f="name"><label>Your name</label><input id="cName" placeholder="Jordan Maker"><span class="err">Required</span></div>
+            <div class="field" data-f="email"><label>Email</label><input id="cEmail" type="email" placeholder="you@example.com"><span class="err">Enter a valid email</span></div>
+          </div>
+          <div class="field"><label>Topic</label>
+            <select id="cTopic"><option>Order question</option><option>Product advice</option><option>Wholesale / bulk</option><option>Returns &amp; exchanges</option><option>Something else</option></select>
+          </div>
+          <div class="field" data-f="msg"><label>Message</label><textarea id="cMsg" rows="5" placeholder="Tell us about your batch..."></textarea><span class="err">A few words help us help you</span></div>
+          <button class="btn btn-primary btn-lg" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+<script src="data/categories.js"></script>
+<script src="data/products.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = document.getElementById('cName').value.trim();
+  const email = document.getElementById('cEmail').value.trim();
+  const msg = document.getElementById('cMsg').value.trim();
+  const okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  document.querySelector('[data-f="name"]').classList.toggle('invalid', name.length < 2);
+  document.querySelector('[data-f="email"]').classList.toggle('invalid', !okE);
+  document.querySelector('[data-f="msg"]').classList.toggle('invalid', msg.length < 5);
+  if (name.length < 2 || !okE || msg.length < 5) return;
+  e.target.reset();
+  SCS.toast('Message sent — we reply within one business day');
+});
+</script>
+<style>@media(max-width:900px){#contactGrid{grid-template-columns:1fr!important}}</style>
+</body>
+</html>

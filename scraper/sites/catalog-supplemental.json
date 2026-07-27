@@ -1,0 +1,38 @@
+{
+  "delay": 0.6,
+  "sources": [
+    {
+      "name": "Voyageur Soap & Candle",
+      "type": "shopify",
+      "baseUrl": "https://www.voyageursoapandcandle.com",
+      "productHandles": [
+        "silicone-spatula-11-inch",
+        "small-white-spatula",
+        "small-black-spatula",
+        "stainless-steel-whisk-9-inch",
+        "professional-digital-read-thermometer",
+        "easy-pour-measuring-cup",
+        "mini-silicone-measuring-cup",
+        "silicone-stir-and-pour-measuring-cup",
+        "escali-l125-maximum-precision-digital-scale",
+        "015-cc-plastic-scoop",
+        "stainless-steel-measuring-scoop",
+        "salt-scoop-modern-wooden"
+      ]
+    },
+    {
+      "name": "PureNature",
+      "type": "shopify",
+      "baseUrl": "https://www.purenature.co.nz",
+      "productHandles": [
+        "spatula-stainless-steel",
+        "glass-beaker-40ml",
+        "glass-beaker-200ml",
+        "glass-beaker-80ml",
+        "pouring-pitcher-small",
+        "pouring-pitcher-large",
+        "glass-thermometer"
+      ]
+    }
+  ]
+}

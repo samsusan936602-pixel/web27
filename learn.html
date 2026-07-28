@@ -23,7 +23,7 @@
 <section class="section tight">
   <div class="container">
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px" id="tagChips"></div>
-    <div class="grid" id="articleGrid" data-stagger style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))"></div>
+    <div class="grid learn-article-grid" id="articleGrid" data-stagger></div>
   </div>
 </section>
 
@@ -32,6 +32,7 @@
 <script src="data/products.js"></script>
 <script src="data/articles.js"></script>
 <script src="assets/js/api.js"></script>
+<script src="assets/js/content-media.js"></script>
 <script src="assets/js/layout.js"></script>
 <script>
 const tags = ['All', 'Soap Making Guide', 'Tutorials', 'Business Tips'];
@@ -39,15 +40,18 @@ const chips = document.getElementById('tagChips');
 const grid = document.getElementById('articleGrid');
 function render(tag) {
   chips.innerHTML = tags.map(t => `<button class="chip ${t === tag ? 'on' : ''}" data-t="${t}">${t}</button>`).join('');
-  grid.innerHTML = SCS_ARTICLES.filter(a => tag === 'All' || a.tag === tag).map(a => `
-    <a class="card article-card" href="article.html?slug=${a.slug}">
-      <div class="thumb"><img src="${a.img}" alt="${SCS.esc(a.title)}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="info">
-        <div class="meta"><span class="tag">${a.tag}</span><span>${a.mins} min read</span></div>
-        <h3 class="h-3" style="margin-bottom:8px">${a.title}</h3>
-        <p style="font-size:.92rem;color:var(--bark-soft)">${a.excerpt}</p>
-      </div>
-    </a>`).join('');
+  grid.innerHTML = SCS_ARTICLES.filter(a => tag === 'All' || a.tag === tag).map(a => {
+    const cover = SCS_CONTENT_MEDIA.articleProduct(a);
+    return `
+      <a class="card article-card" href="article.html?slug=${a.slug}">
+        <div class="thumb"><img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy"></div>
+        <div class="info">
+          <div class="meta"><span class="tag">${a.tag}</span><span>${a.mins} min read</span></div>
+          <h3 class="h-3">${a.title}</h3>
+          <p>${a.excerpt}</p>
+        </div>
+      </a>`;
+  }).join('');
   window.SCS_OBSERVE();
 }
 chips.addEventListener('click', e => { const c = e.target.closest('[data-t]'); if (c) render(c.dataset.t); });

@@ -107,6 +107,42 @@
 - Browser evidence: 0 console errors, 0 broken images, 0 horizontal overflow at 390 and 1274 px.
 - Findings: no actionable P0, P1, or P2 findings remain.
 
+## Scoped Learn + Community Media QA — 2026-07-28
+
+- Source visual truth:
+  - `C:/Users/app/AppData/Local/Temp/codex-clipboard-68b66b0b-da80-4c36-b249-d46e70047998.png`
+  - `C:/Users/app/AppData/Local/Temp/codex-clipboard-be4238ce-e3f3-433c-a772-6bb08374f67d.png`
+- Implementation screenshots:
+  - `output/playwright/learn-real-media-final-1274.png`
+  - `output/playwright/learn-real-media-final-390.png`
+  - `output/playwright/community-real-media-final-1274.png`
+  - `output/playwright/community-real-media-final-390.png`
+- Full-view comparison evidence:
+  - `output/playwright/learn-before-after.png`
+  - `output/playwright/community-before-after.png`
+- Viewport and density:
+  - Learn source: 1279 × 544 px; Community source: 1264 × 426 px.
+  - Desktop implementation captures: 1226 × 1478 px and 1226 × 1583 px inside a 1274 × 1000 CSS viewport, device scale factor 1.
+  - Mobile implementation captures: 362 × 3610 px and 362 × 3863 px inside a 390 × 900 CSS viewport, device scale factor 1.
+  - Each comparison montage uses the source region at its native size and a same-height crop of the desktop implementation normalized to the source width. No unequal density conversion or browser chrome is included.
+- State: public Learn library, Community stories, and article detail; real product media loaded; reveal animation complete; cookie consent UI excluded from the content-region comparison.
+- Focused region evidence: each source screenshot already isolates the exact article-card or maker-story region. The normalized montages keep those regions readable at original density, so no secondary focus crop was needed.
+- Required fidelity surfaces:
+  - Typography: the existing display serif, compact metadata, quote italics, and body hierarchy are preserved; card copy no longer competes with image overlays.
+  - Spacing and layout: both grids use stable three-column desktop, two-column tablet, and one-column mobile tracks with aligned panels and no horizontal overflow.
+  - Colors and tokens: warm paper, beige image beds, olive metadata, bark text, soft dividers, restrained borders, and shadows remain within the shared SoapCraft token system.
+  - Image quality: all 16 content cards and the article-detail hero use imported real catalog WebP photography with `object-fit: contain`; no SVG placeholder source, broken image, watermark, or destructive crop remains.
+  - Copy and content: all original article titles, excerpts, tags, reading times, quotes, maker names, shops, and locations are unchanged.
+- Comparison history:
+  1. Earlier P1 — Learn and Community cards used pale decorative SVG placeholders that looked unfinished and provided no credible product context.
+     - Fix: added a shared `SCS.products.byCategory` media mapper and replaced every scoped placeholder with a relevant imported catalog photograph.
+  2. Earlier P2 — Community quotes were placed over dark image gradients, obscuring most of the art and producing unstable reading contrast.
+     - Fix: separated imagery and copy into a consistent media panel plus solid paper quote panel with a dedicated byline divider.
+  3. Earlier P2 — the first browser pass revealed two Learn guides selecting the same business image because the best semantic match was currently out of stock.
+     - Fix: allowed editorial image selection from any catalog entry with a valid imported image, then added a regression assertion that all eight guide covers are distinct.
+- Post-fix browser evidence: 8 Learn cards, 8 Community cards, and article-detail related media render with zero broken images, zero SVG image sources, zero horizontal overflow, and the expected 3-column desktop / 1-column mobile layouts. The Business Tips filter still returns its four matching guides without console errors.
+- Findings: no actionable P0, P1, or P2 findings remain.
+
 ## Implementation Checklist
 
 - [x] Global tokens, grid, typography, controls, forms, cards, and state styles unified.
@@ -114,6 +150,7 @@
 - [x] Home, shop, product, cart, and checkout layouts rebuilt without changing business behavior.
 - [x] Content, account, contact, and root policy pages aligned to the same visual system.
 - [x] Real catalog imagery retained; AI used only for the non-product brand scene.
+- [x] Learn, article-detail, and Community placeholder scenes replaced with API-selected real catalog photography.
 - [x] 150 products and 281 variant SKUs preserved.
 - [x] JavaScript syntax, SVG/XML parsing, scraper tests, API tests, browser interactions, resources, and responsive layouts verified.
 

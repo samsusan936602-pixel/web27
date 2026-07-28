@@ -22,7 +22,7 @@
 
 <section class="section tight">
   <div class="container">
-    <div class="grid" id="makerGrid" data-stagger style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div>
+    <div class="grid community-maker-grid" id="makerGrid" data-stagger></div>
 
     <div class="card reveal" style="margin-top:64px;padding:clamp(36px,5vw,64px);text-align:center;background:linear-gradient(120deg,var(--beige),var(--paper))">
       <span class="hand" style="font-size:2rem">your story belongs here</span>
@@ -38,17 +38,25 @@
 <script src="data/products.js"></script>
 <script src="data/makers.js"></script>
 <script src="assets/js/api.js"></script>
+<script src="assets/js/content-media.js"></script>
 <script src="assets/js/layout.js"></script>
 <script>
-document.getElementById('makerGrid').innerHTML = SCS_MAKERS.map(m => `
-  <article class="maker-card">
-    <img src="${m.img}" alt="Work of ${SCS.esc(m.name)}" loading="lazy">
-    <div class="quote">
-      <p>"${SCS.esc(m.quote)}"</p>
-      <b>${SCS.esc(m.name)} · ${SCS.esc(m.shop)}</b>
-      <span>${SCS.esc(m.place)}</span>
-    </div>
-  </article>`).join('');
+document.getElementById('makerGrid').innerHTML = SCS_MAKERS.map((m, index) => {
+  const product = SCS_CONTENT_MEDIA.makerProduct(m, index);
+  return `
+    <article class="maker-card">
+      <div class="maker-media">
+        <img src="${product.image}" alt="${SCS.esc(product.title)}" loading="lazy">
+      </div>
+      <div class="quote">
+        <p>“${SCS.esc(m.quote)}”</p>
+        <div class="maker-byline">
+          <b>${SCS.esc(m.name)} · ${SCS.esc(m.shop)}</b>
+          <span>${SCS.esc(m.place)}</span>
+        </div>
+      </div>
+    </article>`;
+}).join('');
 window.SCS_OBSERVE();
 </script>
 </body>

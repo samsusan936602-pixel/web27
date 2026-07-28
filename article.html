@@ -32,44 +32,67 @@
 <script src="assets/js/layout.js"></script>
 <script>
 const slug = new URLSearchParams(location.search).get('slug');
-const a = SCS_ARTICLES.find(x => x.slug === slug) || SCS_ARTICLES[0];
-const heroProduct = SCS_CONTENT_MEDIA.articleProduct(a);
-document.title = a.title + ' — SoapCraft Studio';
-document.getElementById('artRoot').innerHTML = `
-  <nav class="crumbs" style="font-size:.85rem;color:var(--bark-soft);margin-bottom:22px;display:flex;gap:8px">
-    <a href="index.html">Home</a><span>/</span><a href="learn.html">Learn</a><span>/</span><span>${a.tag}</span>
-  </nav>
-  <span class="eyebrow">${a.tag} · ${a.mins} min read</span>
-  <h1 class="h-1" style="margin:14px 0 18px">${a.title}</h1>
-  <p class="lead" style="margin-bottom:30px">${a.excerpt}</p>
-  <img class="article-hero-image" src="${heroProduct.image}" alt="${SCS.esc(heroProduct.title)}">
-  <h2>Why this matters</h2>
-  <p>Every maker hits the same fork in the road: keep guessing, or learn from benches that have already produced thousands of bars. This guide condenses what our studio — and our community of 12,000+ makers — has learned the hard way, so you don't have to.</p>
-  <h2>The short version</h2>
-  <ul>
-    <li>Start with the right foundation — quality tools pay for themselves within a few batches.</li>
-    <li>Measure everything. Soap making is chemistry; repeatability is what turns a hobby into a brand.</li>
-    <li>Presentation multiplies value. A clean cut and honest kraft packaging routinely doubles perceived quality at markets.</li>
-    <li>Track your batches from day one — your future wholesale self will thank you.</li>
-  </ul>
-  <h2>Putting it into practice</h2>
-  <p>Set up one complete station before you scale: a mold you trust, a cutter that leaves glass-smooth faces, and packaging that protects bars in transit. Makers who standardize their station early report fewer failed batches and dramatically faster production weeks.</p>
-  <div class="callout"><strong>Maker tip:</strong> the supplies in this guide are the same ones we stock and use daily in our Colorado workshop. If a tool can't survive a production week here, it never enters the catalog.</div>
-  <p>Ready to gear up? Browse the related supplies below, or jump into the next guide in the library.</p>
-  <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
-    <a class="btn btn-primary" href="shop.html">Shop the supplies</a>
-    <a class="btn btn-outline" href="learn.html">Back to library</a>
-  </div>`;
-const rel = SCS_ARTICLES.filter(x => x.slug !== a.slug).slice(0, 3);
-document.getElementById('relSec').hidden = false;
-document.getElementById('relGrid').innerHTML = rel.map(x => {
-  const cover = SCS_CONTENT_MEDIA.articleProduct(x);
-  return `
-    <a class="card article-card" href="article.html?slug=${x.slug}">
-      <div class="thumb"><img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy"></div>
-      <div class="info"><div class="meta"><span class="tag">${x.tag}</span><span>${x.mins} min</span></div><h3 class="h-3">${x.title}</h3></div>
-    </a>`;
-}).join('');
+const a = SCS_ARTICLES.find(article => article.slug === slug);
+const root = document.getElementById('artRoot');
+
+if (!a) {
+  document.title = 'Article unavailable — SoapCraft Studio';
+  root.innerHTML = `
+    <div class="empty-state">
+      <h1 class="h-2">Article unavailable</h1>
+      <p class="lead" style="margin:10px auto 24px">This guide may have moved. Browse the current maker library.</p>
+      <a class="btn btn-primary" href="learn.html">Back to the library</a>
+    </div>`;
+  document.getElementById('relSec').hidden = true;
+} else {
+  const heroProduct = SCS_CONTENT_MEDIA.articleProduct(a);
+  document.title = `${a.title} — SoapCraft Studio`;
+  root.innerHTML = `
+    <nav class="crumbs article-crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span>/</span>
+      <a href="learn.html">Learn</a><span>/</span>
+      <span>${SCS.esc(a.tag)}</span>
+    </nav>
+    <span class="eyebrow">${SCS.esc(a.tag)} · ${a.mins} min read</span>
+    <h1 class="h-1 article-title">${SCS.esc(a.title)}</h1>
+    <p class="lead article-deck">${SCS.esc(a.excerpt)}</p>
+    <img class="article-hero-image" src="${heroProduct.image}" alt="${SCS.esc(heroProduct.title)}">
+    <p class="article-intro">${SCS.esc(a.intro)}</p>
+    ${a.sections.map(section => `
+      <section class="article-section">
+        <h2>${SCS.esc(section.heading)}</h2>
+        ${section.paragraphs.map(paragraph => `<p>${SCS.esc(paragraph)}</p>`).join('')}
+        ${section.bullets?.length
+          ? `<ul>${section.bullets.map(item => `<li>${SCS.esc(item)}</li>`).join('')}</ul>`
+          : ''}
+      </section>`).join('')}
+    <section class="article-checklist" aria-labelledby="articleChecklist">
+      <h2 id="articleChecklist">Workbench checklist</h2>
+      <ul>${a.checklist.map(item => `<li>${SCS.esc(item)}</li>`).join('')}</ul>
+    </section>
+    <aside class="callout article-notice">
+      <strong>${SCS.esc(a.notice.label)}:</strong>
+      ${SCS.esc(a.notice.body)}
+    </aside>
+    <div class="article-actions">
+      <a class="btn btn-primary" href="shop.html?cat=${encodeURIComponent(a.relatedCategory)}">Shop related supplies</a>
+      <a class="btn btn-outline" href="learn.html">Back to library</a>
+    </div>`;
+
+  const rel = SCS_ARTICLES.filter(article => article.slug !== a.slug).slice(0, 3);
+  document.getElementById('relSec').hidden = false;
+  document.getElementById('relGrid').innerHTML = rel.map(article => {
+    const cover = SCS_CONTENT_MEDIA.articleProduct(article);
+    return `
+      <a class="card article-card" href="article.html?slug=${article.slug}">
+        <div class="thumb"><img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy"></div>
+        <div class="info">
+          <div class="meta"><span class="tag">${SCS.esc(article.tag)}</span><span>${article.mins} min</span></div>
+          <h3 class="h-3">${SCS.esc(article.title)}</h3>
+        </div>
+      </a>`;
+  }).join('');
+}
 </script>
 </body>
 </html>

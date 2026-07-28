@@ -9,15 +9,15 @@ window.SCS_CONTENT_MEDIA = (function () {
     },
     'choosing-your-first-soap-mold': {
       category: 'molds',
-      match: /square basic silicone mold/i,
+      match: /loaf mold|slab mold|silicone mold/i,
     },
     'clean-cuts-every-time': {
       category: 'cutting',
       match: /olympus/i,
     },
     'pricing-handmade-soap-for-etsy': {
-      category: 'packaging',
-      match: /shrink wrap soap bands - large/i,
+      category: 'business',
+      match: /scale|organizer|professional digital/i,
     },
     'packaging-that-sells': {
       category: 'packaging',
@@ -25,7 +25,7 @@ window.SCS_CONTENT_MEDIA = (function () {
     },
     'first-farmers-market-checklist': {
       category: 'packaging',
-      match: /soap box - no window/i,
+      match: /basket shred|market display|\bstand\b|rack/i,
     },
     'curing-and-storing-bars': {
       category: 'business',

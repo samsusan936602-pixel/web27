@@ -23,6 +23,7 @@
 <section class="section tight">
   <div class="container">
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px" id="tagChips"></div>
+    <article class="learn-start-feature" id="startFeature"></article>
     <div class="grid learn-article-grid" id="articleGrid" data-stagger></div>
   </div>
 </section>
@@ -38,20 +39,50 @@
 const tags = ['All', 'Soap Making Guide', 'Tutorials', 'Business Tips'];
 const chips = document.getElementById('tagChips');
 const grid = document.getElementById('articleGrid');
+
+function articleCard(article) {
+  const cover = SCS_CONTENT_MEDIA.articleProduct(article);
+  return `
+    <a class="card article-card" href="article.html?slug=${article.slug}">
+      <div class="thumb"><img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy"></div>
+      <div class="info">
+        <div class="meta"><span class="tag">${SCS.esc(article.tag)}</span><span>${article.mins} min read</span></div>
+        <h3 class="h-3">${SCS.esc(article.title)}</h3>
+        <p>${SCS.esc(article.excerpt)}</p>
+      </div>
+    </a>`;
+}
+
 function render(tag) {
-  chips.innerHTML = tags.map(t => `<button class="chip ${t === tag ? 'on' : ''}" data-t="${t}">${t}</button>`).join('');
-  grid.innerHTML = SCS_ARTICLES.filter(a => tag === 'All' || a.tag === tag).map(a => {
-    const cover = SCS_CONTENT_MEDIA.articleProduct(a);
-    return `
-      <a class="card article-card" href="article.html?slug=${a.slug}">
-        <div class="thumb"><img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy"></div>
-        <div class="info">
-          <div class="meta"><span class="tag">${a.tag}</span><span>${a.mins} min read</span></div>
-          <h3 class="h-3">${a.title}</h3>
-          <p>${a.excerpt}</p>
-        </div>
-      </a>`;
-  }).join('');
+  chips.innerHTML = tags.map(item =>
+    `<button class="chip ${item === tag ? 'on' : ''}" data-t="${item}">${item}</button>`
+  ).join('');
+  const start = SCS_ARTICLES.find(article =>
+    article.slug === 'how-to-make-soap-at-home'
+  );
+  const startMount = document.getElementById('startFeature');
+  if (tag === 'All') {
+    const cover = SCS_CONTENT_MEDIA.articleProduct(start);
+    startMount.hidden = false;
+    startMount.innerHTML = `
+      <a class="learn-start-media" href="article.html?slug=${start.slug}">
+        <img src="${cover.image}" alt="${SCS.esc(cover.title)}">
+      </a>
+      <div class="learn-start-copy">
+        <span class="eyebrow">Start here · ${start.mins} min read</span>
+        <h2 class="h-2"><a href="article.html?slug=${start.slug}">${SCS.esc(start.title)}</a></h2>
+        <p>${SCS.esc(start.excerpt)}</p>
+        <a class="btn btn-primary btn-sm" href="article.html?slug=${start.slug}">Read the guide</a>
+      </div>`;
+  } else {
+    startMount.hidden = true;
+    startMount.innerHTML = '';
+  }
+  grid.innerHTML = SCS_ARTICLES
+    .filter(article => (tag === 'All' || article.tag === tag)
+      && !(tag === 'All' && article.slug === start.slug))
+    .map(articleCard)
+    .join('');
   window.SCS_OBSERVE();
 }
 chips.addEventListener('click', e => { const c = e.target.closest('[data-t]'); if (c) render(c.dataset.t); });

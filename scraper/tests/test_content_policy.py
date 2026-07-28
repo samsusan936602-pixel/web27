@@ -18,6 +18,22 @@ class ProductContentPolicyTests(unittest.TestCase):
             "Soap Cutter, Adjustable Stainless Steel Wire Slicer",
         )
 
+    def test_removes_orphan_name_quote_but_preserves_dimension_marks(self):
+        self.assertEqual(
+            sanitize_product_title(
+                "CustomCraftTools Goliath” Slab soap mold",
+                "CustomCraftTools",
+            ),
+            "Goliath Slab soap mold",
+        )
+        self.assertEqual(
+            sanitize_product_title(
+                '18" Wood Multi-Bar Soap Cutter',
+                "Nurture Handmade",
+            ),
+            '18" Wood Multi-Bar Soap Cutter',
+        )
+
     def test_removes_english_return_and_supplier_contact_clauses(self):
         source = (
             "Food-grade silicone liner with a birch support mold. "

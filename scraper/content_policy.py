@@ -151,6 +151,11 @@ def sanitize_product_title(title: str, source_site: str) -> str:
             include_all_known=True,
         )
     )
+    cleaned = re.sub(
+        r"(?<=[A-Za-z])[\"“”](?=\s|$|[,;:])",
+        "",
+        cleaned,
+    )
     cleaned = re.sub(r"^[\"“”'*·|\-–—\s]+", "", cleaned)
     cleaned = re.sub(r"[\"“”'*·|\-–—\s]+$", "", cleaned)
     return cleaned or "Soap Making Supply"

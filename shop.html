@@ -22,12 +22,21 @@
 
 <section class="section tight">
   <div class="container">
+    <button class="mobile-catalog-toggle" id="categoryToggle" type="button"
+      aria-expanded="false" aria-controls="catChips">
+      Browse categories
+    </button>
     <div class="category-chips" id="catChips"></div>
+    <article class="editorial-product-card" id="editorialFeature" hidden></article>
     <div class="shop-layout">
       <aside class="filters" id="filters" aria-label="Filters"></aside>
       <div class="shop-results">
         <div class="shop-toolbar">
           <span class="result-count" id="resultCount"></span>
+          <button class="mobile-filter-toggle" id="filterToggle" type="button"
+            aria-expanded="false" aria-controls="filters">
+            Filters
+          </button>
           <select id="sortSel" aria-label="Sort products">
             <option value="featured">Sort: Featured</option>
             <option value="price-asc">Price: Low to High</option>

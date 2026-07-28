@@ -52,11 +52,81 @@
     $('#shopTitle').textContent = cc ? cc.name : 'Shop All Supplies';
     $('#shopBlurb').textContent = cc ? cc.blurb : 'Every tool on the workbench — kits, molds, cutters, packaging and business supplies.';
     $('#crumbCat').textContent = cc ? cc.name : 'Shop All';
+    setDisclosure(categoryToggle, $('#catChips'), false);
   });
+
+  const categoryToggle = $('#categoryToggle');
+  const filterToggle = $('#filterToggle');
+  const filters = $('#filters');
+
+  function setDisclosure(button, target, open) {
+    button.setAttribute('aria-expanded', String(open));
+    target.classList.toggle('mobile-open', open);
+  }
+
+  categoryToggle.addEventListener('click', () => {
+    setDisclosure(
+      categoryToggle,
+      $('#catChips'),
+      categoryToggle.getAttribute('aria-expanded') !== 'true',
+    );
+  });
+
+  filterToggle.addEventListener('click', () => {
+    setDisclosure(
+      filterToggle,
+      filters,
+      filterToggle.getAttribute('aria-expanded') !== 'true',
+    );
+  });
+
+  function isEditorialLanding() {
+    return !state.cat
+      && !state.q
+      && state.subs.size === 0
+      && state.min == null
+      && state.max == null
+      && state.minRating === 0
+      && !state.inStock
+      && state.sort === 'featured'
+      && state.page === 1;
+  }
+
+  function renderEditorialFeature() {
+    const mount = $('#editorialFeature');
+    if (!isEditorialLanding()) {
+      mount.hidden = true;
+      mount.innerHTML = '';
+      return;
+    }
+    const product = SCS.products.all().find(item =>
+      item.stock > 0 && item.image && item.category === 'kits'
+    );
+    if (!product) {
+      mount.hidden = true;
+      mount.innerHTML = '';
+      return;
+    }
+    mount.hidden = false;
+    mount.innerHTML = `
+      <a class="editorial-product-media" href="product.html?slug=${product.slug}">
+        <img src="${product.image}" alt="${SCS.esc(product.title)}">
+      </a>
+      <div class="editorial-product-copy">
+        <span class="eyebrow">Selected for the workbench</span>
+        <h2 class="h-3"><a href="product.html?slug=${product.slug}">${SCS.esc(product.title)}</a></h2>
+        <p>One complete setup to anchor a small-batch workspace.</p>
+        <div class="price-row"><span class="price">${SCS.money(product.price)}</span></div>
+        <a class="btn btn-primary btn-sm" href="product.html?slug=${product.slug}">View product</a>
+      </div>`;
+  }
 
   /* filters panel */
   function renderFilters() {
-    const subs = cat ? cat.subs : [...new Set(SCS.products.all().map(p => p.sub))];
+    const activeCategory = SCS_CATEGORIES.find(item => item.id === state.cat);
+    const subs = activeCategory
+      ? activeCategory.subs
+      : [...new Set(SCS.products.all().map(product => product.sub))];
     $('#filters').innerHTML = `
       <h4>Category</h4>
       ${subs.map(s => `<label class="opt"><input type="checkbox" data-sub="${SCS.esc(s)}" ${state.subs.has(s) ? 'checked' : ''}> ${s}</label>`).join('')}
@@ -101,6 +171,7 @@
     pg.innerHTML = r.pages > 1 ? Array.from({ length: r.pages }, (_, i) =>
       `<button class="${i + 1 === r.page ? 'on' : ''}" data-pg="${i + 1}">${i + 1}</button>`).join('') : '';
     pg.querySelectorAll('[data-pg]').forEach(b => b.addEventListener('click', () => { state.page = +b.dataset.pg; renderGrid(); scrollTo({ top: 300, behavior: 'smooth' }); }));
+    renderEditorialFeature();
     window.SCS_OBSERVE && window.SCS_OBSERVE();
   }
 

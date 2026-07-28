@@ -50,16 +50,19 @@
       </a>`;
   }).join('');
 
-  /* best sellers rail */
+  /* representative best sellers */
   const rail = $('#bestSellers');
-  const picks = SCS.products.bestSellers(6);
-  for (const x of SCS.products.all()) { // fill gaps without repeating a category
-    if (picks.length >= 6) break;
-    if (!picks.some(p => p.id === x.id) && !picks.some(p => p.category === x.category)) picks.push(x);
-  }
-  rail.innerHTML = picks.map(p => `<div style="scroll-snap-align:start">${SCS_CARD(p)}</div>`).join('');
-  $('#bsPrev').onclick = () => rail.scrollBy({ left: -320, behavior: 'smooth' });
-  $('#bsNext').onclick = () => rail.scrollBy({ left: 320, behavior: 'smooth' });
+  const featuredCategories = ['kits', 'molds', 'cutting', 'packaging'];
+  const picks = featuredCategories.map(category => {
+    const candidates = SCS.products.byCategory(category).filter(product => product.stock > 0 && product.image);
+    return [...candidates].sort((a, b) =>
+      Number(Boolean(b.badge)) - Number(Boolean(a.badge))
+      || Number(Boolean(b.compareAt)) - Number(Boolean(a.compareAt))
+      || b.reviews - a.reviews
+      || b.rating - a.rating
+    )[0];
+  }).filter(Boolean);
+  rail.innerHTML = picks.map(SCS_CARD).join('');
 
   /* process steps */
   const STEPS = [

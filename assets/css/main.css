@@ -1052,18 +1052,26 @@ textarea:focus-visible {
 
 .product-rail {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(255px, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 18px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding: 2px 2px 16px;
-  scrollbar-width: thin;
+  align-items: stretch;
+  overflow: visible;
+  padding: 2px;
 }
 
 .product-rail > * {
-  scroll-snap-align: start;
   min-width: 0;
+  height: 100%;
+}
+
+.product-rail .product-card .title {
+  min-height: 2.7em;
+}
+
+.product-rail .product-card .title + .cat,
+.product-rail .product-card .stars {
+  min-height: 20px;
 }
 
 .home-business-grid {
@@ -1667,6 +1675,10 @@ textarea:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .product-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .pd-detail-panel {
     grid-column: 1;
   }
@@ -1853,7 +1865,8 @@ textarea:focus-visible {
   }
 
   .product-rail {
-    grid-auto-columns: minmax(78vw, 310px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .products-grid {
@@ -2070,10 +2083,6 @@ textarea:focus-visible {
 @media (max-width: 430px) {
   .products-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .product-rail {
-    grid-auto-columns: 84vw;
   }
 
   .cookie-banner .row {

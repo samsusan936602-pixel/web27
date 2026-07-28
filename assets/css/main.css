@@ -2459,3 +2459,78 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+.gallery-mobile-nav {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .product-section {
+    padding-top: 22px;
+  }
+
+  .product-crumbs {
+    margin-bottom: 18px;
+  }
+
+  .pd-layout {
+    gap: 22px;
+  }
+
+  .gallery-main {
+    width: 100%;
+    max-height: min(82vw, 340px);
+    aspect-ratio: 1;
+  }
+
+  .gallery-main img {
+    padding: 14px;
+  }
+
+  .gallery-thumbs {
+    display: none;
+  }
+
+  .gallery-mobile-nav {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .gallery-mobile-nav button {
+    min-height: 40px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+    padding: 8px 13px;
+    color: var(--bark);
+    font-weight: 800;
+  }
+
+  .pd-purchase {
+    padding: 22px 18px;
+  }
+
+  .pd-info h1 {
+    font-size: clamp(1.9rem, 9vw, 2.6rem);
+  }
+
+  .qty-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .qty-row .btn {
+    min-width: 0 !important;
+  }
+
+  .product-description {
+    max-width: 62ch;
+    color: var(--bark-soft);
+    line-height: 1.72;
+  }
+}

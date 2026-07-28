@@ -38,6 +38,8 @@
   $('#crumbs').innerHTML = `<a href="index.html">Home</a><span>/</span><a href="shop.html">Shop</a><span>/</span><a href="shop.html?cat=${p.category}">${SCS.catName(p.category)}</a><span>/</span><span>${SCS.esc(p.title)}</span>`;
 
   const gallery = p.gallery?.length ? p.gallery : [p.image];
+  const hasMultipleImages = gallery.length > 1;
+  let galleryIndex = 0;
   const groups = p.variantGroups?.length ? p.variantGroups : [{ name: p.variants.name, options: p.variants.options }];
   let selectedVariant = SCS.products.resolveVariant(p);
   const selectedOptions = { ...(selectedVariant?.options || {}) };
@@ -51,7 +53,14 @@
   $('#pdLayout').innerHTML = `
     <div class="pd-gallery reveal-l in">
       <div class="gallery-main"><img id="gMain" src="${gallery[0]}" alt="${SCS.esc(p.title)}"></div>
-      <div class="gallery-thumbs">${gallery.map((image, index) => `<button class="${index === 0 ? 'on' : ''}" data-g="${index}" aria-label="View image ${index + 1}"><img src="${image}" alt="" loading="lazy"></button>`).join('')}</div>
+      ${hasMultipleImages ? `
+        <div class="gallery-mobile-nav" aria-label="Product gallery">
+          <button type="button" data-gallery-prev>Previous</button>
+          <span id="galleryCount" aria-live="polite">1 / ${gallery.length}</span>
+          <button type="button" data-gallery-next>Next</button>
+        </div>
+        <div class="gallery-thumbs">${gallery.map((image, index) => `<button class="${index === 0 ? 'on' : ''}" data-g="${index}" aria-label="View image ${index + 1}"><img src="${image}" alt="" loading="lazy"></button>`).join('')}</div>
+      ` : ''}
     </div>
     <div class="pd-info pd-purchase reveal-r in">
       <span class="cat">${SCS.catName(p.category)} · ${SCS.esc(p.sub)}</span>
@@ -86,11 +95,27 @@
       <div id="tabBody"></div>
     </div>`;
 
-  document.querySelectorAll('[data-g]').forEach(button => button.addEventListener('click', () => {
-    document.querySelectorAll('[data-g]').forEach(item => item.classList.remove('on'));
-    button.classList.add('on');
-    $('#gMain').src = gallery[+button.dataset.g];
-  }));
+  function showGalleryImage(index) {
+    galleryIndex = (index + gallery.length) % gallery.length;
+    $('#gMain').src = gallery[galleryIndex];
+    document.querySelectorAll('[data-g]').forEach(item => {
+      item.classList.toggle('on', +item.dataset.g === galleryIndex);
+    });
+    const count = $('#galleryCount');
+    if (count) count.textContent = `${galleryIndex + 1} / ${gallery.length}`;
+  }
+
+  document.querySelectorAll('[data-g]').forEach(button => {
+    button.addEventListener('click', () => showGalleryImage(+button.dataset.g));
+  });
+  document.querySelector('[data-gallery-prev]')?.addEventListener(
+    'click',
+    () => showGalleryImage(galleryIndex - 1),
+  );
+  document.querySelector('[data-gallery-next]')?.addEventListener(
+    'click',
+    () => showGalleryImage(galleryIndex + 1),
+  );
 
   function variantForOptions() {
     return (p.variantItems || []).find(item =>

@@ -5,6 +5,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { ARTICLES } = require('./article-content');
 
 const ROOT = path.join(__dirname, '..');
 const IMG_P = path.join(ROOT, 'assets', 'img', 'products');
@@ -407,23 +408,12 @@ const makers = [
   { name: 'Ruth E.', shop: 'Heritage Homestead Co.', place: 'Lancaster, PA', quote: 'I taught soap making to my three daughters with one studio kit. Now it is a family business.', img: 'assets/img/scenes/maker-7.svg' },
   { name: 'Camille D.', shop: 'Atelier du Sud', place: 'New Orleans, LA', quote: 'Clean cuts, honest tools, fast shipping from Colorado. My repeat customers notice the difference.', img: 'assets/img/scenes/maker-8.svg' },
 ];
-const articles = [
-  { slug: 'how-to-make-soap-at-home', title: 'How to Make Soap at Home: The Complete Beginner Path', tag: 'Soap Making Guide', mins: 12, img: 'assets/img/scenes/article-1.svg', excerpt: 'Cold process, hot process, or melt-and-pour — pick your path, gather your tools, and pour your first batch this weekend.' },
-  { slug: 'choosing-your-first-soap-mold', title: 'Choosing Your First Soap Mold: Shape, Loaf, or Designer?', tag: 'Soap Making Guide', mins: 7, img: 'assets/img/scenes/article-2.svg', excerpt: 'The mold you choose decides your bar size, your curing time, and honestly, your whole aesthetic. Here is how to choose well.' },
-  { slug: 'clean-cuts-every-time', title: 'Clean Cuts Every Time: Wire Cutters vs Knives', tag: 'Tutorials', mins: 6, img: 'assets/img/scenes/article-3.svg', excerpt: 'Drag marks and crumbly edges are a tool problem, not a talent problem. A guide to cutting like a production shop.' },
-  { slug: 'pricing-handmade-soap-for-etsy', title: 'Pricing Handmade Soap for Etsy Without Undervaluing Yourself', tag: 'Business Tips', mins: 9, img: 'assets/img/scenes/article-4.svg', excerpt: 'Materials, time, packaging, fees — the real math behind a bar that sells and a business that lasts.' },
-  { slug: 'packaging-that-sells', title: 'Packaging That Sells: Kraft, Windows, and Labels That Convert', tag: 'Business Tips', mins: 8, img: 'assets/img/scenes/article-5.svg', excerpt: 'Shoppers judge the box before the bar. The packaging system that turns browsers into repeat customers.' },
-  { slug: 'first-farmers-market-checklist', title: 'Your First Farmers Market: The Complete Table Checklist', tag: 'Business Tips', mins: 10, img: 'assets/img/scenes/article-6.svg', excerpt: 'Displays, signage, stock counts, and the one thing most new vendors forget. Walk in prepared.' },
-  { slug: 'curing-and-storing-bars', title: 'Curing and Storing Bars: Racks, Airflow, and Patience', tag: 'Tutorials', mins: 5, img: 'assets/img/scenes/article-7.svg', excerpt: 'Four to six weeks feels long until you set up a proper curing rack system. Then it runs itself.' },
-  { slug: 'from-hobby-to-llc', title: 'From Hobby Kitchen to Small Batch Brand', tag: 'Business Tips', mins: 11, img: 'assets/img/scenes/article-8.svg', excerpt: 'When to formalize, what to buy first, and how to keep the joy while the orders grow.' },
-];
-
 /* ---------- write data files ---------- */
 const w = (f, name, data) => fs.writeFileSync(path.join(DATA, f), `window.${name} = ${JSON.stringify(data, null, 1)};\n`);
 w('products.js', 'SCS_PRODUCTS', products);
 w('categories.js', 'SCS_CATEGORIES', CATS.map(c => ({ ...c, image: `assets/img/scenes/${c.id}-1.svg`, count: COUNT[c.id] })));
 w('makers.js', 'SCS_MAKERS', makers);
-w('articles.js', 'SCS_ARTICLES', articles);
+w('articles.js', 'SCS_ARTICLES', ARTICLES);
 
 console.log(`Generated ${products.length} products across ${CATS.length} categories.`);
 CATS.forEach(c => console.log(`  ${c.id}: ${COUNT[c.id]} SKUs`));

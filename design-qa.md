@@ -86,6 +86,27 @@
    - Fixes: changed reveal motion to vertical-only, bounded the mobile filter panel, shortened the product gallery, tightened header/cookie controls, and rebalanced mobile typography.
    - Post-fix evidence: `output/playwright/redesign/mobile-pages-montage.png` and the 100-check browser matrix.
 
+## Scoped Maker Stories QA — 2026-07-28
+
+- Source visual truth: `C:/Users/app/AppData/Local/Temp/codex-clipboard-6f8ae1da-f193-47d7-ac88-05bc52adaca1.png`.
+- Implementation screenshots:
+  - `output/playwright/maker-stories-after-1274.png`
+  - `output/playwright/maker-stories-after-390.png`
+- Full-view comparison evidence: `output/playwright/maker-stories-before-after.png` (source above, revised implementation below).
+- Viewport and density:
+  - Source: 1272 × 568 px screenshot of the desktop homepage section.
+  - Desktop implementation: 1226 × 913 px section capture inside a 1274 × 900 CSS viewport, device scale factor 1.
+  - Mobile implementation: 362 × 1373 px section capture inside a 390 × 900 CSS viewport, device scale factor 1.
+  - The comparison montage normalizes both desktop sections to 1226 px width without cropping; the increased implementation height is intentional and comes from separating readable story copy from the imagery.
+- State: public homepage, maker-story content loaded, reveal animation complete, four catalog images loaded.
+- Focused region evidence: the maker-story section is itself the complete scoped region; the individual desktop and mobile captures are large enough to inspect typography, image treatment, card borders, bylines, and text wrapping without a second crop.
+- Earlier P1 finding: pale SVG scenes became visually blank against the section background and the dark quote overlay hid most of each image.
+- Earlier P2 finding: equal four-card repetition gave all stories the same priority while variable quote lengths created unstable text and attribution baselines.
+- Fixes made: replaced homepage-only story SVGs with relevant real catalog photography through `SCS.products.byCategory`; created one featured story plus three compact stories; moved all copy to solid paper panels; added separate byline dividers; retained the original quotes, names, places, and community link.
+- Post-fix evidence: the desktop section has a clear primary story, fully visible product photography, and stable text panels; the 390 px version collapses without overflow and keeps all four stories readable.
+- Browser evidence: 0 console errors, 0 broken images, 0 horizontal overflow at 390 and 1274 px.
+- Findings: no actionable P0, P1, or P2 findings remain.
+
 ## Implementation Checklist
 
 - [x] Global tokens, grid, typography, controls, forms, cards, and state styles unified.

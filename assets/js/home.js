@@ -97,14 +97,29 @@
   addEventListener('scroll', driveProcess, { passive: true });
   driveProcess();
 
-  /* makers */
-  $('#makerGrid').innerHTML = SCS_MAKERS.slice(0, 4).map(m => `
+  /* maker stories with relevant real catalog photography */
+  const makerProductTargets = [
+    { category: 'cutting', match: /wire|cutter/i },
+    { category: 'kits', match: /starter|kit/i },
+    { category: 'molds', match: /square basic silicone mold/i },
+    { category: 'packaging', match: /box|packag/i },
+  ];
+  const makerStories = makerProductTargets.map((target, index) => {
+    const candidates = SCS.products.byCategory(target.category).filter(product => product.stock > 0 && product.image);
+    const product = candidates.find(item => target.match.test(item.title)) || candidates[0];
+    return product ? { ...SCS_MAKERS[index], product } : null;
+  }).filter(Boolean);
+  $('#makerGrid').innerHTML = makerStories.map(story => `
     <article class="maker-card">
-      <img src="${m.img}" alt="Soap bars made by ${SCS.esc(m.name)}" loading="lazy">
+      <div class="maker-media">
+        <img src="${story.product.image}" alt="Soap making supply featured in ${SCS.esc(story.name)}'s story" loading="lazy">
+      </div>
       <div class="quote">
-        <p>“${SCS.esc(m.quote)}”</p>
-        <b>${SCS.esc(m.name)} · ${SCS.esc(m.shop)}</b>
-        <span>${SCS.esc(m.place)}</span>
+        <p>“${SCS.esc(story.quote)}”</p>
+        <div class="maker-byline">
+          <b>${SCS.esc(story.name)} · ${SCS.esc(story.shop)}</b>
+          <span>${SCS.esc(story.place)}</span>
+        </div>
       </div>
     </article>`).join('');
 

@@ -1,0 +1,107 @@
+# SoapCraft Studio Design QA
+
+## Comparison Target
+
+- Source visual truth:
+  - `C:/Users/app/AppData/Local/Temp/soapcraft-reference-audit-20260728/makesy-soap-nojs.png`
+  - `C:/Users/app/AppData/Local/Temp/soapcraft-reference-audit-20260728/candlescience.png`
+  - `C:/Users/app/AppData/Local/Temp/soapcraft-reference-audit-20260728/mountain-rose.png`
+- Rendered implementation:
+  - `output/playwright/redesign/home-1440x1100.png`
+  - `output/playwright/redesign/home-390.png`
+  - `output/playwright/redesign/shop-1440.png`
+  - `output/playwright/redesign/shop-390.png`
+  - `output/playwright/redesign/product-1440.png`
+  - `output/playwright/redesign/product-390.png`
+  - `output/playwright/redesign/cart-1440.png`
+  - `output/playwright/redesign/checkout-1440.png`
+  - `output/playwright/redesign/checkout-390.png`
+- Browser: Google Chrome through Playwright CLI.
+- State: public storefront, accepted cookie consent, populated cart for cart/checkout captures, first checkout step.
+- Density normalization: CSS pixel screenshots at device scale factor 1. The three source captures and the normalized home implementation are each 1440 × 1100 px. The comparison montage scales every quadrant equally to 720 × 550 px; no unequal crop or density conversion was used.
+
+## Full-view Comparison Evidence
+
+- `output/playwright/redesign/reference-comparison-final.png`
+  - Top-left: Makesy
+  - Top-right: CandleScience
+  - Bottom-left: Mountain Rose Herbs
+  - Bottom-right: SoapCraft Studio implementation
+- Viewport: 1440 × 1100 CSS px.
+- Source pixels: 1440 × 1100 each.
+- Implementation pixels: 1440 × 1100.
+- The implementation intentionally combines the references instead of cloning one source: the photographic hero emphasis comes from Makesy, the supplier navigation and catalog density from CandleScience, and the natural cream/olive material treatment and restrained surfaces from Mountain Rose Herbs.
+
+## Focused Region Evidence
+
+- `output/playwright/redesign/core-pages-montage.png` compares the latest 1440 × 1000 home, shop, product, and checkout views at equal scale.
+- `output/playwright/redesign/mobile-pages-montage.png` compares the latest 390 × 844 home, shop, product, and checkout views at equal scale.
+- Individual screenshots listed above were inspected at original resolution for typography, icons, image sharpness, form alignment, product controls, and mobile clipping.
+
+## Findings
+
+- No actionable P0, P1, or P2 findings remain.
+- [P3] Mobile shop filters occupy most of the first catalog scroll.
+  - Location: `shop.html`, `.filters` at 320–430 px.
+  - Evidence: the complete supplier filter set is preserved in a bounded, internally scrollable panel before the result grid.
+  - Impact: products begin after one short scroll, but filters remain usable and the page has no clipping or horizontal overflow.
+  - Follow-up: if a behavior change is approved later, replace the always-visible panel with an accessible “Filter products” disclosure; this was not added because the current scope excludes new filtering behavior.
+
+## Required Fidelity Surfaces
+
+- Fonts and typography: display serif and compact sans-serif UI roles are consistent across the header, commerce pages, forms, policies, and mobile layouts. Heading scale, line height, optical weight, wrapping, and uppercase eyebrow tracking were checked at 320, 360, 390, 768, and 1440 px.
+- Spacing and layout rhythm: the 12-column container logic, section gaps, card padding, borders, restrained radii, and low-elevation surfaces remain consistent. No tested page has horizontal overflow.
+- Colors and visual tokens: cream, olive, bark, warm white, line, active, success, and error treatments map consistently to the SoapCraft brand. Text and controls retain readable contrast.
+- Image quality and asset fidelity: the hero uses a dedicated 1586 × 992 photorealistic WebP workshop scene with no text, logo, watermark, or fake SKU. Catalog cards and menus use the existing real product images. All rendered images loaded successfully with no distortion or broken state.
+- Copy and content: product descriptions, policies, prices, SKUs, variants, materials, source links, and page copy were preserved. Only layout order and presentation classes changed.
+- Icons and controls: the existing coherent line-icon family was retained; cart, account, search, menu, trust, payment, quantity, and navigation controls align correctly and expose visible focus states.
+- Accessibility and responsiveness: keyboard focus styles, labels, semantic buttons, touch targets, reduced-motion handling, text wrapping, and 320–1440 px resilience were inspected. Cookie, breadcrumbs, grids, forms, buttons, and summaries do not clip.
+
+## Interaction and Runtime Evidence
+
+- Search overlay returned matching products.
+- Category filter and ascending price sort updated the catalog correctly.
+- Product variant selection, quantity increment, and add-to-cart succeeded.
+- Cart quantity update and `MAKER10` promo application succeeded.
+- Information, shipping, payment, and order-confirmation checkout states completed successfully.
+- Cookie consent persisted after reload.
+- Console errors: 0.
+- Page errors: 0.
+- Resource responses at 400 or above: 0.
+- Browser matrix: 20 pages × 5 widths = 100 successful HTTP/layout checks; all pages returned 200 with zero broken images and zero horizontal overflow.
+
+## Comparison History
+
+1. Initial review
+   - Earlier finding: P1 — the homepage looked like a generic template and lacked a credible product-supply setting.
+   - Earlier finding: P1 — a floating promotional kit card competed with the main value proposition and read as fabricated merchandise.
+   - Fixes: introduced the generated Colorado workshop hero, rebuilt the hierarchy around a solid editorial copy panel, removed the floating card from presentation, and moved catalog imagery to real imported product photos.
+   - Post-fix evidence: `output/playwright/redesign/reference-comparison-final.png`.
+2. Commerce refinement
+   - Earlier finding: P2 — shop and product pages lacked supplier-level density and the product purchase action followed too much descriptive content.
+   - Fixes: added the compact supplier catalog structure; normalized product image ratios; moved price, options, SKU, quantity, and add-to-cart into the first desktop product view; retained the complete original description in the details panel.
+   - Post-fix evidence: `output/playwright/redesign/core-pages-montage.png`.
+3. Responsive refinement
+   - Earlier finding: P2 — horizontal reveal transforms caused transient mobile overflow; mobile filter/gallery regions were too tall; cookie actions were oversized.
+   - Fixes: changed reveal motion to vertical-only, bounded the mobile filter panel, shortened the product gallery, tightened header/cookie controls, and rebalanced mobile typography.
+   - Post-fix evidence: `output/playwright/redesign/mobile-pages-montage.png` and the 100-check browser matrix.
+
+## Implementation Checklist
+
+- [x] Global tokens, grid, typography, controls, forms, cards, and state styles unified.
+- [x] Shared header, search, cart controls, mobile navigation, cookie banner, and footer refined.
+- [x] Home, shop, product, cart, and checkout layouts rebuilt without changing business behavior.
+- [x] Content, account, contact, and root policy pages aligned to the same visual system.
+- [x] Real catalog imagery retained; AI used only for the non-product brand scene.
+- [x] 150 products and 281 variant SKUs preserved.
+- [x] JavaScript syntax, SVG/XML parsing, scraper tests, API tests, browser interactions, resources, and responsive layouts verified.
+
+## Open Questions
+
+- None.
+
+## Follow-up Polish
+
+- A future behavior-focused pass could collapse the mobile supplier filters into a disclosure, but this is not required for the current visual-only scope.
+
+final result: passed

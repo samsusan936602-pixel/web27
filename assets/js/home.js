@@ -37,9 +37,10 @@
   const doors = ['kits', 'molds', 'cutting', 'business'];
   $('#catGrid').innerHTML = doors.map(id => {
     const c = SCS_CATEGORIES.find(x => x.id === id);
+    const representative = SCS.products.byCategory(c.id).find(product => product.image);
     return `
       <a class="cat-card" href="shop.html?cat=${c.id}">
-        <img src="${c.image}" alt="${SCS.esc(c.name)}" loading="lazy">
+        <img src="${representative?.image || c.image}" alt="${SCS.esc(c.name)}" loading="lazy">
         <span class="count-pill">${c.count} products</span>
         <div class="veil"></div>
         <div class="cap">

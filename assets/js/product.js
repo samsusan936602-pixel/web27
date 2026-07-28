@@ -51,16 +51,15 @@
     </div>`).join('');
 
   $('#pdLayout').innerHTML = `
-    <div class="reveal-l in">
+    <div class="pd-gallery reveal-l in">
       <div class="gallery-main"><img id="gMain" src="${gallery[0]}" alt="${SCS.esc(p.title)}"></div>
       <div class="gallery-thumbs">${gallery.map((image, index) => `<button class="${index === 0 ? 'on' : ''}" data-g="${index}" aria-label="View image ${index + 1}"><img src="${image}" alt="" loading="lazy"></button>`).join('')}</div>
     </div>
-    <div class="pd-info reveal-r in">
+    <div class="pd-info pd-purchase reveal-r in">
       <span class="cat">${SCS.catName(p.category)} · ${SCS.esc(p.sub)}</span>
       <h1>${SCS.esc(p.title)}</h1>
       ${rating(p)}
       <div class="pd-price" id="priceBox"></div>
-      <p style="color:var(--bark-soft)">${SCS.esc(p.description)}</p>
       <div id="variantGroups">${optionMarkup}</div>
       <div class="qty-row">
         <div class="qty-stepper">
@@ -79,6 +78,8 @@
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Source-backed specifications</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Real product photography</div>
       </div>
+    </div>
+    <div class="pd-detail-panel">
       <div class="tabs" id="tabs">
         <button class="on" data-tab="d">Details</button>
         <button data-tab="s">Specifications</button>

@@ -44,6 +44,8 @@
 
   const CATS = window.SCS_CATEGORIES || [];
   const page = document.body.dataset.page || '';
+  const megaFeatureProduct = SCS.products.byCategory('kits').find(product => /kit/i.test(product.title))
+    || SCS.products.byCategory('kits')[0];
 
   /* ---------- header ---------- */
   const megaCols = [
@@ -65,7 +67,7 @@
           <div class="mega" role="menu">
             ${megaCols.map(col => `<div><h5>${col.title}</h5><ul>${col.links.map(l => `<li><a href="${l.h}">${l.t}</a></li>`).join('')}</ul></div>`).join('')}
             <div class="feature">
-              <img src="assets/img/scenes/kits-1.svg" alt="Soap making starter kit" loading="lazy">
+              <img src="${megaFeatureProduct?.image || 'assets/img/scenes/kits-1.svg'}" alt="Soap making starter kit" loading="lazy">
               <b>New here? Start with a kit.</b>
               <span style="font-size:.85rem;color:var(--bark-soft)">Everything for your first batch, one box.</span>
               <a class="link-arrow" href="shop.html?cat=kits">Shop starter kits ${icon('arrow')}</a>

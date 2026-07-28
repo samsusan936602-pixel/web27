@@ -96,6 +96,27 @@ class ProductContentPolicyTests(unittest.TestCase):
         )
         self.assertIn("conflicting-return-policy", violations)
 
+    def test_removes_a_different_known_supplier_from_visible_copy(self):
+        cleaned = sanitize_product_description(
+            (
+                "Solid, one-piece stainless steel construction. "
+                "This cutter is included in our Soap Equipment Set."
+            ),
+            "PureNature",
+            title="Straight Blade Soap Cutter",
+            material="Stainless steel",
+            specs={"Blade": "Straight"},
+        )
+        self.assertNotIn("Soap Equipment", cleaned)
+        self.assertEqual(
+            find_copy_violations(
+                "Straight Blade Soap Cutter",
+                cleaned,
+                "PureNature",
+            ),
+            [],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

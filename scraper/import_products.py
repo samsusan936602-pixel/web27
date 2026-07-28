@@ -18,6 +18,11 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scraper.catalog import CATEGORY_QUOTAS, clean_text, slugify
+from scraper.content_policy import (
+    find_copy_violations,
+    sanitize_product_description,
+    sanitize_product_title,
+)
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -110,7 +115,12 @@ def _build_site_catalog(
     catalog: list[dict[str, Any]] = []
     for index, record in enumerate(records, start=1):
         category = clean_text(record["category"])
-        title = clean_text(record["title"])
+        source = dict(record.get("source") or {})
+        source_site = clean_text(source.get("site"))
+        title = sanitize_product_title(
+            clean_text(record["title"]),
+            source_site,
+        )
         base_slug = clean_text(record.get("slug")) or slugify(title)
         slug = f"{base_slug}-{index}"
         destination_dir = stage_images / category
@@ -161,9 +171,19 @@ def _build_site_catalog(
             if clean_text(key) and clean_text(value)
         }
         material = clean_text(record.get("material"))
-        description = clean_text(record.get("description")) or clean_text(
-            f"{title}. Material: {material}."
+        description = sanitize_product_description(
+            clean_text(record.get("description")),
+            source_site,
+            title=title,
+            material=material,
+            specs=specs,
         )
+        violations = find_copy_violations(title, description, source_site)
+        if violations:
+            raise ValueError(
+                f"{title}: buyer-visible copy violates policy: "
+                + ", ".join(violations)
+            )
 
         catalog.append(
             {
@@ -195,7 +215,7 @@ def _build_site_catalog(
                 "seo": clean_text(
                     f"{title} soap making {category} {record.get('material', '')}"
                 ),
-                "source": dict(record.get("source") or {}),
+                "source": source,
             }
         )
     return catalog

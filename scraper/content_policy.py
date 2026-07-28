@@ -83,13 +83,41 @@ def _aliases(source_site: str) -> tuple[str, ...]:
     return tuple(alias for alias in aliases if clean_text(alias))
 
 
+def _all_aliases(source_site: str = "") -> tuple[str, ...]:
+    aliases = {
+        clean_text(alias)
+        for values in SUPPLIER_ALIASES.values()
+        for alias in values
+        if clean_text(alias)
+    }
+    aliases.update(_aliases(source_site))
+    return tuple(sorted(aliases, key=len, reverse=True))
+
+
+def _contains_alias(text: str, aliases: tuple[str, ...]) -> bool:
+    return any(
+        re.search(
+            rf"(?<!\w){re.escape(alias)}(?!\w)",
+            text,
+            re.IGNORECASE,
+        )
+        for alias in aliases
+    )
+
+
 def _contains_any(text: str, patterns: tuple[str, ...]) -> bool:
     return any(re.search(pattern, text, re.IGNORECASE) for pattern in patterns)
 
 
-def _remove_aliases(text: str, source_site: str) -> str:
+def _remove_aliases(
+    text: str,
+    source_site: str,
+    *,
+    include_all_known: bool = False,
+) -> str:
     cleaned = text
-    for alias in sorted(_aliases(source_site), key=len, reverse=True):
+    aliases = _all_aliases(source_site) if include_all_known else _aliases(source_site)
+    for alias in sorted(aliases, key=len, reverse=True):
         cleaned = re.sub(
             rf"(?<!\w){re.escape(alias)}(?!\w)",
             "",
@@ -116,7 +144,13 @@ def _sentences(text: str) -> list[str]:
 
 
 def sanitize_product_title(title: str, source_site: str) -> str:
-    cleaned = _repair(_remove_aliases(clean_text(title), source_site))
+    cleaned = _repair(
+        _remove_aliases(
+            clean_text(title),
+            source_site,
+            include_all_known=True,
+        )
+    )
     cleaned = re.sub(r"^[\"“”'*·|\-–—\s]+", "", cleaned)
     cleaned = re.sub(r"[\"“”'*·|\-–—\s]+$", "", cleaned)
     return cleaned or "Soap Making Supply"
@@ -148,12 +182,23 @@ def sanitize_product_description(
     specs: Mapping[str, object] | None = None,
 ) -> str:
     kept = []
+    source_aliases = {
+        alias.casefold()
+        for alias in _aliases(source_site)
+    }
+    other_aliases = tuple(
+        alias
+        for alias in _all_aliases()
+        if alias.casefold() not in source_aliases
+    )
     for sentence in _sentences(clean_text(description)):
         if _contains_any(sentence, POLICY_PATTERNS):
             continue
         if _contains_any(sentence, CONTACT_PATTERNS):
             continue
         if _contains_any(sentence, UNVERIFIED_SUPPLIER_CLAIMS):
+            continue
+        if _contains_alias(sentence, other_aliases):
             continue
         sentence = _repair(_remove_aliases(sentence, source_site))
         if sentence and re.search(r"\w", sentence, re.UNICODE):
@@ -176,14 +221,7 @@ def find_copy_violations(
 ) -> list[str]:
     visible = f"{clean_text(title)} {clean_text(description)}"
     violations = []
-    if any(
-        re.search(
-            rf"(?<!\w){re.escape(alias)}(?!\w)",
-            visible,
-            re.IGNORECASE,
-        )
-        for alias in _aliases(source_site)
-    ):
+    if _contains_alias(visible, _all_aliases(source_site)):
         violations.append("third-party-brand")
     if _contains_any(visible, POLICY_PATTERNS):
         violations.append("conflicting-return-policy")

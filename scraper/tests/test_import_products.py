@@ -5,6 +5,7 @@ from pathlib import Path
 
 from scraper.catalog import CATEGORY_QUOTAS
 from scraper.import_products import import_catalog
+from scraper.sanitize_existing_catalog import sanitize_catalog_file
 
 
 class ProductImporterTests(unittest.TestCase):
@@ -59,6 +60,63 @@ class ProductImporterTests(unittest.TestCase):
             self.assertTrue(first["image"].startswith("assets/img/products/kits/"))
             self.assertFalse(Path(first["image"]).is_absolute())
             self.assertTrue((root / first["image"]).exists())
+            self.assertNotIn("Fixture Supplier", first["title"])
+            self.assertNotIn("Fixture Supplier", first["description"])
+            self.assertNotIn("ALL SALES ARE FINAL", first["description"])
+            self.assertNotIn("accept returns", first["description"])
+            self.assertIn("Country of origin: United States", first["description"])
+
+    def test_existing_catalog_migration_changes_only_title_and_description(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            products_path = root / "data" / "products.js"
+            backup_root = root / "scraper" / "out" / "backup"
+            products_path.parent.mkdir(parents=True)
+            original = [{
+                "id": 1,
+                "sku": "CUT-1",
+                "title": "VEVOR Adjustable Soap Cutter",
+                "description": (
+                    "VEVOR stainless steel cutter. ALL SALES ARE FINAL. "
+                    "Country of origin: China."
+                ),
+                "material": "Stainless steel",
+                "specs": {"Width": "12 in"},
+                "price": 49.0,
+                "variantItems": [{"sku": "CUT-1", "price": 49.0}],
+                "image": "assets/img/products/cutting/cutter.webp",
+                "source": {
+                    "site": "VEVOR",
+                    "url": "https://example.test/cutter",
+                },
+            }]
+            products_path.write_text(
+                "window.SCS_PRODUCTS = "
+                + json.dumps(original, ensure_ascii=False, indent=2)
+                + ";\n",
+                encoding="utf-8",
+            )
+
+            report = sanitize_catalog_file(
+                products_path=products_path,
+                backup_root=backup_root,
+                apply=True,
+            )
+
+            migrated = json.loads(
+                products_path.read_text(encoding="utf-8")
+                .removeprefix("window.SCS_PRODUCTS = ")
+                .removesuffix(";\n")
+            )
+            self.assertEqual(report["changed"], 1)
+            self.assertEqual(migrated[0]["title"], "Adjustable Soap Cutter")
+            self.assertNotIn("ALL SALES ARE FINAL", migrated[0]["description"])
+            for key in (
+                "id", "sku", "material", "specs", "price",
+                "variantItems", "image", "source",
+            ):
+                self.assertEqual(migrated[0][key], original[0][key])
+            self.assertTrue(Path(report["backup"]).is_file())
 
     @staticmethod
     def make_catalog(staged_image: Path):
@@ -73,7 +131,11 @@ class ProductImporterTests(unittest.TestCase):
                         "slug": f"{category}-fixture-{index}",
                         "category": category,
                         "title": f"{category.title()} Fixture Product {index}",
-                        "description": "Source-backed stainless steel maker tool.",
+                        "description": (
+                            "Fixture Supplier stainless steel maker tool. "
+                            "ALL SALES ARE FINAL. We do not accept returns. "
+                            "Country of origin: United States."
+                        ),
                         "material": "Stainless steel",
                         "specs": {"Material": "Stainless steel"},
                         "source": {

@@ -8,7 +8,13 @@ const shop = fs.readFileSync(path.join(root, 'assets', 'js', 'shop.js'), 'utf8')
 
 assert.match(product, /p\.gallery/);
 assert.match(product, /variantItems/);
-assert.match(product, /source\?\.url/);
+assert.doesNotMatch(product, /sourceName/);
+assert.doesNotMatch(product, /sourceUrl/);
+assert.doesNotMatch(product, /View original product information/);
+assert.doesNotMatch(product, />Source<\/td>/);
+assert.doesNotMatch(product, /newly sourced item/i);
+assert.match(product, /Detailed product specifications/);
+assert.match(product, /This item has not received a customer review yet/);
 assert.doesNotMatch(product, /p\.scenes/);
 assert.doesNotMatch(product, /Marisol V\./);
 assert.doesNotMatch(product, /Ships from Colorado/);

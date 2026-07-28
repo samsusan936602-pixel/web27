@@ -41,8 +41,6 @@
   const groups = p.variantGroups?.length ? p.variantGroups : [{ name: p.variants.name, options: p.variants.options }];
   let selectedVariant = SCS.products.resolveVariant(p);
   const selectedOptions = { ...(selectedVariant?.options || {}) };
-  const sourceName = SCS.esc(p.source?.site || 'Source catalog');
-  const sourceUrl = SCS.esc(p.source?.url || '#');
 
   const optionMarkup = groups.map((group, groupIndex) => `
     <div class="variant-group">
@@ -75,7 +73,7 @@
       <div class="pd-perks">
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Free US shipping over $75</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3 4.5 6v5c0 4.6 3.2 8.4 7.5 10 4.3-1.6 7.5-5.4 7.5-10V6z"/><path d="m9 12 2 2 4-4"/></svg>7-day easy returns</div>
-        <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Source-backed specifications</div>
+        <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Detailed product specifications</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Real product photography</div>
       </div>
     </div>
@@ -144,10 +142,10 @@
   const reviewItems = p.reviewItems || [];
   const reviewBody = reviewItems.length
     ? reviewItems.map(review => `<div class="review"><b>${SCS.esc(review.title)}</b><p style="color:var(--bark-soft);margin-top:6px">${SCS.esc(review.body)}</p></div>`).join('')
-    : '<div class="empty-state"><h3 class="h-3">No customer reviews yet</h3><p class="lead" style="margin:8px auto 0">This newly sourced item has not received a SoapCraft Studio review.</p></div>';
+    : '<div class="empty-state"><h3 class="h-3">No customer reviews yet</h3><p class="lead" style="margin:8px auto 0">This item has not received a customer review yet.</p></div>';
   const tabBodies = {
-    d: `<p style="color:var(--bark-soft);max-width:62ch">${SCS.esc(p.description)}</p><p style="margin-top:16px"><a href="${sourceUrl}" target="_blank" rel="noopener noreferrer">View original product information from ${sourceName}</a></p>`,
-    s: `<table class="spec-table">${Object.entries(p.specs || {}).map(([key, value]) => `<tr><td>${SCS.esc(key)}</td><td>${SCS.esc(value)}</td></tr>`).join('')}<tr><td>SKU</td><td id="activeSku">${SCS.esc(selectedVariant?.sku || p.sku)}</td></tr><tr><td>Source</td><td><a href="${sourceUrl}" target="_blank" rel="noopener noreferrer">${sourceName}</a></td></tr></table>`,
+    d: `<p class="product-description">${SCS.esc(p.description)}</p>`,
+    s: `<table class="spec-table">${Object.entries(p.specs || {}).map(([key, value]) => `<tr><td>${SCS.esc(key)}</td><td>${SCS.esc(value)}</td></tr>`).join('')}<tr><td>SKU</td><td id="activeSku">${SCS.esc(selectedVariant?.sku || p.sku)}</td></tr></table>`,
     r: reviewBody,
   };
   const showTab = key => {

@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scraper.catalog import CATEGORY_QUOTAS
+from scraper.catalog import CATALOG_SIZE, CATEGORY_IDS
 from scraper.import_products import import_catalog
 from scraper.sanitize_existing_catalog import sanitize_catalog_file
 
@@ -14,6 +14,7 @@ class ProductImporterTests(unittest.TestCase):
             root = Path(directory)
             raw_path = root / "scraper" / "out" / "raw_products.json"
             products_path = root / "data" / "products.js"
+            categories_path = root / "data" / "categories.js"
             images_dir = root / "assets" / "img" / "products"
             backup_dir = root / "scraper" / "out" / "backup"
             staged_image = root / "scraper" / "out" / "staged.webp"
@@ -26,6 +27,22 @@ class ProductImporterTests(unittest.TestCase):
                 'window.SCS_PRODUCTS = [{"id":999,"title":"Old"}];\n',
                 encoding="utf-8",
             )
+            categories_path.write_text(
+                "window.SCS_CATEGORIES = "
+                + json.dumps([
+                    {
+                        "id": category,
+                        "name": category.title(),
+                        "blurb": "Old copy",
+                        "subs": [],
+                        "image": f"assets/img/scenes/{category}-1.svg",
+                        "count": 0,
+                    }
+                    for category in CATEGORY_IDS
+                ])
+                + ";\n",
+                encoding="utf-8",
+            )
             (images_dir / "old.svg").write_text("<svg/>", encoding="utf-8")
             raw_path.write_text(
                 json.dumps(self.make_catalog(staged_image)),
@@ -35,14 +52,16 @@ class ProductImporterTests(unittest.TestCase):
             report = import_catalog(
                 raw_path=raw_path,
                 products_path=products_path,
+                categories_path=categories_path,
                 images_dir=images_dir,
                 backup_root=backup_dir,
             )
 
-            self.assertEqual(report["catalogTotal"], 150)
-            self.assertEqual(report["perCategory"], CATEGORY_QUOTAS)
+            self.assertEqual(report["catalogTotal"], CATALOG_SIZE)
+            self.assertEqual(sum(report["perCategory"].values()), CATALOG_SIZE)
             self.assertFalse((images_dir / "old.svg").exists())
             self.assertTrue((Path(report["backup"]) / "products.js").exists())
+            self.assertTrue((Path(report["backup"]) / "categories.js").exists())
             self.assertTrue(
                 (Path(report["backup"]) / "product-images" / "old.svg").exists()
             )
@@ -51,13 +70,14 @@ class ProductImporterTests(unittest.TestCase):
             catalog = json.loads(
                 source.removeprefix("window.SCS_PRODUCTS = ").removesuffix(";\n")
             )
-            self.assertEqual(len(catalog), 150)
+            self.assertEqual(len(catalog), CATALOG_SIZE)
             first = catalog[0]
             self.assertEqual(first["variantItems"][1]["sku"], "SKU-1-B")
             self.assertEqual(first["variantItems"][1]["price"], 14.5)
             self.assertEqual(first["source"]["site"], "Fixture Supplier")
             self.assertEqual(first["gallery"], [first["image"]])
-            self.assertTrue(first["image"].startswith("assets/img/products/kits/"))
+            self.assertEqual(first["category"], "molds")
+            self.assertTrue(first["image"].startswith("assets/img/products/molds/"))
             self.assertFalse(Path(first["image"]).is_absolute())
             self.assertTrue((root / first["image"]).exists())
             self.assertNotIn("Fixture Supplier", first["title"])
@@ -65,6 +85,24 @@ class ProductImporterTests(unittest.TestCase):
             self.assertNotIn("ALL SALES ARE FINAL", first["description"])
             self.assertNotIn("accept returns", first["description"])
             self.assertIn("Country of origin: United States", first["description"])
+            self.assertEqual(
+                first["processingTime"],
+                "In stock — usually ships in 1–2 business days.",
+            )
+
+            categories = json.loads(
+                categories_path.read_text(encoding="utf-8")
+                .removeprefix("window.SCS_CATEGORIES = ")
+                .removesuffix(";\n")
+            )
+            self.assertEqual(
+                sum(category["count"] for category in categories),
+                CATALOG_SIZE,
+            )
+            self.assertEqual(
+                next(item for item in categories if item["id"] == "business")["name"],
+                "Commercial Production",
+            )
 
     def test_existing_catalog_migration_changes_only_title_and_description(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -121,16 +159,19 @@ class ProductImporterTests(unittest.TestCase):
     @staticmethod
     def make_catalog(staged_image: Path):
         records = []
-        index = 0
-        for category, quota in CATEGORY_QUOTAS.items():
-            for _ in range(quota):
-                index += 1
-                records.append(
+        for offset in range(CATALOG_SIZE):
+            index = offset + 1
+            category = CATEGORY_IDS[offset % len(CATEGORY_IDS)]
+            title = f"{category.title()} Fixture Product {index}"
+            if index == 1:
+                category = "kits"
+                title = "Goliath Slab Soap Mold with Silicone Liner"
+            records.append(
                     {
                         "id": index,
                         "slug": f"{category}-fixture-{index}",
                         "category": category,
-                        "title": f"{category.title()} Fixture Product {index}",
+                        "title": title,
                         "description": (
                             "Fixture Supplier stainless steel maker tool. "
                             "ALL SALES ARE FINAL. We do not accept returns. "

@@ -1,6 +1,11 @@
 /* SoapCraft Studio — cart page */
 (function () {
   const root = document.getElementById('cartRoot');
+  const processingFor = line => (
+    SCS.products.byId(line.productId)?.processingTime
+    || line.processingTime
+    || 'See the product page for processing time.'
+  );
 
   function render() {
     const lines = SCS.cart.lines();
@@ -26,10 +31,11 @@
               <div>
                 <div class="t"><a href="product.html?slug=${l.slug}">${SCS.esc(l.title)}</a></div>
                 <div class="v">${SCS.esc(l.variant || '')} · ${SCS.money(l.price)} each</div>
+                <div class="line-processing">${SCS.esc(processingFor(l))}</div>
                 <div class="qty-stepper" style="margin-top:10px;transform:scale(.88);transform-origin:left">
-                  <button data-dec="${l.lineId}">−</button><input value="${l.qty}" readonly><button data-inc="${l.lineId}">+</button>
+                  <button type="button" data-dec="${l.lineId}" aria-label="Decrease quantity for ${SCS.esc(l.title)}">−</button><input value="${l.qty}" readonly aria-label="Quantity for ${SCS.esc(l.title)}"><button type="button" data-inc="${l.lineId}" aria-label="Increase quantity for ${SCS.esc(l.title)}">+</button>
                 </div>
-                <a class="rm" data-rm="${l.lineId}">Remove</a>
+                <button type="button" class="rm" data-rm="${l.lineId}" aria-label="Remove ${SCS.esc(l.title)} from cart">Remove</button>
               </div>
               <div class="line-total price" style="text-align:right">${SCS.money(l.price * l.qty)}</div>
             </div>`).join('')}
@@ -44,12 +50,12 @@
           <div class="sum-row"><span>Subtotal</span><span>${SCS.money(t.sub)}</span></div>
           ${t.discount ? `<div class="sum-row" style="color:var(--olive)"><span>Discount (${t.promo.code})</span><span>−${SCS.money(t.discount)}</span></div>` : ''}
           <div class="sum-row"><span>Shipping</span><span>${t.shipping === 0 ? 'FREE' : SCS.money(t.shipping)}</span></div>
-          <div class="sum-row"><span>Est. tax (CO)</span><span>${SCS.money(t.tax)}</span></div>
+          <div class="sum-row"><span>Tax calculated at checkout</span><span>—</span></div>
           <div class="sum-row total"><span>Total</span><span>${SCS.money(t.total)}</span></div>
           <a class="btn btn-primary btn-block btn-lg" href="checkout.html" style="margin-top:18px">Proceed to Checkout <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <div class="trust-row">
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3 4.5 6v5c0 4.6 3.2 8.4 7.5 10 4.3-1.6 7.5-5.4 7.5-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Secure checkout</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Ships in 1–2 days</span>
+            <span>Demo checkout — no charge</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Processing time shown per item</span>
             <span>7-day returns</span>
           </div>
           <div class="payment-icons" style="justify-content:center;margin-top:14px">${SCS_PAY.visa}${SCS_PAY.mc}${SCS_PAY.amex}${SCS_PAY.paypal}${SCS_PAY.applepay}</div>

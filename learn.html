@@ -39,6 +39,7 @@
 const tags = ['All', 'Soap Making Guide', 'Tutorials', 'Business Tips'];
 const chips = document.getElementById('tagChips');
 const grid = document.getElementById('articleGrid');
+const articles = SCS.articles.all();
 
 function articleCard(article) {
   const cover = SCS_CONTENT_MEDIA.articleProduct(article);
@@ -57,7 +58,7 @@ function render(tag) {
   chips.innerHTML = tags.map(item =>
     `<button class="chip ${item === tag ? 'on' : ''}" data-t="${item}">${item}</button>`
   ).join('');
-  const start = SCS_ARTICLES.find(article =>
+  const start = articles.find(article =>
     article.slug === 'how-to-make-soap-at-home'
   );
   const startMount = document.getElementById('startFeature');
@@ -78,7 +79,7 @@ function render(tag) {
     startMount.hidden = true;
     startMount.innerHTML = '';
   }
-  grid.innerHTML = SCS_ARTICLES
+  grid.innerHTML = articles
     .filter(article => (tag === 'All' || article.tag === tag)
       && !(tag === 'All' && article.slug === start.slug))
     .map(articleCard)

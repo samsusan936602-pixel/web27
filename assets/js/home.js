@@ -34,9 +34,10 @@
   });
 
   /* categories — the four doors */
-  const doors = ['kits', 'molds', 'cutting', 'business'];
+  const doors = ['molds', 'cutting', 'mixing', 'packaging'];
+  const categories = SCS.categories.all();
   $('#catGrid').innerHTML = doors.map(id => {
-    const c = SCS_CATEGORIES.find(x => x.id === id);
+    const c = categories.find(x => x.id === id);
     const representative = SCS.products.byCategory(c.id).find(product => product.image);
     return `
       <a class="cat-card" href="shop.html?cat=${c.id}">
@@ -44,7 +45,7 @@
         <span class="count-pill">${c.count} products</span>
         <div class="veil"></div>
         <div class="cap">
-          <h3>${c.id === 'kits' ? 'Starter Kits' : c.id === 'molds' ? 'Soap Molds' : c.id === 'cutting' ? 'Cutting Tools' : 'Business Supplies'}</h3>
+          <h3>${SCS.esc(c.name)}</h3>
           <span>Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:15px;height:15px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a>`;
@@ -52,7 +53,7 @@
 
   /* representative best sellers */
   const rail = $('#bestSellers');
-  const featuredCategories = ['kits', 'molds', 'cutting', 'packaging'];
+  const featuredCategories = ['molds', 'cutting', 'mixing', 'packaging'];
   const picks = featuredCategories.map(category => {
     const candidates = SCS.products.byCategory(category).filter(product => product.stock > 0 && product.image);
     return [...candidates].sort((a, b) =>
@@ -97,31 +98,21 @@
   addEventListener('scroll', driveProcess, { passive: true });
   driveProcess();
 
-  /* maker stories with relevant real catalog photography */
-  const makerProductTargets = [
-    { category: 'cutting', match: /wire|cutter/i },
-    { category: 'kits', match: /starter|kit/i },
-    { category: 'molds', match: /square basic silicone mold/i },
-    { category: 'packaging', match: /box|packag/i },
-  ];
-  const makerStories = makerProductTargets.map((target, index) => {
-    const candidates = SCS.products.byCategory(target.category).filter(product => product.stock > 0 && product.image);
-    const product = candidates.find(item => target.match.test(item.title)) || candidates[0];
-    return product ? { ...SCS_MAKERS[index], product } : null;
-  }).filter(Boolean);
-  $('#makerGrid').innerHTML = makerStories.map(story => `
-    <article class="maker-card">
-      <div class="maker-media">
-        <img src="${story.product.image}" alt="Soap making supply featured in ${SCS.esc(story.name)}'s story" loading="lazy">
-      </div>
-      <div class="quote">
-        <p>“${SCS.esc(story.quote)}”</p>
-        <div class="maker-byline">
-          <b>${SCS.esc(story.name)} · ${SCS.esc(story.shop)}</b>
-          <span>${SCS.esc(story.place)}</span>
+  /* source-backed learning resources instead of unverified testimonials */
+  $('#resourceGrid').innerHTML = SCS.articles.all().slice(0, 4).map(article => {
+    const cover = SCS_CONTENT_MEDIA.articleProduct(article);
+    return `
+      <article class="article-card">
+        <a class="thumb" href="article.html?slug=${article.slug}">
+          <img src="${cover.image}" alt="${SCS.esc(cover.title)}" loading="lazy">
+        </a>
+        <div class="body">
+          <div class="meta"><span class="tag">${SCS.esc(article.category)}</span><span>${article.mins} min read</span></div>
+          <h3><a href="article.html?slug=${article.slug}">${SCS.esc(article.title)}</a></h3>
+          <p>${SCS.esc(article.excerpt)}</p>
         </div>
-      </div>
-    </article>`).join('');
+      </article>`;
+  }).join('');
 
   /* counters */
   const counters = document.querySelectorAll('[data-count]');

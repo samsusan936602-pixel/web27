@@ -42,10 +42,10 @@
   };
   window.SCS_PAY = PAY;
 
-  const CATS = window.SCS_CATEGORIES || [];
+  const CATS = SCS.categories.all();
   const page = document.body.dataset.page || '';
-  const megaFeatureProduct = SCS.products.byCategory('kits').find(product => /kit/i.test(product.title))
-    || SCS.products.byCategory('kits')[0];
+  const megaFeatureProduct = SCS.products.byCategory('molds').find(product => /slab/i.test(product.title))
+    || SCS.products.byCategory('molds')[0];
 
   /* ---------- header ---------- */
   const megaCols = [
@@ -67,14 +67,14 @@
           <div class="mega" role="menu">
             ${megaCols.map(col => `<div><h5>${col.title}</h5><ul>${col.links.map(l => `<li><a href="${l.h}">${l.t}</a></li>`).join('')}</ul></div>`).join('')}
             <div class="feature">
-              <img src="${megaFeatureProduct?.image || 'assets/img/scenes/kits-1.svg'}" alt="Soap making starter kit" loading="lazy">
-              <b>New here? Start with a kit.</b>
-              <span style="font-size:.85rem;color:var(--bark-soft)">Everything for your first batch, one box.</span>
-              <a class="link-arrow" href="shop.html?cat=kits">Shop starter kits ${icon('arrow')}</a>
+              <img src="${megaFeatureProduct?.image || 'assets/img/scenes/molds-1.svg'}" alt="Soap making mold" loading="lazy">
+              <b>Looking for the right mold?</b>
+              <span style="font-size:.85rem;color:var(--bark-soft)">Browse silicone, wood and HDPE molds in the catalog.</span>
+              <a class="link-arrow" href="shop.html?cat=molds">Shop molds ${icon('arrow')}</a>
             </div>
           </div>
         </li>
-        <li><a class="nav-link" href="shop.html?cat=kits">Starter Kits</a></li>
+        <li><a class="nav-link" href="shop.html?cat=mixing">Mixing</a></li>
         <li><a class="nav-link" href="shop.html?cat=molds">Molds</a></li>
         <li><a class="nav-link" href="learn.html">Learn</a></li>
         <li><a class="nav-link ${page === 'community' ? 'active' : ''}" href="community.html">Community</a></li>
@@ -88,7 +88,7 @@
       </div>
     </div>
   </header>
-  <div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true" hidden inert>
     <div class="close-row">
       <a class="logo" href="index.html">SoapCraft <em>Studio</em></a>
       <button class="icon-btn" data-close-menu aria-label="Close">${icon('x')}</button>
@@ -126,7 +126,7 @@
             <li><a href="learn.html">Soap Making Guide</a></li>
             <li><a href="learn.html">Tutorials</a></li>
             <li><a href="learn.html">Business Tips</a></li>
-            <li><a href="community.html">Maker Stories</a></li>
+            <li><a href="community.html">Maker Resources</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
@@ -164,13 +164,13 @@
 
   /* ---------- overlays ---------- */
   const overlayHTML = `
-  <div class="drawer-veil" id="drawerVeil"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-veil" id="drawerVeil" hidden inert></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true" hidden inert>
     <div class="head"><h3 class="h-3">Your Cart</h3><button class="icon-btn" data-close-cart aria-label="Close cart">${icon('x')}</button></div>
     <div class="body" id="cartDrawerBody"></div>
     <div class="foot" id="cartDrawerFoot"></div>
   </aside>
-  <div class="search-overlay" id="searchOverlay">
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Product search" aria-hidden="true" hidden inert>
     <div class="search-box">
       <div class="input-row">
         ${icon('search')}
@@ -181,7 +181,7 @@
       <div class="search-results" id="searchResults"></div>
     </div>
   </div>
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent" aria-hidden="true" hidden>
     <h4>We bake with cookies (the digital kind)</h4>
     <p>We use cookies to run the shop, remember your cart, and understand what makers love. See our <a href="cookies.html" style="text-decoration:underline">Cookie Policy</a>.</p>
     <div class="row">
@@ -203,10 +203,60 @@
   const header = $('#siteHeader');
   addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 8), { passive: true });
 
+  let activeModal = null;
+  let returnFocus = null;
+  const hideTimers = new WeakMap();
+  function focusableElements(container) {
+    return [...container.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    )].filter(element => !element.hidden && !element.closest('[hidden]'));
+  }
+  function openModal(element, trigger, focusTarget) {
+    if (activeModal && activeModal !== element) {
+      closeModal(activeModal, false);
+    }
+    clearTimeout(hideTimers.get(element));
+    returnFocus = trigger || document.activeElement;
+    element.hidden = false;
+    element.inert = false;
+    element.setAttribute('aria-hidden', 'false');
+    requestAnimationFrame(() => element.classList.add('open'));
+    activeModal = element;
+    document.body.classList.add('overlay-open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => {
+      const target = focusTarget?.() || focusableElements(element)[0];
+      target?.focus();
+    }, 30);
+  }
+  function closeModal(element, restoreFocus = true) {
+    if (!element || element.hidden) return;
+    element.classList.remove('open');
+    element.inert = true;
+    element.setAttribute('aria-hidden', 'true');
+    const timer = setTimeout(() => {
+      element.hidden = true;
+    }, 450);
+    hideTimers.set(element, timer);
+    if (activeModal === element) {
+      activeModal = null;
+      document.body.classList.remove('overlay-open');
+      document.body.style.overflow = '';
+      if (restoreFocus) returnFocus?.focus();
+      returnFocus = null;
+    }
+  }
+
   // mobile nav
   const mnav = $('#mobileNav');
-  document.querySelector('[data-open-menu]')?.addEventListener('click', () => mnav.classList.add('open'));
-  document.querySelector('[data-close-menu]')?.addEventListener('click', () => mnav.classList.remove('open'));
+  const openMenu = event => openModal(
+    mnav,
+    event.currentTarget,
+    () => mnav.querySelector('[data-close-menu]'),
+  );
+  const closeMenu = () => closeModal(mnav);
+  document.querySelector('[data-open-menu]')?.addEventListener('click', openMenu);
+  document.querySelector('[data-close-menu]')?.addEventListener('click', closeMenu);
 
   // account button state
   const me = SCS.auth.me();
@@ -214,6 +264,11 @@
 
   /* cart drawer */
   const drawer = $('#cartDrawer'), veil = $('#drawerVeil');
+  const processingFor = line => (
+    SCS.products.byId(line.productId)?.processingTime
+    || line.processingTime
+    || 'See the product page for processing time.'
+  );
   function renderDrawer() {
     const lines = SCS.cart.lines();
     const body = $('#cartDrawerBody'), foot = $('#cartDrawerFoot');
@@ -231,15 +286,16 @@
         <div>
           <div class="t">${SCS.esc(l.title)}</div>
           <div class="v">${SCS.esc(l.variant || '')} · ${SCS.money(l.price)}</div>
+          <div class="line-processing">${SCS.esc(processingFor(l))}</div>
           <div class="qty-stepper" style="margin-top:8px;transform:scale(.85);transform-origin:left">
-            <button data-dec="${l.lineId}" aria-label="Decrease">−</button>
-            <input value="${l.qty}" readonly aria-label="Quantity">
-            <button data-inc="${l.lineId}" aria-label="Increase">+</button>
+            <button type="button" data-dec="${l.lineId}" aria-label="Decrease quantity for ${SCS.esc(l.title)}">−</button>
+            <input value="${l.qty}" readonly aria-label="Quantity for ${SCS.esc(l.title)}">
+            <button type="button" data-inc="${l.lineId}" aria-label="Increase quantity for ${SCS.esc(l.title)}">+</button>
           </div>
         </div>
-        <div style="text-align:right">
+        <div class="line-total" style="text-align:right">
           <div class="price">${SCS.money(l.price * l.qty)}</div>
-          <a class="rm" data-rm="${l.lineId}">Remove</a>
+          <button type="button" class="rm" data-rm="${l.lineId}" aria-label="Remove ${SCS.esc(l.title)} from cart">Remove</button>
         </div>
       </div>`).join('');
     const t = SCS.cart.totals();
@@ -250,8 +306,25 @@
       <a class="btn btn-primary btn-block" href="checkout.html">Checkout ${icon('arrow', 'arrow')}</a>
       <a class="btn btn-ghost btn-block" href="cart.html">View cart</a>`;
   }
-  function openDrawer() { renderDrawer(); drawer.classList.add('open'); veil.classList.add('open'); document.body.style.overflow = 'hidden'; }
-  function closeDrawer() { drawer.classList.remove('open'); veil.classList.remove('open'); document.body.style.overflow = ''; }
+  function openDrawer(event) {
+    renderDrawer();
+    veil.hidden = false;
+    veil.inert = false;
+    requestAnimationFrame(() => veil.classList.add('open'));
+    openModal(
+      drawer,
+      event?.currentTarget || document.activeElement,
+      () => drawer.querySelector('[data-close-cart]'),
+    );
+  }
+  function closeDrawer() {
+    veil.classList.remove('open');
+    veil.inert = true;
+    setTimeout(() => {
+      veil.hidden = true;
+    }, 350);
+    closeModal(drawer);
+  }
   document.querySelectorAll('[data-open-cart]').forEach(b => b.addEventListener('click', openDrawer));
   document.querySelector('[data-close-cart]')?.addEventListener('click', closeDrawer);
   veil.addEventListener('click', closeDrawer);
@@ -273,21 +346,64 @@
       ? hits.map(p => `<a class="search-hit" href="product.html?slug=${p.slug}"><img src="${p.image}" alt="" loading="lazy"><span><span class="c">${SCS.catName(p.category)}</span><br><span class="t">${SCS.esc(p.title)}</span></span><span class="p">${SCS.money(p.price)}</span></a>`).join('')
       : `<p style="padding:24px 8px;color:var(--bark-soft)">No matches for “${SCS.esc(q)}”. Try “mold”, “cutter”, or “kit”.</p>`;
   }
-  document.querySelectorAll('[data-open-search]').forEach(b => b.addEventListener('click', () => { so.classList.add('open'); setTimeout(() => si.focus(), 120); }));
-  document.querySelector('[data-close-search]')?.addEventListener('click', () => so.classList.remove('open'));
-  so.addEventListener('click', e => { if (e.target === so) so.classList.remove('open'); });
+  const openSearch = event => openModal(
+    so,
+    event.currentTarget,
+    () => si,
+  );
+  const closeSearch = () => closeModal(so);
+  document.querySelectorAll('[data-open-search]').forEach(b => b.addEventListener('click', openSearch));
+  document.querySelector('[data-close-search]')?.addEventListener('click', closeSearch);
+  so.addEventListener('click', e => { if (e.target === so) closeSearch(); });
   si.addEventListener('input', () => runSearch(si.value));
   si.addEventListener('keydown', e => { if (e.key === 'Enter' && si.value.trim()) { location.href = 'shop.html?q=' + encodeURIComponent(si.value.trim()); } });
   $('#searchTags').addEventListener('click', e => { const c = e.target.closest('[data-tag]'); if (c) { si.value = c.dataset.tag; runSearch(si.value); } });
-  addEventListener('keydown', e => { if (e.key === 'Escape') { so.classList.remove('open'); closeDrawer(); mnav.classList.remove('open'); } });
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      if (activeModal === so) closeSearch();
+      else if (activeModal === drawer) closeDrawer();
+      else if (activeModal === mnav) closeMenu();
+      return;
+    }
+    if (e.key !== 'Tab' || !activeModal) return;
+    const focusable = focusableElements(activeModal);
+    if (!focusable.length) {
+      e.preventDefault();
+      return;
+    }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
 
   /* newsletter */
   $('#newsletterForm')?.addEventListener('submit', e => { e.preventDefault(); e.target.reset(); SCS.toast('Welcome to the maker list — check your inbox!'); });
 
   /* cookie banner */
   const cb = $('#cookieBanner');
-  if (!SCS.LS.read('cookie_consent', null)) setTimeout(() => cb.classList.add('show'), 1800);
-  const setConsent = v => { SCS.LS.write('cookie_consent', { v, at: new Date().toISOString() }); cb.classList.remove('show'); SCS.toast(v === 'all' ? 'Cookie preferences saved' : 'Essential cookies only — saved'); };
+  if (!SCS.LS.read('cookie_consent', null)) {
+    setTimeout(() => {
+      cb.hidden = false;
+      cb.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('cookie-visible');
+      requestAnimationFrame(() => cb.classList.add('show'));
+    }, 1800);
+  }
+  const setConsent = v => {
+    SCS.LS.write('cookie_consent', { v, at: new Date().toISOString() });
+    cb.classList.remove('show');
+    cb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('cookie-visible');
+    cb.hidden = true;
+    document.querySelector('.site-header .logo')?.focus();
+    SCS.toast(v === 'all' ? 'Cookie preferences saved' : 'Essential cookies only — saved');
+  };
   $('#cookieAccept')?.addEventListener('click', () => setConsent('all'));
   $('#cookieDecline')?.addEventListener('click', () => setConsent('essential'));
 

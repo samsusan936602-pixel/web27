@@ -63,9 +63,19 @@ CONTACT_PATTERNS = (
     r"\bfacebook\b",
     r"@[a-z0-9_]{3,}",
     r"\bemail us\b",
+    r"\bcontact us\b",
     r"\bvisit (?:our|the) website\b",
     r"https?://",
     r"\bwww\.",
+)
+
+SUPPLIER_VOICE_PATTERNS = (
+    r"\bhandcrafted by the two of us\b",
+    r"\bthanks,?\s*alex\s*&\s*alex\b",
+    r"\bour (?:store|shop)\b",
+    r"\bour small two-person business\b",
+    r"\bwe['’]ll personally\b",
+    r"\bwe will personally\b",
 )
 
 UNVERIFIED_SUPPLIER_CLAIMS = (
@@ -143,6 +153,90 @@ def _sentences(text: str) -> list[str]:
     ]
 
 
+def _neutralize_supplier_voice(text: str) -> str:
+    cleaned = text
+    replacements = (
+        (
+            r"\bhandcrafted by the two of us in (?:the )?USA "
+            r"from domestic(?:ally)? made materials\b",
+            "Made in the USA from domestically sourced materials",
+        ),
+        (
+            r"\bevery item in our store is handmade to order,?\s*and "
+            r"we typically need about 5\s*(?:-|–|—|to)\s*7 business days "
+            r"to get it ready\b",
+            "Made to order; processing typically takes 5–7 business days",
+        ),
+        (
+            r"\bevery single liner is handcrafted by us in our shop\b",
+            "Each liner is handcrafted",
+        ),
+        (
+            r"\bchoose (?:your|the) desired cutting width from (?:our|the) "
+            r"list,?\s*and we['’]ll personally set the wires accordingly\b",
+            "Wires are set to the selected cutting width",
+        ),
+        (
+            r"\bchoose (?:your|the) desired cutting width,?\s*and "
+            r"we['’]ll personally set the wires\b",
+            "Wires are set to the selected cutting width",
+        ),
+        (
+            r"\bis entirely handmade by our small two-person business,?\s*and "
+            r"processing time is 3 weeks\b",
+            "is entirely handmade, and processing time is 3 weeks",
+        ),
+        (
+            r"\bcontact us for other spacing options\b",
+            "Other spacing options may be available",
+        ),
+    )
+    for pattern, replacement in replacements:
+        cleaned = re.sub(
+            pattern,
+            replacement,
+            cleaned,
+            flags=re.IGNORECASE,
+        )
+    cleaned = re.sub(
+        r"\bthanks,?\s*alex\s*&\s*alex\b[.!]?",
+        "",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\bhandcrafted by us\b",
+        "handcrafted",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\bhandcrafted by the two of us\b",
+        "handcrafted",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\bour small two-person business\b",
+        "a small workshop",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\b(?:we['’]ll|we will) personally set the wires\b",
+        "the wires are set",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(
+        r"\bour (?:store|shop)\b",
+        "the workshop",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    return _repair(cleaned)
+
+
 def sanitize_product_title(title: str, source_site: str) -> str:
     cleaned = _repair(
         _remove_aliases(
@@ -196,7 +290,9 @@ def sanitize_product_description(
         for alias in _all_aliases()
         if alias.casefold() not in source_aliases
     )
-    for sentence in _sentences(clean_text(description)):
+    for sentence in _sentences(
+        _neutralize_supplier_voice(clean_text(description))
+    ):
         if _contains_any(sentence, POLICY_PATTERNS):
             continue
         if _contains_any(sentence, CONTACT_PATTERNS):
@@ -234,4 +330,6 @@ def find_copy_violations(
         violations.append("supplier-contact")
     if _contains_any(visible, UNVERIFIED_SUPPLIER_CLAIMS):
         violations.append("unverified-supplier-claim")
+    if _contains_any(visible, SUPPLIER_VOICE_PATTERNS):
+        violations.append("supplier-voice")
     return violations

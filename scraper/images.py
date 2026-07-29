@@ -91,6 +91,12 @@ def convert_to_webp(source_path: str | Path, destination_path: str | Path) -> Pa
     return destination
 
 
+def _image_fingerprint(path: str | Path) -> str:
+    with Image.open(path) as image:
+        pixels = image.convert("RGB").resize((64, 64)).tobytes()
+    return hashlib.sha256(pixels).hexdigest()
+
+
 def _safe_file_stem(record: dict[str, Any]) -> str:
     source = record.get("source") or {}
     site = re.sub(r"[^a-z0-9]+", "-", str(source.get("site", "")).lower()).strip(
@@ -120,6 +126,7 @@ def download_product_images(
     accepted: list[str] = []
     metadata: list[dict[str, Any]] = []
     rejected: list[dict[str, str]] = []
+    fingerprints: set[str] = set()
     stem = _safe_file_stem(record)
     ranked_urls = rank_image_urls(record.get("images") or [])
     limit = max(1, min(max_images, MAX_IMAGES_PER_PRODUCT))
@@ -130,6 +137,7 @@ def download_product_images(
         if not validation.accepted:
             break
         accepted.append(str(existing.resolve()))
+        fingerprints.add(_image_fingerprint(existing))
         metadata.append(
             {
                 "path": str(existing.resolve()),
@@ -180,6 +188,12 @@ def download_product_images(
         destination = root / f"{stem}-{len(accepted) + 1}.webp"
         convert_to_webp(raw_path, destination)
         raw_path.unlink(missing_ok=True)
+        fingerprint = _image_fingerprint(destination)
+        if fingerprint in fingerprints:
+            destination.unlink(missing_ok=True)
+            rejected.append({"url": url, "reason": "duplicate_image"})
+            continue
+        fingerprints.add(fingerprint)
         accepted.append(str(destination.resolve()))
         metadata.append(
             {

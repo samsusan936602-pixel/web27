@@ -79,17 +79,21 @@ class ImagePipelineTests(unittest.TestCase):
                 self.content = content
 
         class Session:
-            def __init__(self, content):
-                self.content = content
+            def __init__(self, contents):
+                self.contents = contents
                 self.calls = 0
 
             def get(self, *args, **kwargs):
+                content = self.contents[self.calls]
                 self.calls += 1
-                return Response(self.content)
+                return Response(content)
 
-        buffer = io.BytesIO()
-        Image.new("RGB", (1400, 1200), "#f0e7d9").save(buffer, "JPEG")
-        session = Session(buffer.getvalue())
+        contents = []
+        for color in ("#f0e7d9", "#6b7f4e", "#b08968"):
+            buffer = io.BytesIO()
+            Image.new("RGB", (1400, 1200), color).save(buffer, "JPEG")
+            contents.append(buffer.getvalue())
+        session = Session(contents)
         record = {
             "source": {"site": "Fixture", "productId": "1"},
             "images": [
@@ -105,6 +109,44 @@ class ImagePipelineTests(unittest.TestCase):
 
         self.assertEqual(len(result["localImages"]), 2)
         self.assertEqual(session.calls, 2)
+
+    def test_downloader_rejects_duplicate_product_photos(self):
+        class Response:
+            status_code = 200
+
+            def __init__(self, content):
+                self.content = content
+
+        class Session:
+            def __init__(self, content):
+                self.content = content
+
+            def get(self, *args, **kwargs):
+                return Response(self.content)
+
+        buffer = io.BytesIO()
+        Image.new("RGB", (1400, 1200), "#f0e7d9").save(buffer, "JPEG")
+        record = {
+            "source": {"site": "Fixture", "productId": "duplicate"},
+            "images": [
+                "https://cdn.example/front.jpg",
+                "https://cdn.example/front-copy.jpg",
+            ],
+        }
+
+        with tempfile.TemporaryDirectory() as directory:
+            result = download_product_images(
+                record,
+                directory,
+                session=Session(buffer.getvalue()),
+                max_images=2,
+            )
+
+        self.assertEqual(len(result["localImages"]), 1)
+        self.assertIn(
+            "duplicate_image",
+            [item["reason"] for item in result["imageRejections"]],
+        )
 
     def test_downloader_reuses_valid_staged_image(self):
         class Session:

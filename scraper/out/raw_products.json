@@ -124,7 +124,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/DSC_0396copy.jpg?v=1707284236"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-4.webp"
     ],
     "imageMeta": [
       {
@@ -132,6 +135,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/DSC_0396copy.jpg?v=1707284236",
         "width": 5263,
         "height": 3946
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/IMG_0387.heic?v=1697139892",
+        "width": 1254,
+        "height": 1457
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/image.heic?v=1668658623",
+        "width": 1240,
+        "height": 955
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7517790175399-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/image_22b107fa-27ef-4cfd-8e64-60bdaa6fb399.heic?v=1668658624",
+        "width": 1079,
+        "height": 858
       }
     ],
     "imageRejections": [],
@@ -273,7 +294,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/Vega_Sage.jpg?v=1778725808"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-4.webp"
     ],
     "imageMeta": [
       {
@@ -281,6 +305,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/DSC_0366copy.jpg?v=1707284443",
         "width": 5263,
         "height": 3946
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmoldnara1.jpg?v=1690084377",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmoldnara2.jpg?v=1690084377",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7683069116583-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmoldnara3.jpg?v=1690084517",
+        "width": 2000,
+        "height": 1509
       }
     ],
     "imageRejections": [],
@@ -420,7 +462,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/oakpeachfuzz.jpg?v=1778726551"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-4.webp"
     ],
     "imageMeta": [
       {
@@ -428,6 +473,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Belinda1_9ef50ca3-a0be-4710-b083-b7659a4d42f8.jpg?v=1733176260",
         "width": 4821,
         "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Belinda2_27a7d45e-3670-42e4-8024-dc56b0097812.jpg?v=1733176260",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/oakpeachfuzz.jpg?v=1778726551",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8415715393703-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Vega_Sage.jpg?v=1778725808",
+        "width": 5326,
+        "height": 3926
       }
     ],
     "imageRejections": [],
@@ -692,12 +755,33 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/4_ea9b3631-3638-4bd4-8c7f-ecee826b689f.jpg?v=1733621061"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/1_301250e7-bb0d-4017-ae2d-2da43c085689.jpg?v=1733621061",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/2_c71cbf2e-d027-4a6a-922e-b4ab3e6fa8db.jpg?v=1733621060",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/3_aaf1049e-4610-450f-b863-7345eaf675dc.jpg?v=1733621060",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8419130245287-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/4_ea9b3631-3638-4bd4-8c7f-ecee826b689f.jpg?v=1733621061",
         "width": 2000,
         "height": 1509
       }
@@ -764,12 +848,33 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/33_7798666a-ce4b-4542-be42-4c489f77dca5.jpg?v=1758206498"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/33_7798666a-ce4b-4542-be42-4c489f77dca5.jpg?v=1758206498",
+        "width": 5326,
+        "height": 4016
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/44_6038aef7-4b97-46ef-b294-2844159beb83.jpg?v=1758205136",
+        "width": 5326,
+        "height": 4016
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Caterpillar_soap_cutter.jpg?v=1758315866",
+        "width": 5326,
+        "height": 4016
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6819772858535-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Caterpillar_soap_slicer.jpg?v=1758315915",
         "width": 5326,
         "height": 4016
       }
@@ -828,12 +933,33 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/44_a2fa1a5f-cd82-4549-addf-8c16dbfae638.jpg?v=1769801574"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/11_6bd8a76b-b645-41da-a79a-b67ccc8ee44d.jpg?v=1769801574",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/33_c52fb7d8-6e4a-4137-b81a-d70d4f68094a.jpg?v=1769801574",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/44_a2fa1a5f-cd82-4549-addf-8c16dbfae638.jpg?v=1769801574",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7142817726631-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Hercules_soap_cutter.jpg?v=1769801574",
         "width": 5326,
         "height": 3926
       }
@@ -1054,7 +1180,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/Argo_SAge.jpg?v=1778727378"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-4.webp"
     ],
     "imageMeta": [
       {
@@ -1062,6 +1191,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Argo_SAge.jpg?v=1778727378",
         "width": 5326,
         "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmold1.jpg?v=1737349521",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmold2.jpg?v=1737349521",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8448680198311-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapmold3.jpg?v=1737302149",
+        "width": 4821,
+        "height": 3616
       }
     ],
     "imageRejections": [],
@@ -1116,12 +1263,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/10-Piece-Cake-Decorating-Set-Contents-2.jpg?v=1567906286"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943698464837-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943698464837-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943698464837-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943698464837-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/10-Piece-Cake-Decorating-Set-Contents-2.jpg?v=1567906286",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943698464837-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/10-Piece-Cake-Decorating-Set-Contents.jpg?v=1567906286",
         "width": 2048,
         "height": 2048
       }
@@ -1218,7 +1372,8 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/products/Snapseed.jpg?v=1679179399"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7333207179431-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7333207179431-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7333207179431-2.webp"
     ],
     "imageMeta": [
       {
@@ -1226,6 +1381,12 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/DSC_2358copy.jpg?v=1679179399",
         "width": 1989,
         "height": 1500
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7333207179431-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/Snapseed.jpg?v=1679179399",
+        "width": 2559,
+        "height": 2698
       }
     ],
     "imageRejections": [],
@@ -1975,12 +2136,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/321.jpg?v=1696128698"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703879942311-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703879942311-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703879942311-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703879942311-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/321.jpg?v=1696128698",
+        "width": 4032,
+        "height": 3024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703879942311-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/IMG_8172copy.jpg?v=1696127018",
         "width": 4032,
         "height": 3024
       }
@@ -2046,12 +2214,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/123.jpg?v=1696129920"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703884267687-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703884267687-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703884267687-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703884267687-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/123.jpg?v=1696129920",
+        "width": 4032,
+        "height": 3024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7703884267687-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/singlebarsoapmold_dd30787a-f274-4de4-8d43-173f1e14fea1.jpg?v=1696128265",
         "width": 4032,
         "height": 3024
       }
@@ -2117,12 +2292,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/2_246cac5e-68e7-49b1-96c1-571e488646e3.jpg?v=1684213842"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7650826092711-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7650826092711-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7650826092711-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7650826092711-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/1_1aac3b02-a90f-4285-9331-d5cdfaa721ea.jpg?v=1684213842",
+        "width": 3000,
+        "height": 2263
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7650826092711-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/2_246cac5e-68e7-49b1-96c1-571e488646e3.jpg?v=1684213842",
         "width": 3000,
         "height": 2263
       }
@@ -2209,7 +2391,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/triangle_sage.jpg?v=1778725434"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-4.webp"
     ],
     "imageMeta": [
       {
@@ -2217,6 +2402,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/triangle_sage.jpg?v=1778725434",
         "width": 5326,
         "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/triangle_soap_mold1.jpg?v=1729466620",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/triangle_soap_mold4.jpg?v=1731037583",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8383900647591-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/trianglesoapmold2_df430869-d7ac-4909-a7f0-cd0705d7a27f.jpg?v=1729465489",
+        "width": 4821,
+        "height": 3616
       }
     ],
     "imageRejections": [],
@@ -2295,12 +2498,26 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/1_0b571cd0-493a-4381-9e4d-d5a4300f9d14.jpg?v=1749078079"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/1_0b571cd0-493a-4381-9e4d-d5a4300f9d14.jpg?v=1749078079",
+        "width": 4151,
+        "height": 3130
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/3_7177a7f3-f3d2-477c-b4e5-0e67f43e8b46.jpg?v=1749078079",
+        "width": 4151,
+        "height": 3130
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8534387556519-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/5_95a861e1-99cf-4da5-8de9-37fd1e9fa7c9.jpg?v=1749078079",
         "width": 4151,
         "height": 3130
       }
@@ -2366,12 +2583,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/123_33ff54f4-4208-4cfb-8c57-7782325fa126.jpg?v=1717277137"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8207354495143-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8207354495143-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8207354495143-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8207354495143-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/123_33ff54f4-4208-4cfb-8c57-7782325fa126.jpg?v=1717277137",
+        "width": 4032,
+        "height": 3024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8207354495143-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/floweroflifeimpressionmat_74889c3e-eb1b-4f24-807c-06c9834f5793.jpg?v=1717277137",
         "width": 4032,
         "height": 3024
       }
@@ -2466,7 +2690,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8545-Basic-Square-Mold-1605-thumbnail.jpg?v=1784774452",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 27,
     "slug": "square-basic-silicone-mold-1605"
   },
@@ -2553,7 +2782,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8543-Basic-Round-Mold-1602-thumbnail.jpg?v=1784774463",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 28,
     "slug": "round-basic-silicone-mold-1602"
   },
@@ -2608,12 +2842,19 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Large-Pine-Tree-Silicone_Mold-2.jpg?v=1770214144"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501268514-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501268514-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501268514-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501268514-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Large-Pine-Tree-Silicone-Mold-1.jpg?v=1770214144",
+        "width": 4000,
+        "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501268514-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Large-Pine-Tree-Silicone_Mold-2.jpg?v=1770214144",
         "width": 4000,
         "height": 4000
       }
@@ -2674,12 +2915,19 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Pumpkin_Mold_Dune_2.jpg?v=1770214161"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501465122-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501465122-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501465122-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501465122-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Pumpkin_Mold_Dune_1.jpg?v=1770214161",
+        "width": 4000,
+        "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160501465122-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Pumpkin_Mold_Dune_2.jpg?v=1770214161",
         "width": 4000,
         "height": 4000
       }
@@ -2740,12 +2988,19 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Shell_Mold_Dune_2.jpg?v=1770214213"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160508608546-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160508608546-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160508608546-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160508608546-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Shell_Mold_Dune_1.jpg?v=1770214213",
+        "width": 4000,
+        "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160508608546-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Shell_Mold_Dune_2.jpg?v=1770214213",
         "width": 4000,
         "height": 4000
       }
@@ -2805,12 +3060,19 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Swirl_Tree_Silicone_Mold_Dune_2.jpg?v=1770211689"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160528302114-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160528302114-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160528302114-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160528302114-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Swirl_Tree_Silicone_Mold_Dune_1.jpg?v=1770211689",
+        "width": 4000,
+        "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160528302114-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/W-Large_Swirl_Tree_Silicone_Mold_Dune_2.jpg?v=1770211689",
         "width": 4000,
         "height": 4000
       }
@@ -2869,12 +3131,19 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Gingerbread-Man-Mold-2.jpg?v=1770214088"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160539738146-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160539738146-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160539738146-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160539738146-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Gingerbread-Man-Mold-1jpg.jpg?v=1770214088",
+        "width": 4000,
+        "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-8160539738146-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/Gingerbread-Man-Mold-2.jpg?v=1770214088",
         "width": 4000,
         "height": 4000
       }
@@ -2947,7 +3216,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28589-silicone-extra-large-flower-mold-thumbnail.jpg?v=1770166679",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 34,
     "slug": "silicone-extra-large-flower-mold"
   },
@@ -3014,7 +3288,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28592-silicone-raspberry-mold-thumbnail.jpg?v=1770168843",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 35,
     "slug": "silicone-raspberry-mold"
   },
@@ -3081,7 +3360,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28581-silicone-7-cavity-assorted-flower-mold-thumbnail.jpg?v=1770167927",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 36,
     "slug": "silicone-7-cavity-assorted-flower-mold"
   },
@@ -3150,7 +3434,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28582-silicone-8-cavity-shell-mold-thumbnail.jpg?v=1770167040",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 37,
     "slug": "silicone-8-cavity-shell-mold"
   },
@@ -3219,7 +3508,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28596-silicone-mini-strawberry-mold-thumbnail.jpg?v=1770165798",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 38,
     "slug": "silicone-mini-strawberry-mold"
   },
@@ -3287,7 +3581,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28595-silicone-mini-orange-slices-mold-thumbnail.jpg?v=1770168835",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 39,
     "slug": "silicone-mini-orange-slices-mold"
   },
@@ -3354,7 +3653,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28590-silicone-6-cavity-macaron-mold-thumbnail.jpg?v=1770168367",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 40,
     "slug": "silicone-6-cavity-macaron-mold"
   },
@@ -3423,7 +3727,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28597-silicone-croissant-mold-thumbnail.jpg?v=1770167746",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 41,
     "slug": "silicone-croissant-mold"
   },
@@ -3491,7 +3800,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28591-silicone-blueberry-mold-thumbnail.jpg?v=1770165727",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 42,
     "slug": "silicone-blueberry-mold"
   },
@@ -3558,7 +3872,12 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28620-origami-shell-silicone-mold-thumbnail.jpg?v=1770165107",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 43,
     "slug": "origami-shell-silicone-mold"
   },
@@ -3627,7 +3946,12 @@
         "height": 2500
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/28113-rose-silicone-mold-3d-thumbnail_6ef30107-2126-4c03-9b81-eb392bfe50b9.jpg?v=1770169090",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 44,
     "slug": "rose-silicone-mold-3d"
   },
@@ -3690,7 +4014,12 @@
         "height": 2236
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/27751-skull-mold-silicone-thumbnail.jpg?v=1775190812",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 45,
     "slug": "skull-mold-silicone"
   },
@@ -3750,7 +4079,12 @@
         "height": 2048
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/2163/6633/files/HeartCubeSiliconeCandleMold.png?v=1749738924",
+        "reason": "below_minimum_resolution"
+      }
+    ],
     "id": 46,
     "slug": "heart-cube-3d-silicone-mold"
   },
@@ -3824,7 +4158,9 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/products/3_9ca66b2e-5505-46e3-8ee1-5086e05405a6.jpg?v=1609093135"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-3.webp"
     ],
     "imageMeta": [
       {
@@ -3832,6 +4168,18 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/1copy_8e201743-7727-4f11-91d0-724f7f6982d8.jpg?v=1609880976",
         "width": 2000,
         "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/2copy_433a2e36-4f3b-4a82-95eb-cc6363e0a0a0.jpg?v=1609093135",
+        "width": 2000,
+        "height": 1509
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6154444177575-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/3_9ca66b2e-5505-46e3-8ee1-5086e05405a6.jpg?v=1609093135",
+        "width": 2827,
+        "height": 2133
       }
     ],
     "imageRejections": [],
@@ -3894,7 +4242,8 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/products/DSC_20841.jpg?v=1622961754"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6750581653671-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6750581653671-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6750581653671-2.webp"
     ],
     "imageMeta": [
       {
@@ -3902,6 +4251,12 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/DSC_20741.jpg?v=1621448067",
         "width": 2000,
         "height": 1508
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-6750581653671-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/products/DSC_20841.jpg?v=1622961754",
+        "width": 2000,
+        "height": 2996
       }
     ],
     "imageRejections": [],
@@ -3954,12 +4309,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Round-Column-Mold.jpg?v=1734126280"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476524843077-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476524843077-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476524843077-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476524843077-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Kaleidoscope-Set_5_-Round-Mold.jpg?v=1734126271",
+        "width": 1800,
+        "height": 1800
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476524843077-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Round-Column-Mold.jpg?v=1734126280",
         "width": 1800,
         "height": 1800
       }
@@ -4014,12 +4376,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Square-Column-Mold.jpg?v=1734125972"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476526743621-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476526743621-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476526743621-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476526743621-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Kaleidoscope-Set_4_-Square-Mold.jpg?v=1734125955",
+        "width": 1800,
+        "height": 1800
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-7476526743621-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Square-Column-Mold.jpg?v=1734125972",
         "width": 1800,
         "height": 1800
       }
@@ -4464,12 +4833,33 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/Olympus_3_2be80896-6e93-4ae7-942e-78ec899d9199.jpg?v=1778376048"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Olympus_1_bf03b9f1-dee6-4d43-9fca-f46c8c779e36.jpg?v=1778376048",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Olympus_2_cbb3881c-cf11-4c2f-b2fc-34230f7718eb.jpg?v=1778376048",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Olympus_3_2be80896-6e93-4ae7-942e-78ec899d9199.jpg?v=1778376048",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-7808350257319-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Olympus_4_98117acb-4a06-4020-83d4-3f8287dbbe83.jpg?v=1778376048",
         "width": 5326,
         "height": 3926
       }
@@ -4668,12 +5058,26 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/Soap_beveler_Edgemobile.jpg?v=1758316055"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/3_891a715a-7dd2-43e9-b1bf-04f09e9edbe0.jpg?v=1733968848",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Soap_beveler.jpg?v=1758316024",
+        "width": 4821,
+        "height": 3616
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8423662747815-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/Soap_beveler_Edgemobile.jpg?v=1758316055",
         "width": 4821,
         "height": 3616
       }
@@ -4743,12 +5147,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/soapplaner.jpg?v=1722744222"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8316340338855-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8316340338855-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8316340338855-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8316340338855-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/planer.jpg?v=1722744222",
+        "width": 4032,
+        "height": 3024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8316340338855-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/soapplaner.jpg?v=1722744222",
         "width": 4032,
         "height": 3024
       }
@@ -4809,7 +5220,10 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/boreas1.jpg?v=1764273367"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-4.webp"
     ],
     "imageMeta": [
       {
@@ -4817,6 +5231,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/boreas1.jpg?v=1764273367",
         "width": 4032,
         "height": 3024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/boreas_1.jpg?v=1779590318",
+        "width": 5457,
+        "height": 4023
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/boreas_2.jpg?v=1779590317",
+        "width": 5457,
+        "height": 4023
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-8647438303399-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/boreas_3.jpg?v=1779590317",
+        "width": 5457,
+        "height": 4023
       }
     ],
     "imageRejections": [],
@@ -4946,7 +5378,12 @@
         "height": 2252
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/2163/6633/files/Update_Crinkle_Cut.jpg?v=1732835390",
+        "reason": "below_minimum_resolution"
+      }
+    ],
     "id": 56,
     "slug": "stainless-steel-heavy-gauge-crinkle-edge-soap-cutter-with-wooden-handle"
   },
@@ -5040,7 +5477,10 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/planer-side-view_81e37db3-b792-4159-a9a2-ff2ccfad2806.png?v=1759888428"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-4.webp"
     ],
     "imageMeta": [
       {
@@ -5048,6 +5488,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/LiluSoap_Tools_Planer.png?v=1759888398",
         "width": 2880,
         "height": 1624
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/planer-3-4-view.png?v=1709434649",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/planer-3-4-view2_cd61189a-2157-49d8-b2da-1cca84e036e1.png?v=1759888428",
+        "width": 1326,
+        "height": 1028
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808334506-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/planer-on-a-tray.png?v=1759888428",
+        "width": 1200,
+        "height": 900
       }
     ],
     "imageRejections": [],
@@ -5285,12 +5743,19 @@
       "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/68.png?v=1718765971"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126771044507-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126771044507-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126771044507-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126771044507-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/67_9b7fcc56-dc5e-48cf-99b8-5ece4e1b737c.png?v=1718765967",
+        "width": 1500,
+        "height": 1500
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126771044507-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/68.png?v=1718765971",
         "width": 1500,
         "height": 1500
       }
@@ -5408,12 +5873,19 @@
       "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/72_71a32376-fe27-47b5-b26a-e70ee113b0c5.png?v=1718766111"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126809841819-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126809841819-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126809841819-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126809841819-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/71.png?v=1718766109",
+        "width": 1500,
+        "height": 1500
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\craftiviti-6126809841819-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0529/3506/5755/files/72_71a32376-fe27-47b5-b26a-e70ee113b0c5.png?v=1718766111",
         "width": 1500,
         "height": 1500
       }
@@ -5523,7 +5995,10 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/products/il_fullxfull.732372923_i9gc_3b83c7f5-10ff-4f18-a887-a5eb956cd913.jpg?v=1762353865"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-4.webp"
     ],
     "imageMeta": [
       {
@@ -5531,6 +6006,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/3mm-and-5-mm-bevel-sizes.jpg?v=1762353865",
         "width": 1425,
         "height": 842
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/inforgraphics.png?v=1762353865",
+        "width": 2063,
+        "height": 2063
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/MultiTrim-closeup_aeb1ae24-2c89-4898-a7b5-454e5b04a450.png?v=1762353865",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808268970-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/MultiTrim-front-angle.png?v=1762353865",
+        "width": 1200,
+        "height": 900
       }
     ],
     "imageRejections": [],
@@ -5632,7 +6125,10 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-front-view_a8f2d3f0-4586-4fbc-af59-0c75fe952ae2.png?v=1754099104"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-4.webp"
     ],
     "imageMeta": [
       {
@@ -5640,6 +6136,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/3mm-and-5-mm-bevel-sizes.jpg?v=1762353865",
         "width": 1425,
         "height": 842
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-3-4-view.png?v=1709405385",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-3-4-view_da312601-4744-46e2-a349-0a6739316ee1.png?v=1754099104",
+        "width": 1328,
+        "height": 1038
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808432810-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-closeup.png?v=1709405385",
+        "width": 1200,
+        "height": 900
       }
     ],
     "imageRejections": [],
@@ -5743,7 +6257,10 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-pro-top-view_37f37264-eb8b-4701-9fc6-ce0ae5f42474.png?v=1760246367"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-4.webp"
     ],
     "imageMeta": [
       {
@@ -5751,6 +6268,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/3mm-and-5-mm-bevel-sizes.jpg?v=1762353865",
         "width": 1425,
         "height": 842
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-pro-3-4-view.png?v=1709405294",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-pro-3-4-view2.png?v=1760246367",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6126808563882-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/beveler-pro-3-4-view2_373a3da4-000f-4dd9-9edb-af5b613697bc.png?v=1760246367",
+        "width": 1356,
+        "height": 1058
       }
     ],
     "imageRejections": [],
@@ -5837,12 +6372,33 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/products/cutter-closeup-front.jpg?v=1760246396"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view2.png?v=1760246396",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view2_472ce1bb-6899-4b9a-a622-51db1507c425.png?v=1760246396",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view_adeac82f-1078-4a1c-97b5-d3fa19c2b90b.png?v=1709405422",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-6125515899050-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-back-view_ad33a61d-7fac-449d-8743-ee2260960f9f.png?v=1760246396",
         "width": 1200,
         "height": 900
       }
@@ -5931,12 +6487,33 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-back2.png?v=1760246396"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view2.png?v=1760246396",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view2_472ce1bb-6899-4b9a-a622-51db1507c425.png?v=1760246396",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-3-4-view_adeac82f-1078-4a1c-97b5-d3fa19c2b90b.png?v=1709405422",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8009065267370-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/cutter-back-view_ad33a61d-7fac-449d-8743-ee2260960f9f.png?v=1760246396",
         "width": 1200,
         "height": 900
       }
@@ -6100,7 +6677,28 @@
         "height": 1080
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0781/5895/4833/files/iamge13.jpg?v=1737623977",
+        "reason": "below_minimum_resolution"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0781/5895/4833/files/iamge16.jpg?v=1737623994",
+        "reason": "below_minimum_resolution"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0781/5895/4833/files/image_11.jpg?v=1737624023",
+        "reason": "below_minimum_resolution"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0781/5895/4833/files/Image_2_5.jpg?v=1737623931",
+        "reason": "below_minimum_resolution"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0781/5895/4833/files/Wooden-Rectangle-Silicone-Soap-Mould_93178eda-ead3-4482-a791-089509138cba.jpg?v=1737623947",
+        "reason": "below_minimum_resolution"
+      }
+    ],
     "id": 66,
     "slug": "wooden-rectangle-silicone-soap-mould-soap-cutter"
   },
@@ -6243,12 +6841,33 @@
       "https://img.vevorstatic.com/us%2FBXGZJQGQLXDPQGJJNV0%2Fgoods_grid-v6%2Fsoap-cutter-m100-1.2.jpg?timestamp=1659085602000&format=webp"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-1.webp",
         "sourceUrl": "https://img.vevorstatic.com/us%2FBXGZJQGQLXDPQGJJNV0%2Fgoods_grid-v6%2Fsoap-cutter-m100-1.2.jpg?timestamp=1659085602000&format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-2.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FBXGZJQGQLXDPQGJJNV0%2Foriginal_img-v6%2Fsoap-cutter-f1.jpg?timestamp=1659085502000&format=webp&format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-3.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FBXGZJQGQLXDPQGJJNV0%2Foriginal_img-v6%2Fsoap-cutter-f1.jpg?timestamp=1659085502000\\u0026format=webp\\u0026format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-multi-soap-cutter-soap-making-loaf-cutter-cuts-1-15-bars-adjustable-wires-p-01-4.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FBXGZJQGQLXDPQGJJNV0%2Foriginal_img-v6%2Fsoap-cutter-f2.jpg?timestamp=1659085512000&format=webp&format=webp",
         "width": 1600,
         "height": 1600
       }
@@ -6324,12 +6943,33 @@
       "https://img.vevorstatic.com/us%2FFZQGSQGDDQG0B2GL6V0%2Fgoods_grid-v2%2Fsoap-cutter-m100-1.2.jpg?timestamp=1700728412000&format=webp"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-1.webp",
         "sourceUrl": "https://img.vevorstatic.com/us%2FFZQDSQGMJQGD1UP7YV0%2Foriginal_img-v2%2Fsoap-cutter-m100-1.2.jpg?timestamp=1700815637000\\u0026format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-2.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FFZQGSQGDDQG0B2GL6V0%2Fgoods_grid-v2%2Fsoap-cutter-m100-1.2.jpg?timestamp=1700728412000&format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-3.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FFZQGSQGDDQG0B2GL6V0%2Foriginal_img-v2%2Fsoap-cutter-f1.jpg?timestamp=1700728369000&format=webp&format=webp",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\vevor-vevor-soap-cutter-cut-1-12-bars-precisely-and-accurately-cut-1-inch-bars-bamboo-soap-4.webp",
+        "sourceUrl": "https://img.vevorstatic.com/us%2FFZQGSQGDDQG0B2GL6V0%2Foriginal_img-v2%2Fsoap-cutter-f1.jpg?timestamp=1700728369000\\u0026format=webp\\u0026format=webp",
         "width": 1600,
         "height": 1600
       }
@@ -6417,7 +7057,10 @@
       "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL-20250106_201844302.PORTRAIT_3.jpg?v=1736195354"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-4.webp"
     ],
     "imageMeta": [
       {
@@ -6425,6 +7068,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL-20250106_201539990.PORTRAIT_3.jpg?v=1736195354",
         "width": 3072,
         "height": 3074
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL-20250106_201844302.PORTRAIT_3.jpg?v=1736195354",
+        "width": 3071,
+        "height": 3072
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/products/PXL_20230211_192934045.PORTRAIT_2.jpg?v=1676307419",
+        "width": 3072,
+        "height": 4080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8007139197180-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/products/PXL_20230212_174300384.PORTRAIT_2.jpg?v=1676307419",
+        "width": 2696,
+        "height": 2696
       }
     ],
     "imageRejections": [],
@@ -6473,12 +7134,19 @@
       "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/nail_file.png?v=1771038224"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8368671391914-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8368671391914-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8368671391914-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8368671391914-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/nail_file.png?v=1771038224",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\lilusoaptools-8368671391914-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/nail_file_1.png?v=1771038224",
         "width": 2048,
         "height": 2048
       }
@@ -6615,7 +7283,10 @@
       "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL_20230514_213042475.PORTRAIT_2.jpg?v=1684100839"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-4.webp"
     ],
     "imageMeta": [
       {
@@ -6623,6 +7294,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL_20230511_180150729.TS_exported_71814_1684087654414_2.jpg?v=1684100839",
         "width": 1080,
         "height": 1149
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL_20230511_181151711.TS_exported_74721_1684100763539.jpg?v=1684100839",
+        "width": 1080,
+        "height": 1079
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL_20230514_180413504.PORTRAIT_2.jpg?v=1684100839",
+        "width": 3072,
+        "height": 3071
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\elysian-acres-soap-8064949682428-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL_20230514_180427866.PORTRAIT_2.jpg?v=1684100839",
+        "width": 3072,
+        "height": 3061
       }
     ],
     "imageRejections": [],
@@ -6796,12 +7485,19 @@
       "https://cdn.shopify.com/s/files/1/2586/5648/files/blender_nest1.jpg?v=1784690214"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-11073951662247-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-11073951662247-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-11073951662247-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-11073951662247-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/blender_nest1.jpg?v=1784690214",
+        "width": 5326,
+        "height": 3926
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\customcrafttools-11073951662247-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2586/5648/files/blender_nest2.jpg?v=1784690214",
         "width": 5326,
         "height": 3926
       }
@@ -6939,12 +7635,26 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessGROUP.jpg?v=1623867687"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessGROUP.jpg?v=1623867687",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessINTERIOR.jpg?v=1623867683",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15457517576-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessLARGE.jpg?v=1623867680",
         "width": 2048,
         "height": 2048
       }
@@ -7257,7 +7967,8 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/47020-2.jpg?v=1705189008"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15514566664-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15514566664-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15514566664-2.webp"
     ],
     "imageMeta": [
       {
@@ -7265,9 +7976,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/SaltScoop-ModernWooden-CloseUp.jpg?v=1705189008",
         "width": 2048,
         "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-15514566664-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/47020-2.jpg?v=1705189008",
+        "width": 2048,
+        "height": 2048
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/2163/6633/products/Modern-Wooden-Salt-Scoop.jpg?v=1705189008",
+        "reason": "duplicate_image"
+      }
+    ],
     "id": 80,
     "slug": "salt-scoop-modern-wooden"
   },
@@ -7842,12 +8564,26 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Measuring-Cup-2.jpg?v=1567892696"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Measuring-Cup-1.jpg?v=1567892684",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Measuring-Cup-2.jpg?v=1567892696",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943678378053-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Measuring-Cup-3.jpg?v=1567892670",
         "width": 2048,
         "height": 2048
       }
@@ -8079,12 +8815,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Spatula.jpg?v=1567964089"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943800340549-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943800340549-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943800340549-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943800340549-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Spatula-Close-Up.jpg?v=1567964089",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943800340549-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/Silicone-Spatula.jpg?v=1567964089",
         "width": 2048,
         "height": 2048
       }
@@ -8156,12 +8899,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotMatteBlackINTERIOR.jpg?v=1623864074"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-6608382296133-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-6608382296133-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-6608382296133-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-6608382296133-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotMatteBlackINTERIOR.jpg?v=1623864074",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-6608382296133-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotMatteBlackSMALL.jpg?v=1623864070",
         "width": 2048,
         "height": 2048
       }
@@ -8670,7 +9420,8 @@
       "https://soapequipment.com/wp-content/uploads/2025/08/91.jpg"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-118-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-118-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-118-2.webp"
     ],
     "imageMeta": [
       {
@@ -8678,9 +9429,20 @@
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2020/12/PotTipper2.jpg",
         "width": 1080,
         "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-118-2.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/08/81.jpg",
+        "width": 1080,
+        "height": 1080
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://soapequipment.com/wp-content/uploads/2025/08/91.jpg",
+        "reason": "duplicate_image"
+      }
+    ],
     "id": 92,
     "slug": "80-quart-pot-tipper"
   },
@@ -8730,12 +9492,26 @@
       "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper.png"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-1.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper-1.png",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-2.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper-2.png",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-1860-3.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper.png",
         "width": 1080,
         "height": 1080
       }
@@ -8792,7 +9568,8 @@
       "https://soapequipment.com/wp-content/uploads/2025/09/Mighty-Mixer-4.png"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-275-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-275-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-275-2.webp"
     ],
     "imageMeta": [
       {
@@ -8800,9 +9577,28 @@
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Mighty-Mixer-in-PT.jpg",
         "width": 1080,
         "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-275-2.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Mighty-Mixer-in-tank.jpg",
+        "width": 1080,
+        "height": 1080
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://soapequipment.com/wp-content/uploads/2021/10/Mighty-Mixer.jpg",
+        "reason": "below_minimum_resolution"
+      },
+      {
+        "url": "https://soapequipment.com/wp-content/uploads/2025/09/Mighty-Mixer-3.png",
+        "reason": "duplicate_image"
+      },
+      {
+        "url": "https://soapequipment.com/wp-content/uploads/2025/09/Mighty-Mixer-4.png",
+        "reason": "duplicate_image"
+      }
+    ],
     "id": 94,
     "slug": "mighty-mixer"
   },
@@ -9196,12 +9992,26 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessGROUP_ba0a83cb-f64e-43e7-b39f-627c58d3c859.jpg?v=1623867722"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessGROUP_ba0a83cb-f64e-43e7-b39f-627c58d3c859.jpg?v=1623867722",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessINTERIOR_0368157b-3647-4698-8712-9dbd83af4b3e.jpg?v=1623867715",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-3943682080837-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/CandlePourPotStainlessSMALL.jpg?v=1623867710",
         "width": 2048,
         "height": 2048
       }
@@ -9637,7 +10447,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8700-soap-box-no-window-kraft-color-secondary-2.jpg?v=1775178530"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975153205282-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975153205282-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975153205282-2.webp"
     ],
     "imageMeta": [
       {
@@ -9645,9 +10456,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8700-soap-box-no-window-kraft-color-secondary-1.jpg?v=1775178530",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975153205282-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8700-soap-box-no-window-kraft-color-secondary-2.jpg?v=1775178530",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8700-soap-box-no-window-kraft-color-thumbnail.jpg?v=1775178530",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 106,
     "slug": "soap-box-no-window-kraft-color"
   },
@@ -9798,7 +10620,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/6535-soap-box-oval-window-kraft-color-secondary-2.jpg?v=1775192077"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975159136290-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975159136290-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975159136290-2.webp"
     ],
     "imageMeta": [
       {
@@ -9806,9 +10629,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/6535-soap-box-oval-window-kraft-color-secondary-1.jpg?v=1775192077",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975159136290-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/6535-soap-box-oval-window-kraft-color-secondary-2.jpg?v=1775192077",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/6535-soap-box-oval-window-kraft-color-thumbnail.jpg?v=1775192077",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 107,
     "slug": "soap-box-oval-window-kraft-color"
   },
@@ -9929,7 +10763,16 @@
         "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/14788-soap-box-square-with-no-window-kraft-color-secondary-2.jpg?v=1775172505",
+        "reason": "duplicate_image"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/14788-soap-box-square-with-no-window-kraft-color-thumbnail.jpg?v=1775172505",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 108,
     "slug": "soap-box-square-with-no-window-kraft-color"
   },
@@ -10004,7 +10847,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12983-soap-box-double-bar-with-windows-kraft-color-secondary-2.jpg?v=1775176261"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975253475362-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975253475362-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975253475362-2.webp"
     ],
     "imageMeta": [
       {
@@ -10012,9 +10856,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12983-soap-box-double-bar-with-windows-kraft-color-secondary-1.jpg?v=1775176261",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975253475362-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12983-soap-box-double-bar-with-windows-kraft-color-secondary-2.jpg?v=1775176261",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12983-soap-box-double-bar-with-windows-kraft-color-thumbnail.jpg?v=1775176261",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 109,
     "slug": "soap-box-double-bar-with-windows-kraft-color"
   },
@@ -10106,7 +10961,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8004-soap-box-rectangle-window-kraft-color-secondary-2.jpg?v=1775192425"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975277264930-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975277264930-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975277264930-2.webp"
     ],
     "imageMeta": [
       {
@@ -10114,9 +10970,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8004-soap-box-rectangle-window-kraft-color-secondary-1.jpg?v=1775192425",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975277264930-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8004-soap-box-rectangle-window-kraft-color-secondary-2.jpg?v=1775192425",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/8004-soap-box-rectangle-window-kraft-color-thumbnail.jpg?v=1775192425",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 110,
     "slug": "soap-box-rectangle-window-kraft-color"
   },
@@ -10300,7 +11167,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12108-soap-box-square-with-round-window-kraft-color-secondary-2.jpg?v=1775181090"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975298695202-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975298695202-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975298695202-2.webp"
     ],
     "imageMeta": [
       {
@@ -10308,9 +11176,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12108-soap-box-square-with-round-window-kraft-color-secondary-1.jpg?v=1775181090",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975298695202-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12108-soap-box-square-with-round-window-kraft-color-secondary-2.jpg?v=1775181090",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12108-soap-box-square-with-round-window-kraft-color-thumbnail.jpg?v=1775181090",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 111,
     "slug": "soap-box-square-with-round-window-kraft-color"
   },
@@ -10403,7 +11282,8 @@
       "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12984-soap-box-top-window-kraft-color-secondary-2.jpg?v=1775181068"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975341457442-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975341457442-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975341457442-2.webp"
     ],
     "imageMeta": [
       {
@@ -10411,9 +11291,20 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12984-soap-box-top-window-kraft-color-secondary-1.jpg?v=1775181068",
         "width": 4000,
         "height": 4000
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\wholesale-supplies-plus-7975341457442-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12984-soap-box-top-window-kraft-color-secondary-2.jpg?v=1775181068",
+        "width": 4000,
+        "height": 4000
       }
     ],
-    "imageRejections": [],
+    "imageRejections": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0772/9673/0146/files/12984-soap-box-top-window-kraft-color-thumbnail.jpg?v=1775181068",
+        "reason": "disallowed_url"
+      }
+    ],
     "id": 112,
     "slug": "soap-box-top-window-kraft-color"
   },
@@ -10613,7 +11504,10 @@
       "https://cdn.shopify.com/s/files/1/0048/7541/9717/products/IMG_5359.jpg?v=1679066482"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-4.webp"
     ],
     "imageMeta": [
       {
@@ -10621,6 +11515,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0048/7541/9717/products/IMG_5359.jpg?v=1679066482",
         "width": 2277,
         "height": 1670
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0048/7541/9717/products/soapboxendon.jpg?v=1679066482",
+        "width": 2200,
+        "height": 2228
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0048/7541/9717/products/soapboxesfolded.jpg?v=1679066482",
+        "width": 2251,
+        "height": 1690
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\nutley-s-kitchen-gardens-6787432120375-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0048/7541/9717/products/Soapboxmain.jpg?v=1679066482",
+        "width": 2203,
+        "height": 1664
       }
     ],
     "imageRejections": [],
@@ -11073,7 +11985,10 @@
       "https://cdn.shopify.com/s/files/1/1266/7449/files/Sisal_Soap_Bag_and_Bar_Soap.png?v=1750259799"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-4.webp"
     ],
     "imageMeta": [
       {
@@ -11081,6 +11996,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/1266/7449/files/Eco_friendly_bar_soap_saver_bag.png?v=1750259796",
         "width": 1024,
         "height": 1024
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/1266/7449/files/Goat_Milk_Bar_Soap_with_Sisal_Soap_Saver_Bag.png?v=1750259794",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/1266/7449/files/Sisal_Soap_Bag.png?v=1750259792",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\be-green-bath-and-body-8840676737298-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/1266/7449/files/Sisal_Soap_Bag_and_Bar_Soap.png?v=1750259799",
+        "width": 2048,
+        "height": 2048
       }
     ],
     "imageRejections": [],
@@ -11284,12 +12217,19 @@
       "https://cdn.shopify.com/s/files/1/2163/6633/products/NEW-Terry-Soap-Pouch.jpg?v=1704943818"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-2165064335429-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-2165064335429-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-2165064335429-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-2165064335429-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/TerryCottonSoapPouch.jpg?v=1704943818",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\voyageur-soap-candle-2165064335429-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/products/NEW-Terry-Soap-Pouch.jpg?v=1704943818",
         "width": 2048,
         "height": 2048
       }
@@ -11390,7 +12330,10 @@
       "https://cdn.shopify.com/s/files/1/0093/5618/1562/products/oapSaverBag_opt_4.jpg?v=1625982542"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-4.webp"
     ],
     "imageMeta": [
       {
@@ -11398,6 +12341,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0093/5618/1562/products/oapSaverBag_opt_1.jpg?v=1625982542",
         "width": 5395,
         "height": 3573
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0093/5618/1562/products/oapSaverBag_opt_2.jpg?v=1625982542",
+        "width": 5263,
+        "height": 3423
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0093/5618/1562/products/oapSaverBag_opt_3.jpg?v=1625982542",
+        "width": 4705,
+        "height": 3485
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\ecoroots-2509017907258-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0093/5618/1562/products/oapSaverBag_opt_4.jpg?v=1625982542",
+        "width": 4000,
+        "height": 3169
       }
     ],
     "imageRejections": [],
@@ -11458,12 +12419,19 @@
       "https://cdn.shopify.com/s/files/1/0742/4032/7923/files/GGE_Soap_Bag.jpg?v=1748137604"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\green-gaia-essentials-9104828432627-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\green-gaia-essentials-9104828432627-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\green-gaia-essentials-9104828432627-2.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\green-gaia-essentials-9104828432627-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0742/4032/7923/files/GGE_Soap_Bag.jpg?v=1748137604",
+        "width": 4284,
+        "height": 4284
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\green-gaia-essentials-9104828432627-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0742/4032/7923/files/GGE_Soap_Saver.jpg?v=1748137604",
         "width": 4284,
         "height": 4284
       }
@@ -11625,7 +12593,10 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_3974.jpg?v=1732635793"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-4.webp"
     ],
     "imageMeta": [
       {
@@ -11633,6 +12604,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_2109.jpg?v=1708734605",
         "width": 4284,
         "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_2110.jpg?v=1708734605",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_3971.jpg?v=1732635794",
+        "width": 4284,
+        "height": 5161
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8205256392855-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_3974.jpg?v=1732635793",
+        "width": 3024,
+        "height": 4032
       }
     ],
     "imageRejections": [],
@@ -11879,12 +12868,33 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/3A25A51F-2D71-4282-A9F2-3633BA44A7F9.png?v=1700791539"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/192BEA8D-32A7-4502-AD55-E78CFB44A934_43fbd37d-b992-4533-ab83-b16d2de9697e.png?v=1700791548",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/2A2AB2A8-83DD-4246-A940-112BE7662888_d4cfa484-c985-4d65-be9c-be6139b21ba8.png?v=1700791548",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/3A25A51F-2D71-4282-A9F2-3633BA44A7F9.png?v=1700791539",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417057943-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/B3FE4C98-0C2A-4B4C-B23A-32E865D9E266_9a5054bb-0ed0-49d7-8751-35b63ef831fd.png?v=1700791553",
         "width": 1536,
         "height": 2048
       }
@@ -11940,12 +12950,33 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/image1.jpg?v=1756317292"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/BUSY_BEE_14_lbs_L_X_W_X_H_26.95_cm_x_25.35_cm_x_10.30_cm_10_12_x_10_x_4_.zip_-_6.png?v=1742147537",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/image1.jpg?v=1756317292",
+        "width": 4284,
+        "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/Untitled_design.zip_-_2.png?v=1742147537",
+        "width": 1536,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-6226417352855-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/Untitled_design.zip_-_5.png?v=1742147537",
         "width": 1536,
         "height": 2048
       }
@@ -12003,12 +13034,33 @@
       "https://soapequipment.com/wp-content/uploads/2021/10/Wax-In-Mold.jpg"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-4.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-1.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Wax-in-Mold-4.jpg",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-2.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Wax-In-Mold.jpg",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-3.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/MP-Molds-1.png",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\soapequipment-952-4.webp",
+        "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/MP-Molds-2.png",
         "width": 1080,
         "height": 1080
       }
@@ -12685,7 +13737,9 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362_0027e088-11b2-40b4-ad3b-12b353be463b.jpg?v=1709172934"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-3.webp"
     ],
     "imageMeta": [
       {
@@ -12693,6 +13747,18 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1080_84f0f9c6-982a-4650-b3b3-9116150dd1d7.jpg?v=1709172934",
         "width": 4284,
         "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1361_d71d4827-0ba4-45c7-81d8-b4da6dbec089.jpg?v=1709172934",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781013655-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362_0027e088-11b2-40b4-ad3b-12b353be463b.jpg?v=1709172934",
+        "width": 3024,
+        "height": 4032
       }
     ],
     "imageRejections": [],
@@ -12743,7 +13809,10 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1093_363d828c-b5e5-4d47-bbf3-03f90845f729.jpg?v=1709174686"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-4.webp"
     ],
     "imageMeta": [
       {
@@ -12751,6 +13820,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1093_363d828c-b5e5-4d47-bbf3-03f90845f729.jpg?v=1709174686",
         "width": 4284,
         "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1360_6719c2ff-c052-4b56-8ade-d38d52acace9.jpg?v=1709174686",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1361_4a4ef66d-c3fa-47f5-b703-771d9d51a2d7.jpg?v=1709174685",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203782062231-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362_98be221b-c421-45f6-bd60-48a09ed2b2c3.jpg?v=1709174685",
+        "width": 3024,
+        "height": 4032
       }
     ],
     "imageRejections": [],
@@ -12801,7 +13888,10 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/HDPE_Trevor_Soap_Mold_Lids.jpg?v=1770320243"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-4.webp"
     ],
     "imageMeta": [
       {
@@ -12809,6 +13899,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/HDPE_Trevor_Soap_Mold.jpg?v=1770320078",
         "width": 4284,
         "height": 5712
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/HDPE_Trevor_Soap_Mold_2.jpg?v=1770320131",
+        "width": 1152,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/HDPE_Trevor_Soap_Mold_3.jpg?v=1770320173",
+        "width": 1152,
+        "height": 2048
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8995539746967-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/HDPE_Trevor_Soap_Mold_Lids.jpg?v=1770320243",
+        "width": 1152,
+        "height": 2048
       }
     ],
     "imageRejections": [],
@@ -12860,7 +13968,10 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8745.jpg?v=1699645467"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-4.webp"
     ],
     "imageMeta": [
       {
@@ -12868,6 +13979,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8744_ff090f5f-1606-40ec-b15c-b411f44e8770.jpg?v=1699645467",
         "width": 3024,
         "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8745.jpg?v=1699645467",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8746_c3ca13b9-c2bb-4d35-92c4-d60109a64b76.jpg?v=1699645467",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-4719813361709-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8747_f10a9fe6-041a-4050-8d54-bdaed4c4b46b.jpg?v=1699645467",
+        "width": 3024,
+        "height": 3170
       }
     ],
     "imageRejections": [],
@@ -12920,7 +14049,10 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8748_963bec68-c72c-4d7f-b343-98add7290a62.jpg?v=1699644792"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-3.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-4.webp"
     ],
     "imageMeta": [
       {
@@ -12928,6 +14060,24 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8742_3891590c-82e8-4092-82c2-35ed3e8082ca.jpg?v=1699644792",
         "width": 3024,
         "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8744.jpg?v=1699644792",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8746.jpg?v=1699644792",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-5396483047575-4.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_8747.jpg?v=1699644792",
+        "width": 3024,
+        "height": 3170
       }
     ],
     "imageRejections": [],
@@ -13032,12 +14182,26 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362_31320f78-2544-4529-922b-3ea5b7790972.jpg?v=1708733437"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-3.webp"
     ],
     "imageMeta": [
       {
         "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1361_b6bc128b-603b-430b-8dd2-c32551e50867.jpg?v=1708733437",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362_31320f78-2544-4529-922b-3ea5b7790972.jpg?v=1708733437",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781537943-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1793.jpg?v=1708733437",
         "width": 3024,
         "height": 4032
       }
@@ -13144,7 +14308,9 @@
       "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362.jpg?v=1708732980"
     ],
     "localImages": [
-      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-1.webp"
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-1.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-2.webp",
+      "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-3.webp"
     ],
     "imageMeta": [
       {
@@ -13152,6 +14318,18 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1358.jpg?v=1744398174",
         "width": 2393,
         "height": 3190
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-2.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1361.jpg?v=1708732980",
+        "width": 3024,
+        "height": 4032
+      },
+      {
+        "path": "E:\\web\\web27\\scraper\\out\\staged-images\\winston-walter-8203781832855-3.webp",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0304/9354/0397/files/IMG_1362.jpg?v=1708732980",
+        "width": 3024,
+        "height": 4032
       }
     ],
     "imageRejections": [],

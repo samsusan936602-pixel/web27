@@ -86,20 +86,7 @@
         "soap-making-tools",
         "soap-molds-and-liners",
         "wood-molds"
-      ],
-      "categoryOverrides": {
-        "6331768582": "kits",
-        "6331905862": "kits",
-        "6332648966": "kits",
-        "7612234629367": "kits",
-        "7612267299063": "kits",
-        "7612274082039": "kits",
-        "7971329769719": "kits",
-        "7971329966327": "kits",
-        "7971330064631": "kits",
-        "6331971462": "kits",
-        "4650620026957": "kits"
-      }
+      ]
     },
     {
       "name": "CustomCraftTools",
@@ -135,26 +122,7 @@
         "pre-order-end-june-delivery-hdpe-alissa-mold-28lbs",
         "sneha-20-lbs-short-chubby-slab-mold",
         "hdpe-john-mold-32lbs-tall-skinny"
-      ],
-      "categoryOverrides": {
-        "8205256392855": "business",
-        "8203781537943": "business",
-        "8203781013655": "business",
-        "8203778687127": "business",
-        "8203776393367": "business",
-        "6226417352855": "business",
-        "6226419286167": "business",
-        "6226417057943": "business",
-        "5396483047575": "business",
-        "4719813361709": "business",
-        "6226423382167": "business",
-        "8065086259351": "business",
-        "8995539746967": "business",
-        "9150445748375": "business",
-        "8377175408791": "business",
-        "8203782062231": "business",
-        "8203781832855": "business"
-      }
+      ]
     },
     {
       "name": "Soap & More",

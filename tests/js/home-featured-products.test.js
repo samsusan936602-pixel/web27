@@ -9,7 +9,7 @@ const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 
 assert.match(
   home,
-  /const featuredCategories\s*=\s*\['kits',\s*'molds',\s*'cutting',\s*'packaging'\]/,
+  /const featuredCategories\s*=\s*\['molds',\s*'cutting',\s*'mixing',\s*'packaging'\]/,
   'homepage should select four representative product categories',
 );
 assert.match(

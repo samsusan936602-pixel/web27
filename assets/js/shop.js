@@ -2,6 +2,7 @@
 (function () {
   const $ = s => document.querySelector(s);
   const params = new URLSearchParams(location.search);
+  const categories = SCS.categories.all();
   const state = {
     cat: params.get('cat') || '',
     q: params.get('q') || '',
@@ -37,18 +38,18 @@
   });
 
   /* header copy */
-  const cat = SCS_CATEGORIES.find(c => c.id === state.cat);
+  const cat = categories.find(c => c.id === state.cat);
   if (cat) { $('#shopTitle').textContent = cat.name; $('#shopBlurb').textContent = cat.blurb; $('#crumbCat').textContent = cat.name; document.title = cat.name + ' — SoapCraft Studio'; }
   if (state.q) { $('#shopTitle').textContent = `Results for “${state.q}”`; $('#crumbCat').textContent = 'Search'; }
 
   /* category chips */
   $('#catChips').innerHTML = [`<button class="chip ${!state.cat ? 'on' : ''}" data-cat="">All Supplies</button>`,
-    ...SCS_CATEGORIES.map(c => `<button class="chip ${state.cat === c.id ? 'on' : ''}" data-cat="${c.id}">${c.name}</button>`)].join('');
+    ...categories.map(c => `<button class="chip ${state.cat === c.id ? 'on' : ''}" data-cat="${c.id}">${c.name}</button>`)].join('');
   $('#catChips').addEventListener('click', e => {
     const c = e.target.closest('[data-cat]'); if (!c) return;
     state.cat = c.dataset.cat; state.subs.clear(); state.page = 1;
     syncURL(); renderAll();
-    const cc = SCS_CATEGORIES.find(x => x.id === state.cat);
+    const cc = categories.find(x => x.id === state.cat);
     $('#shopTitle').textContent = cc ? cc.name : 'Shop All Supplies';
     $('#shopBlurb').textContent = cc ? cc.blurb : 'Every tool on the workbench — kits, molds, cutters, packaging and business supplies.';
     $('#crumbCat').textContent = cc ? cc.name : 'Shop All';
@@ -123,7 +124,7 @@
 
   /* filters panel */
   function renderFilters() {
-    const activeCategory = SCS_CATEGORIES.find(item => item.id === state.cat);
+    const activeCategory = categories.find(item => item.id === state.cat);
     const subs = activeCategory
       ? activeCategory.subs
       : [...new Set(SCS.products.all().map(product => product.sub))];

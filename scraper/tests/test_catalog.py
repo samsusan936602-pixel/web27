@@ -1,30 +1,25 @@
 import unittest
 
 from scraper.catalog import (
-    CATEGORY_QUOTAS,
-    CatalogQuotaError,
+    CATALOG_SIZE,
+    CATEGORY_IDS,
+    CatalogSizeError,
     category_from_source,
     is_banned_product,
     material_from_source,
     normalize_candidate,
+    processing_time_from_source,
     select_catalog,
 )
 
 
 class CatalogRulesTests(unittest.TestCase):
-    def test_category_quotas_total_150(self):
+    def test_catalog_has_a_total_size_without_fixed_category_quotas(self):
+        self.assertEqual(CATALOG_SIZE, 150)
         self.assertEqual(
-            CATEGORY_QUOTAS,
-            {
-                "kits": 20,
-                "molds": 30,
-                "cutting": 25,
-                "mixing": 25,
-                "packaging": 25,
-                "business": 25,
-            },
+            CATEGORY_IDS,
+            ("kits", "molds", "cutting", "mixing", "packaging", "business"),
         )
-        self.assertEqual(sum(CATEGORY_QUOTAS.values()), 150)
 
     def test_rejects_raw_ingredients_and_finished_soap(self):
         for title in (
@@ -213,7 +208,34 @@ class CatalogRulesTests(unittest.TestCase):
             "molds",
         )
 
-    def test_category_recognizes_real_tool_sets_and_commercial_equipment(self):
+    def test_category_uses_title_and_source_handle_before_incidental_description(self):
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "Melt and Pour Molds",
+                    "productType": "Loaf and Slab",
+                    "description": "Wrap the mold well before use.",
+                }
+            ),
+            "molds",
+        )
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "New Design Busy Bee 14lbs Tall Skinny",
+                    "description": "Measure before cutting the finished soap.",
+                    "source": {
+                        "url": (
+                            "https://example.test/products/"
+                            "all-in-one-tall-skinny-standard-and-slab-mold"
+                        )
+                    },
+                }
+            ),
+            "molds",
+        )
+
+    def test_category_uses_actual_product_type_instead_of_old_quota_labels(self):
         self.assertEqual(
             category_from_source(
                 {
@@ -223,14 +245,61 @@ class CatalogRulesTests(unittest.TestCase):
                     "tags": [],
                 }
             ),
+            "molds",
+        )
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "Caterpillar Soap Cutting Station",
+                    "productType": "Soap equipment",
+                    "description": "A log splitter and single-bar cutter.",
+                    "tags": [],
+                    "category": "kits",
+                }
+            ),
+            "cutting",
+        )
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "HDPE John Mold 32lbs Tall and Skinny",
+                    "productType": "Production equipment",
+                    "description": "Large HDPE slab mold.",
+                    "tags": [],
+                    "category": "business",
+                }
+            ),
+            "molds",
+        )
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "Professional Digital Read Thermometer",
+                    "productType": "Mixers",
+                    "description": "Stainless steel shaft.",
+                    "tags": [],
+                    "category": "business",
+                }
+            ),
+            "mixing",
+        )
+        self.assertEqual(
+            category_from_source(
+                {
+                    "title": "10 Piece Decorating Kit",
+                    "productType": "Soap tools",
+                    "description": "Ten decorating tools supplied together.",
+                    "tags": [],
+                }
+            ),
             "kits",
         )
         self.assertEqual(
             category_from_source(
                 {
-                    "title": "Light Commercial Power Wand",
-                    "productType": "Mixers",
-                    "description": "Stainless steel shaft.",
+                    "title": "4 Inch Stacking Tray",
+                    "productType": "Production equipment",
+                    "description": "A stackable storage tray.",
                     "tags": [],
                 }
             ),
@@ -288,7 +357,7 @@ class CatalogRulesTests(unittest.TestCase):
                     "tags": [],
                 }
             ),
-            "kits",
+            "molds",
         )
         self.assertEqual(
             category_from_source(
@@ -310,7 +379,7 @@ class CatalogRulesTests(unittest.TestCase):
                     "tags": [],
                 }
             ),
-            "kits",
+            "molds",
         )
         self.assertEqual(
             category_from_source(
@@ -321,14 +390,52 @@ class CatalogRulesTests(unittest.TestCase):
                     "tags": [],
                 }
             ),
-            "business",
+            "molds",
         )
 
-    def test_select_catalog_fills_exact_quotas_deterministically(self):
+    def test_processing_time_keeps_long_source_lead_times(self):
+        self.assertEqual(
+            processing_time_from_source(
+                {
+                    "description": (
+                        "This mold is handmade to order. "
+                        "Our processing time is around 5-7 business days."
+                    )
+                }
+            ),
+            "Made to order — processing time is 5–7 business days.",
+        )
+        self.assertEqual(
+            processing_time_from_source(
+                {
+                    "description": (
+                        "This cutter is handmade by a two-person business "
+                        "and processing time is 3 weeks."
+                    )
+                }
+            ),
+            "Made to order — processing time is 3 weeks.",
+        )
+        self.assertEqual(
+            processing_time_from_source(
+                {"description": "Stainless steel whisk ready for dispatch."}
+            ),
+            "In stock — usually ships in 1–2 business days.",
+        )
+
+    def test_select_catalog_uses_total_size_without_category_quotas(self):
         candidates = []
         source_id = 1
-        for category, count in CATEGORY_QUOTAS.items():
-            for index in range(count + 2):
+        counts = {
+            "kits": 1,
+            "molds": 80,
+            "cutting": 35,
+            "mixing": 35,
+            "packaging": 35,
+            "business": 4,
+        }
+        for category, count in counts.items():
+            for index in range(count):
                 candidates.append(
                     self.make_selected_candidate(category, source_id, index)
                 )
@@ -337,35 +444,28 @@ class CatalogRulesTests(unittest.TestCase):
 
         selected, report = select_catalog(list(reversed(candidates)))
 
-        self.assertEqual(len(selected), 150)
-        self.assertEqual(
-            {
-                category: sum(
-                    product["category"] == category for product in selected
-                )
-                for category in CATEGORY_QUOTAS
-            },
-            CATEGORY_QUOTAS,
-        )
+        self.assertEqual(len(selected), CATALOG_SIZE)
+        self.assertEqual(sum(report["selected_per_category"].values()), CATALOG_SIZE)
+        self.assertEqual(report["selected_per_category"]["kits"], 1)
+        self.assertGreater(report["selected_per_category"]["molds"], 30)
         self.assertEqual(len({p["source"]["url"] for p in selected}), 150)
         self.assertEqual([p["id"] for p in selected], list(range(1, 151)))
         self.assertEqual(report["selected"], 150)
 
-    def test_select_catalog_reports_exact_shortfall(self):
-        candidates = []
-        source_id = 1
-        for category, count in CATEGORY_QUOTAS.items():
-            available = count - 3 if category == "kits" else count
-            for index in range(available):
-                candidates.append(
-                    self.make_selected_candidate(category, source_id, index)
-                )
-                source_id += 1
+    def test_select_catalog_reports_total_shortfall(self):
+        candidates = [
+            self.make_selected_candidate(
+                CATEGORY_IDS[index % len(CATEGORY_IDS)],
+                index + 1,
+                index,
+            )
+            for index in range(CATALOG_SIZE - 3)
+        ]
 
-        with self.assertRaises(CatalogQuotaError) as caught:
+        with self.assertRaises(CatalogSizeError) as caught:
             select_catalog(candidates)
 
-        self.assertEqual(caught.exception.missing, {"kits": 3})
+        self.assertEqual(caught.exception.missing, 3)
 
     @staticmethod
     def make_selected_candidate(category, source_id, index):

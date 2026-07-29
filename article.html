@@ -32,7 +32,7 @@
 <script src="assets/js/layout.js"></script>
 <script>
 const slug = new URLSearchParams(location.search).get('slug');
-const a = SCS_ARTICLES.find(article => article.slug === slug);
+const a = SCS.articles.bySlug(slug);
 const root = document.getElementById('artRoot');
 
 if (!a) {
@@ -79,7 +79,7 @@ if (!a) {
       <a class="btn btn-outline" href="learn.html">Back to library</a>
     </div>`;
 
-  const rel = SCS_ARTICLES.filter(article => article.slug !== a.slug).slice(0, 3);
+  const rel = SCS.articles.all().filter(article => article.slug !== a.slug).slice(0, 3);
   document.getElementById('relSec').hidden = false;
   document.getElementById('relGrid').innerHTML = rel.map(article => {
     const cover = SCS_CONTENT_MEDIA.articleProduct(article);

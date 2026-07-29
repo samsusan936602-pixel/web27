@@ -46,13 +46,13 @@
         <h2 class="h-2" style="margin-bottom:20px">Send A Message</h2>
         <form id="contactForm" novalidate>
           <div class="form-row">
-            <div class="field" data-f="name"><label>Your name</label><input id="cName" placeholder="Jordan Maker"><span class="err">Required</span></div>
-            <div class="field" data-f="email"><label>Email</label><input id="cEmail" type="email" placeholder="you@example.com"><span class="err">Enter a valid email</span></div>
+            <div class="field" data-f="name"><label for="cName">Your name</label><input id="cName" placeholder="Jordan Maker" aria-invalid="false" aria-describedby="cName-error"><span class="err" id="cName-error">Required</span></div>
+            <div class="field" data-f="email"><label for="cEmail">Email</label><input id="cEmail" type="email" placeholder="you@example.com" aria-invalid="false" aria-describedby="cEmail-error"><span class="err" id="cEmail-error">Enter a valid email</span></div>
           </div>
-          <div class="field"><label>Topic</label>
+          <div class="field"><label for="cTopic">Topic</label>
             <select id="cTopic"><option>Order question</option><option>Product advice</option><option>Wholesale / bulk</option><option>Returns &amp; exchanges</option><option>Something else</option></select>
           </div>
-          <div class="field" data-f="msg"><label>Message</label><textarea id="cMsg" rows="5" placeholder="Tell us about your batch..."></textarea><span class="err">A few words help us help you</span></div>
+          <div class="field" data-f="msg"><label for="cMsg">Message</label><textarea id="cMsg" rows="5" placeholder="Tell us about your batch..." aria-invalid="false" aria-describedby="cMsg-error"></textarea><span class="err" id="cMsg-error">A few words help us help you</span></div>
           <button class="btn btn-primary btn-lg" type="submit">Send Message</button>
         </form>
       </div>
@@ -72,10 +72,17 @@ document.getElementById('contactForm').addEventListener('submit', e => {
   const email = document.getElementById('cEmail').value.trim();
   const msg = document.getElementById('cMsg').value.trim();
   const okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  document.querySelector('[data-f="name"]').classList.toggle('invalid', name.length < 2);
-  document.querySelector('[data-f="email"]').classList.toggle('invalid', !okE);
-  document.querySelector('[data-f="msg"]').classList.toggle('invalid', msg.length < 5);
-  if (name.length < 2 || !okE || msg.length < 5) return;
+  const mark = (field, control, invalid) => {
+    document.querySelector(`[data-f="${field}"]`).classList.toggle('invalid', invalid);
+    document.getElementById(control).setAttribute('aria-invalid', String(invalid));
+  };
+  mark('name', 'cName', name.length < 2);
+  mark('email', 'cEmail', !okE);
+  mark('msg', 'cMsg', msg.length < 5);
+  if (name.length < 2 || !okE || msg.length < 5) {
+    document.querySelector('.field.invalid input, .field.invalid textarea')?.focus();
+    return;
+  }
   e.target.reset();
   SCS.toast('Message sent — we reply within one business day');
 });

@@ -121,16 +121,22 @@ class ScrapeOrchestrationTests(unittest.TestCase):
             return {
                 **record,
                 "localImages": [f"{staging_dir}/{record['source']['productId']}.webp"],
+                "requestedImages": max_images,
             }
 
         results = download_shortlist(
             candidates,
             FIXTURES,
             max_workers=2,
+            max_images_per_product=4,
             downloader=fake_download,
         )
 
         self.assertEqual([item["title"] for item in results], ["First", "Second"])
+        self.assertEqual(
+            [item["requestedImages"] for item in results],
+            [4, 4],
+        )
 
     def test_append_metadata_deduplicates_by_source_url(self):
         existing = [

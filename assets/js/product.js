@@ -79,12 +79,20 @@
         </button>
       </div>
       <span class="stock-note" id="stockNote"><span class="dot"></span><span id="stockText"></span></span>
+      <p class="processing-note"><strong>Processing:</strong> ${SCS.esc(p.processingTime || 'See product details for processing time.')}</p>
       <div class="pd-perks">
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Free US shipping over $75</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3 4.5 6v5c0 4.6 3.2 8.4 7.5 10 4.3-1.6 7.5-5.4 7.5-10V6z"/><path d="m9 12 2 2 4-4"/></svg>7-day easy returns</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Detailed product specifications</div>
         <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Real product photography</div>
       </div>
+    </div>
+    <div class="mobile-buy-bar" aria-label="Quick purchase">
+      <div class="mobile-buy-copy">
+        <span class="mobile-buy-label">Current price</span>
+        <strong class="mobile-buy-price" id="mobilePrice">${SCS.money(selectedVariant?.price ?? p.price)}</strong>
+      </div>
+      <button class="btn btn-primary" id="mobileAddBtn" type="button">Add to Cart</button>
     </div>
     <div class="pd-detail-panel">
       <div class="tabs" id="tabs">
@@ -133,6 +141,9 @@
     const available = Boolean(variant?.available);
     $('#addBtn').disabled = !available;
     $('#addLabel').textContent = available ? 'Add to Cart' : 'Out of Stock';
+    $('#mobileAddBtn').disabled = !available;
+    $('#mobileAddBtn').textContent = available ? 'Add to Cart' : 'Out of Stock';
+    $('#mobilePrice').textContent = SCS.money(price);
     $('#stockNote').classList.toggle('out', !available);
     $('#stockText').textContent = available ? 'In stock' : 'This variant is out of stock';
     const skuCell = $('#activeSku');
@@ -157,12 +168,14 @@
   $('#qDec').onclick = () => setQuantity(+quantity.value - 1);
   $('#qInc').onclick = () => setQuantity(+quantity.value + 1);
   quantity.addEventListener('change', () => setQuantity(parseInt(quantity.value, 10)));
-  $('#addBtn').onclick = () => {
+  const addSelectedToCart = () => {
     if (!selectedVariant?.available) return;
     SCS.cart.add(p.id, selectedVariant.sourceId, +quantity.value);
     SCS.toast(`${p.title} (${Object.values(selectedVariant.options || {}).join(' / ')}) × ${quantity.value} added`);
     document.querySelector('[data-open-cart]')?.click();
   };
+  $('#addBtn').onclick = addSelectedToCart;
+  $('#mobileAddBtn').onclick = addSelectedToCart;
 
   const reviewItems = p.reviewItems || [];
   const reviewBody = reviewItems.length

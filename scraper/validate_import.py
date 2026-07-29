@@ -15,7 +15,7 @@ from PIL import Image
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scraper.catalog import CATEGORY_QUOTAS
+from scraper.catalog import CATALOG_SIZE, CATEGORY_IDS
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,11 +45,11 @@ def load_products(path: Path = PRODUCTS_PATH) -> list[dict]:
 
 
 def _validate_products(products: list[dict]) -> dict:
-    assert len(products) == 150, f"expected 150 products, got {len(products)}"
-    counts = Counter(product["category"] for product in products)
-    assert dict(counts) == CATEGORY_QUOTAS, (
-        f"category quotas differ: {dict(counts)}"
+    assert len(products) == CATALOG_SIZE, (
+        f"expected {CATALOG_SIZE} products, got {len(products)}"
     )
+    counts = Counter(product["category"] for product in products)
+    assert set(counts).issubset(CATEGORY_IDS), f"unknown categories: {dict(counts)}"
     assert [product["id"] for product in products] == list(range(1, 151))
     assert len({product["slug"] for product in products}) == 150
     assert len({product["source"]["url"] for product in products}) == 150
@@ -60,6 +60,7 @@ def _validate_products(products: list[dict]) -> dict:
     for product in products:
         assert product["title"].strip()
         assert product["description"].strip()
+        assert product["processingTime"].strip()
         assert product["material"].strip()
         assert product["specs"].get("Material") == product["material"]
         assert product["rating"] == 0 and product["reviews"] == 0
@@ -100,8 +101,11 @@ def _validate_products(products: list[dict]) -> dict:
     assert not any(sku.startswith("SCS-") for sku in variant_skus)
     product_assets = list((ROOT / "assets" / "img" / "products").rglob("*"))
     assert not any(path.suffix.lower() == ".svg" for path in product_assets)
-    assert len(image_paths) == 150
-    assert len(list((ROOT / "assets" / "img" / "products").rglob("*.webp"))) == 150
+    assert len(image_paths) >= CATALOG_SIZE
+    assert (
+        len(list((ROOT / "assets" / "img" / "products").rglob("*.webp")))
+        == len(image_paths)
+    )
     return {
         "products": len(products),
         "categories": dict(counts),

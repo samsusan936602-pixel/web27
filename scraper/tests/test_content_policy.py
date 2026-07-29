@@ -133,6 +133,71 @@ class ProductContentPolicyTests(unittest.TestCase):
             [],
         )
 
+    def test_neutralizes_supplier_voice_but_keeps_origin_and_processing_time(self):
+        source = (
+            "Made of certified food-grade HDPE plastic and silicone. "
+            "Handcrafted by the two of us in USA from domestic made materials. "
+            "Every item in our store is handmade to order, and we typically "
+            "need about 5 to 7 business days to get it ready. "
+            "Thanks, Alex&Alex"
+        )
+
+        cleaned = sanitize_product_description(
+            source,
+            "CustomCraftTools",
+            title="Vega Slab Soap Mold",
+            material="HDPE and silicone",
+            specs={"Capacity": "8 lb"},
+        )
+
+        self.assertIn("Made in the USA from domestically sourced materials", cleaned)
+        self.assertIn("processing typically takes 5–7 business days", cleaned)
+        self.assertNotIn("two of us", cleaned)
+        self.assertNotIn("our store", cleaned)
+        self.assertNotIn("Alex&Alex", cleaned)
+        self.assertEqual(
+            find_copy_violations(
+                "Vega Slab Soap Mold",
+                cleaned,
+                "CustomCraftTools",
+            ),
+            [],
+        )
+
+    def test_neutralizes_personal_setup_and_two_person_business_language(self):
+        source = (
+            "Choose the desired cutting width and we'll personally set the wires. "
+            "The cutter is handmade by our small two-person business, and "
+            "processing time is 3 weeks. Please contact us with questions."
+        )
+
+        cleaned = sanitize_product_description(
+            source,
+            "CustomCraftTools",
+            title="Olympus Slab Soap Cutter",
+            material="HDPE",
+            specs={"Cut width": "2–4 in"},
+        )
+
+        self.assertIn("Wires are set to the selected cutting width", cleaned)
+        self.assertIn("processing time is 3 weeks", cleaned)
+        self.assertNotIn("personally", cleaned)
+        self.assertNotIn("two-person business", cleaned)
+        self.assertNotIn("contact us", cleaned.lower())
+
+    def test_reports_supplier_voice_and_signature_as_copy_violations(self):
+        violations = find_copy_violations(
+            "Vega Mold",
+            (
+                "Handcrafted by the two of us in our shop. "
+                "Thanks, Alex&Alex. Contact us for details."
+            ),
+            "CustomCraftTools",
+        )
+
+        self.assertIn("supplier-voice", violations)
+        self.assertIn("supplier-contact", violations)
+
 
 if __name__ == "__main__":
     unittest.main()

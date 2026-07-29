@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import shutil
 import sys
 from collections import Counter
@@ -16,8 +17,9 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scraper.catalog import (
-    CATEGORY_QUOTAS,
-    CatalogQuotaError,
+    CATALOG_SIZE,
+    CATEGORY_IDS,
+    CatalogSizeError,
     category_from_source,
     is_banned_product,
     is_catalog_relevant,
@@ -137,9 +139,17 @@ def collect_source_candidates(
 def shortlist_candidates(
     candidates: list[dict[str, Any]], extra_per_category: int = 20
 ) -> list[dict[str, Any]]:
-    """Bound image downloads while retaining a category failure buffer."""
+    """Bound image downloads using observed categories, not fixed quotas."""
     shortlisted: list[dict[str, Any]] = []
-    for category, quota in CATEGORY_QUOTAS.items():
+    active_categories = [
+        category
+        for category in CATEGORY_IDS
+        if any(item["category"] == category for item in candidates)
+    ]
+    base_per_category = math.ceil(
+        CATALOG_SIZE / max(1, len(active_categories))
+    )
+    for category in active_categories:
         pool = sorted(
             (item for item in candidates if item["category"] == category),
             key=lambda item: (
@@ -150,7 +160,7 @@ def shortlist_candidates(
                 item["title"].casefold(),
             ),
         )
-        shortlisted.extend(pool[: quota + extra_per_category])
+        shortlisted.extend(pool[: base_per_category + extra_per_category])
     return shortlisted
 
 
@@ -159,12 +169,17 @@ def download_shortlist(
     staging_dir: Path,
     *,
     max_workers: int = 8,
+    max_images_per_product: int = 4,
     downloader: Callable[..., dict[str, Any]] = download_product_images,
 ) -> list[dict[str, Any]]:
     """Download independent candidate images concurrently while preserving order."""
     def download_one(candidate: dict[str, Any]) -> dict[str, Any]:
         try:
-            return downloader(candidate, staging_dir, max_images=1)
+            return downloader(
+                candidate,
+                staging_dir,
+                max_images=max_images_per_product,
+            )
         except Exception as exc:
             failed = dict(candidate)
             failed["localImages"] = []
@@ -228,7 +243,12 @@ def refresh_candidate_materials(
         updated = dict(item)
         source = updated.get("source") or {}
         override_key = f"{source.get('site', '')}:{source.get('productId', '')}"
-        category = category_overrides.get(override_key, updated.get("category"))
+        inferred = category_from_source({**updated, "category": ""})
+        category = (
+            inferred
+            or category_overrides.get(override_key)
+            or updated.get("category")
+        )
         if not category or not is_catalog_relevant(updated, category):
             continue
         updated["category"] = category
@@ -321,6 +341,7 @@ def run_scrape(
         shortlisted,
         staging_dir,
         max_workers=int(config.get("imageWorkers", 8)),
+        max_images_per_product=int(config.get("maxImagesPerProduct", 4)),
     )
     for index, enriched in enumerate(downloaded, start=1):
         candidate = shortlisted[index - 1]
@@ -339,8 +360,8 @@ def run_scrape(
     )
     try:
         selected, selection_report = select_catalog(with_images)
-    except CatalogQuotaError as exc:
-        report["selectionError"] = {"missing": exc.missing}
+    except CatalogSizeError as exc:
+        report["selectionError"] = {"missingTotal": exc.missing}
         _write_json(out_dir / "scrape-report.json", report)
         print(json.dumps(report, ensure_ascii=False, indent=2))
         return 2

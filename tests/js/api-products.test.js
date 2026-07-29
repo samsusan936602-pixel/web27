@@ -29,6 +29,7 @@ function loadApi() {
         image: 'assets/img/products/cutting/real-cutter.webp',
         price: 10,
         stock: 1,
+        processingTime: 'Made to order — processing time is 5–7 business days.',
         variantGroups: [{ name: 'Size', options: ['Small', 'Large'] }],
         variantItems: [
           {
@@ -91,7 +92,15 @@ assert.equal(line.variantSku, 'CUT-L');
 assert.equal(JSON.stringify(line.variantOptions), '{"Size":"Large"}');
 assert.equal(line.variant, 'Large');
 assert.equal(line.price, 15);
+assert.equal(
+  line.processingTime,
+  'Made to order — processing time is 5–7 business days.',
+);
 assert.equal(SCS.cart.totals().sub, 30);
+assert.equal(SCS.cart.totals().tax, 0);
+assert.equal(SCS.cart.totals().taxPending, true);
+assert.equal(SCS.cart.totals({ state: 'CO' }).tax, 0.87);
+assert.equal(SCS.cart.totals({ state: 'CO' }).taxPending, false);
 
 SCS.cart.add(1, 'Large', 1);
 [line] = SCS.cart.lines();

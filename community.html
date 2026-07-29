@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maker Community — SoapCraft Studio</title>
-<meta name="description" content="Meet the makers: Etsy sellers, homesteaders and small batch brands building soap businesses with SoapCraft Studio supplies.">
+<title>Maker Resources — SoapCraft Studio</title>
+<meta name="description" content="Practical soap-making guides for planning batches, choosing equipment, preparing for markets and organizing production.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect x='6' y='14' width='28' height='18' rx='5' fill='%236B7F4E'/></svg>">
 <link rel="stylesheet" href="assets/css/main.css">
 </head>
@@ -15,20 +15,20 @@
   <div class="blob"></div>
   <div class="container">
     <nav class="crumbs"><a href="index.html">Home</a> <span>/</span> <span>Community</span></nav>
-    <h1>Maker <em class="accent">Stories</em></h1>
-    <p class="lead">See what creators are making — real kitchens, real barns, real small batch brands.</p>
+    <h1>Maker <em class="accent">Resources</em></h1>
+    <p class="lead">Practical, source-backed guidance for choosing tools, planning batches and preparing finished bars for sale.</p>
   </div>
 </section>
 
 <section class="section tight">
   <div class="container">
-    <div class="grid community-maker-grid" id="makerGrid" data-stagger></div>
+    <div class="learn-article-grid" id="resourceGrid" data-stagger></div>
 
     <div class="card reveal" style="margin-top:64px;padding:clamp(36px,5vw,64px);text-align:center;background:linear-gradient(120deg,var(--beige),var(--paper))">
-      <span class="hand" style="font-size:2rem">your story belongs here</span>
-      <h2 class="h-1" style="margin:10px 0 14px">Share What You're Making</h2>
-      <p class="lead" style="margin:0 auto 30px">Tag @soapcraftstudio or send us your workbench photo — we feature makers every week.</p>
-      <button class="btn btn-primary btn-lg btn-magnetic" onclick="SCS.toast('Submission portal opens after sign-in')">Submit Your Story</button>
+      <span class="hand" style="font-size:2rem">questions from the workbench are welcome</span>
+      <h2 class="h-1" style="margin:10px 0 14px">Need Help Choosing A Tool?</h2>
+      <p class="lead" style="margin:0 auto 30px">Compare specifications in the catalog or send a product question through the contact form.</p>
+      <a class="btn btn-primary btn-lg btn-magnetic" href="contact.html">Ask A Product Question</a>
     </div>
   </div>
 </section>
@@ -36,24 +36,25 @@
 <div id="chrome-footer"></div>
 <script src="data/categories.js"></script>
 <script src="data/products.js"></script>
-<script src="data/makers.js"></script>
+<script src="data/articles.js"></script>
 <script src="assets/js/api.js"></script>
 <script src="assets/js/content-media.js"></script>
 <script src="assets/js/layout.js"></script>
 <script>
-document.getElementById('makerGrid').innerHTML = SCS_MAKERS.map((m, index) => {
-  const product = SCS_CONTENT_MEDIA.makerProduct(m, index);
+document.getElementById('resourceGrid').innerHTML = SCS.articles.all().map(article => {
+  const product = SCS_CONTENT_MEDIA.articleProduct(article);
   return `
-    <article class="maker-card">
-      <div class="maker-media">
+    <article class="article-card">
+      <a class="thumb" href="article.html?slug=${article.slug}">
         <img src="${product.image}" alt="${SCS.esc(product.title)}" loading="lazy">
-      </div>
-      <div class="quote">
-        <p>“${SCS.esc(m.quote)}”</p>
-        <div class="maker-byline">
-          <b>${SCS.esc(m.name)} · ${SCS.esc(m.shop)}</b>
-          <span>${SCS.esc(m.place)}</span>
+      </a>
+      <div class="body">
+        <div class="meta">
+          <span class="tag">${SCS.esc(article.category)}</span>
+          <span>${article.mins} min read</span>
         </div>
+        <h2><a href="article.html?slug=${article.slug}">${SCS.esc(article.title)}</a></h2>
+        <p>${SCS.esc(article.excerpt)}</p>
       </div>
     </article>`;
 }).join('');

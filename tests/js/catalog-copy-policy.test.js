@@ -48,6 +48,14 @@ const contactPatterns = [
   /@[a-z0-9_]{3,}/i,
   /https?:\/\//i,
 ];
+const supplierVoicePatterns = [
+  /handcrafted by the two of us/i,
+  /thanks,?\s*alex\s*&\s*alex/i,
+  /\bour (?:store|shop)\b/i,
+  /our small two-person business/i,
+  /\bcontact us\b/i,
+  /we['’]ll personally/i,
+];
 
 assert.equal(products.length, 150);
 assert.equal(
@@ -66,6 +74,7 @@ for (const product of products) {
     ...supplierPatterns,
     ...conflictPatterns,
     ...contactPatterns,
+    ...supplierVoicePatterns,
   ]) {
     assert.doesNotMatch(
       visible,
@@ -73,6 +82,20 @@ for (const product of products) {
       `product ${product.id} violates visible copy policy`,
     );
   }
+  assert.ok(product.processingTime, `product ${product.id} needs processing time`);
 }
+
+const counts = Object.fromEntries(
+  ['kits', 'molds', 'cutting', 'mixing', 'packaging', 'business']
+    .map(category => [
+      category,
+      products.filter(product => product.category === category).length,
+    ]),
+);
+assert.equal(counts.kits, 1, 'only the real multi-piece kit belongs in kits');
+assert.ok(counts.molds >= 65, 'individual wood, silicone, and HDPE molds belong in molds');
+assert.ok(counts.cutting >= 27, 'cutting stations belong with cutting tools');
+assert.ok(counts.business <= 2, 'business must not be a quota bucket for molds');
+assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 150);
 
 console.log('catalog-copy-policy.test.js: ok');

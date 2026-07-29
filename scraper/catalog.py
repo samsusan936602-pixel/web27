@@ -11,14 +11,15 @@ from typing import Any
 from urllib.parse import urlparse
 
 
-CATEGORY_QUOTAS = {
-    "kits": 20,
-    "molds": 30,
-    "cutting": 25,
-    "mixing": 25,
-    "packaging": 25,
-    "business": 25,
-}
+CATEGORY_IDS = (
+    "kits",
+    "molds",
+    "cutting",
+    "mixing",
+    "packaging",
+    "business",
+)
+CATALOG_SIZE = 150
 
 BANNED_PATTERNS = (
     r"\bsoap base(?:s)?\b",
@@ -69,25 +70,10 @@ MATERIAL_PATTERNS = (
 
 CATEGORY_PATTERNS = (
     (
-        "kits",
-        r"\bkit\b|\bbundle\b|\bequipment pack\b|\btool set\b|"
-        r"\bsample set\b|\bcomplete set\b|\bsystem\b|\bstation\b|"
-        r"\bmold set\b|\bset of\b|\bmold with silicone liner\b|"
-        r"\bmould with silicone liner\b|\bmold and silicone liner\b|"
-        r"\bmould and silicone liner\b",
-    ),
-    (
-        "business",
-        r"\bprofessional\b|\bcommercial\b|\bproduction\b|\bdrying tray\b|"
-        r"\bstacking tray\b|\bdisplay\b|\borganizer\b|\bregulations book\b|"
-        r"\bdolly\b|\brack\b|\bholder\b|\bstorage\b|\bfilling tray\b|"
-        r"\bwork bench\b|\bfloor scale\b|\btank scale\b",
-    ),
-    (
         "cutting",
         r"\bcutter\b|\bcutting\b|\bmitre\b|\bslicer\b|\bbeveler\b|"
         r"\bplaner\b|\bsplitter\b|\bshaver\b|\bcutting wire\b|"
-        r"\bfinishing file\b|\btrimmer\b",
+        r"\bfinishing file\b|\btrimmer\b|\bcutting station\b",
     ),
     (
         "packaging",
@@ -102,7 +88,19 @@ CATEGORY_PATTERNS = (
         r"\bwhipper\b|\bpower wand\b|\bmixing wand\b|\btank mount\b|"
         r"\bweigh\b",
     ),
-    ("molds", r"\bmold\b|\bmould\b|\bimpression mat\b|\btexture mat\b"),
+    ("molds", r"\bmolds?\b|\bmoulds?\b|\bimpression mat\b|\btexture mat\b"),
+    (
+        "kits",
+        r"\bkit\b|\bbundle\b|\bequipment pack\b|\btool set\b|"
+        r"\bdecorating set\b|\bcomplete tool set\b",
+    ),
+    (
+        "business",
+        r"\bcommercial production\b|\bproduction organization\b|"
+        r"\bdrying tray\b|\bstacking tray\b|\bmarket display\b|"
+        r"\borganizer\b|\bregulations book\b|\bdolly\b|\bstorage rack\b|"
+        r"\bfilling tray\b|\bwork bench\b|\bfloor scale\b|\btank scale\b",
+    ),
 )
 
 DIMENSIONS_RE = re.compile(
@@ -115,11 +113,10 @@ DIMENSIONS_RE = re.compile(
 )
 
 
-class CatalogQuotaError(ValueError):
-    def __init__(self, missing: dict[str, int]):
+class CatalogSizeError(ValueError):
+    def __init__(self, missing: int):
         self.missing = missing
-        details = ", ".join(f"{category}: {count}" for category, count in missing.items())
-        super().__init__(f"catalog category quotas underfilled ({details})")
+        super().__init__(f"catalog total underfilled by {missing} products")
 
 
 def clean_text(value: Any) -> str:
@@ -182,38 +179,24 @@ def material_from_source(record: dict[str, Any]) -> str | None:
 
 
 def category_from_source(record: dict[str, Any]) -> str | None:
-    explicit = clean_text(record.get("category")).lower()
-    if explicit in CATEGORY_QUOTAS:
-        return explicit
     title = clean_text(record.get("title")).lower()
-    if re.search(
-        r"\b(?:10|11|12|15|18|22\.5)\s*(?:lb|pound)\b.*\bmold\b",
-        title,
-        re.IGNORECASE,
-    ):
-        return "business"
     description = clean_text(record.get("description")).lower()
-    if re.search(
-        r"\bmold set\b|\bmould set\b|\bwood mold\s*\+\s*liner|"
-        r"\bwood mould\s*\+\s*liner|\bkit includes\s*:",
-        description,
-        re.IGNORECASE,
+    source = record.get("source") or {}
+    source_url = source.get("url", "") if isinstance(source, dict) else ""
+    for signal in (
+        title,
+        clean_text(record.get("productType")).lower(),
+        clean_text(source_url.replace("-", " ").replace("_", " ")).lower(),
     ):
-        return "kits"
-    if re.search(r"\bsilicone liner\b", description, re.IGNORECASE) and re.search(
-        r"\bclear lid\b|\bwood mold\b|\bwood mould\b|\bremovable sides?\b|"
-        r"\bliner with handles\b",
-        description,
-        re.IGNORECASE,
-    ):
-        return "kits"
-    text = clean_text(f"{title} {record.get('productType', '')}").lower()
+        for category, pattern in CATEGORY_PATTERNS:
+            if re.search(pattern, signal, re.IGNORECASE):
+                return category
     for category, pattern in CATEGORY_PATTERNS:
-        if re.search(pattern, text, re.IGNORECASE):
+        if re.search(pattern, description, re.IGNORECASE):
             return category
     if re.search(
-        r"\bprofessional\b|\bcommercial\b|\bproduction equipment\b|"
-        r"\bmarket display\b|\bshipping station\b",
+        r"\bcommercial production\b|\bproduction equipment\b|"
+        r"\bmarket display\b|\bshipping station\b|\bstacking tray\b",
         description,
         re.IGNORECASE,
     ):
@@ -224,7 +207,31 @@ def category_from_source(record: dict[str, Any]) -> str | None:
         re.IGNORECASE,
     ):
         return "mixing"
+    explicit = clean_text(record.get("category")).lower()
+    if explicit in CATEGORY_IDS:
+        return explicit
     return None
+
+
+def processing_time_from_source(record: dict[str, Any]) -> str:
+    """Return a conservative buyer-facing processing promise from source copy."""
+    text = clean_text(record.get("description"))
+    if re.search(
+        r"\b5\s*(?:-|–|—|to)\s*7\s+business days?\b",
+        text,
+        re.IGNORECASE,
+    ):
+        return "Made to order — processing time is 5–7 business days."
+    if re.search(r"\b3\s+weeks?\b", text, re.IGNORECASE):
+        return "Made to order — processing time is 3 weeks."
+    if re.search(
+        r"\b(?:made|handmade|handcrafted)\s+to\s+order\b|"
+        r"\bpre[\s-]?order\b|\bturn\s*around time\b|\bturnaround time\b",
+        text,
+        re.IGNORECASE,
+    ):
+        return "Made to order — see product details for the current lead time."
+    return "In stock — usually ships in 1–2 business days."
 
 
 def is_catalog_relevant(record: dict[str, Any], category: str) -> bool:
@@ -234,7 +241,8 @@ def is_catalog_relevant(record: dict[str, Any], category: str) -> bool:
         r"\b(?:bottles?|jars?|lids?|pumps?|droppers?|lip|deodorant|"
         r"candles?|sprayers?|valves?|molds?|moulds?|tubes?|caps?|liners?|"
         r"reducers?|vials?|tins?|tea\s+bags?|mixing\s+balls?|mixing\s+cups?|"
-        r"powder\s+shakers?|take\s*out|nail\s+polish|faucets?)\b",
+        r"powder\s+shakers?|take\s*out|nail\s+polish|faucets?|tealights?|"
+        r"incense|holders?)\b",
         title,
         re.IGNORECASE,
     ):
@@ -423,7 +431,7 @@ def slugify(value: str) -> str:
 def select_catalog(
     candidates: list[dict[str, Any]],
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Deduplicate and select the exact deterministic category catalog."""
+    """Deduplicate and select 150 products without forcing category quotas."""
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
     unique: list[dict[str, Any]] = []
@@ -446,20 +454,34 @@ def select_catalog(
         seen_titles.add(title_key)
         unique.append(record)
 
-    selected: list[dict[str, Any]] = []
-    available_counts: dict[str, int] = {}
-    missing: dict[str, int] = {}
-    for category, quota in CATEGORY_QUOTAS.items():
-        pool = sorted(
-            (record for record in unique if record.get("category") == category),
+    if len(unique) < CATALOG_SIZE:
+        raise CatalogSizeError(CATALOG_SIZE - len(unique))
+
+    pools = {
+        category: sorted(
+            (
+                record
+                for record in unique
+                if record.get("category") == category
+            ),
             key=_candidate_rank,
         )
-        available_counts[category] = len(pool)
-        if len(pool) < quota:
-            missing[category] = quota - len(pool)
-        selected.extend(deepcopy(pool[:quota]))
-    if missing:
-        raise CatalogQuotaError(missing)
+        for category in CATEGORY_IDS
+    }
+    available_counts = {
+        category: len(pool) for category, pool in pools.items()
+    }
+    selected: list[dict[str, Any]] = []
+    while len(selected) < CATALOG_SIZE:
+        progressed = False
+        for category in CATEGORY_IDS:
+            if pools[category] and len(selected) < CATALOG_SIZE:
+                selected.append(deepcopy(pools[category].pop(0)))
+                progressed = True
+        if not progressed:
+            break
+    if len(selected) < CATALOG_SIZE:
+        raise CatalogSizeError(CATALOG_SIZE - len(selected))
 
     used_slugs: dict[str, int] = {}
     for product_id, record in enumerate(selected, start=1):
@@ -480,7 +502,7 @@ def select_catalog(
         "available_per_category": available_counts,
         "selected_per_category": {
             category: sum(record["category"] == category for record in selected)
-            for category in CATEGORY_QUOTAS
+            for category in CATEGORY_IDS
         },
     }
     return selected, report

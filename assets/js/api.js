@@ -116,7 +116,8 @@ window.SCS = (function () {
 
   /* ---------- products (static catalog) ---------- */
   const catalog = () => (window.SCS_PRODUCTS || []);
-  const catName = id => (window.SCS_CATEGORIES || []).find(c => c.id === id)?.name || id;
+  const categoryCatalog = () => (window.SCS_CATEGORIES || []);
+  const articleCatalog = () => (window.SCS_ARTICLES || []);
   function resolveVariant(product, choice) {
     if (!product) return null;
     const items = product.variantItems || [];
@@ -200,6 +201,24 @@ window.SCS = (function () {
     },
   };
 
+  const categories = {
+    all: () => categoryCatalog().map(category => {
+      const matches = catalog().filter(product => product.category === category.id);
+      return {
+        ...category,
+        count: matches.length,
+        subs: [...new Set(matches.map(product => product.sub).filter(Boolean))],
+      };
+    }),
+    byId: id => categories.all().find(category => category.id === id),
+  };
+  const catName = id => categories.byId(id)?.name || id;
+
+  const articles = {
+    all: () => articleCatalog(),
+    bySlug: slug => articleCatalog().find(article => article.slug === slug),
+  };
+
   /* ---------- cart (localStorage; mirrors POST /cart contract) ---------- */
   const cart = {
     lines: () => LS.read('cart', []),
@@ -223,6 +242,7 @@ window.SCS = (function () {
         variantId: resolved.sourceId,
         variantSku: resolved.sku,
         variantOptions: { ...(resolved.options || {}) },
+        processingTime: p.processingTime,
         qty,
         category: p.category,
       });
@@ -247,13 +267,25 @@ window.SCS = (function () {
       return SCS_CONFIG.PROMOS[code];
     },
     clearPromo() { LS.write('promo', null); },
-    totals() {
+    totals({ state = '' } = {}) {
       const sub = LS.read('cart', []).reduce((s, l) => s + l.price * l.qty, 0);
       const promo = LS.read('promo', null);
       const discount = promo ? sub * promo.rate : 0;
       const shipping = sub - discount >= SCS_CONFIG.FREE_SHIP_THRESHOLD || sub === 0 ? 0 : SCS_CONFIG.SHIPPING_FLAT;
-      const tax = (sub - discount) * SCS_CONFIG.TAX_RATE;
-      return { sub, discount, shipping, tax, total: sub - discount + shipping + tax, promo };
+      const tax = state === 'CO'
+        ? Math.round((sub - discount) * SCS_CONFIG.TAX_RATE * 100) / 100
+        : 0;
+      return {
+        sub,
+        discount,
+        shipping,
+        tax,
+        taxPending: !state,
+        taxEstimateAvailable: state === 'CO',
+        taxJurisdiction: state || null,
+        total: sub - discount + shipping + tax,
+        promo,
+      };
     },
   };
 
@@ -290,5 +322,19 @@ window.SCS = (function () {
     return `<span class="stars" aria-label="${rating} out of 5 stars">${s}${count != null ? `<span class="count">${rating} (${count})</span>` : ''}</span>`;
   };
 
-  return { request, products, cart, auth, orders, money, esc, toast, stars, catName, LS };
+  return {
+    request,
+    products,
+    categories,
+    articles,
+    cart,
+    auth,
+    orders,
+    money,
+    esc,
+    toast,
+    stars,
+    catName,
+    LS,
+  };
 })();

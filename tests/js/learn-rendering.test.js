@@ -18,5 +18,9 @@ assert.match(learn, /id="startFeature"/);
 assert.match(learn, /Start here/);
 assert.match(learn, /SCS_CONTENT_MEDIA\.articleProduct/);
 assert.doesNotMatch(learn, /\$\{a\.img\}/);
+assert.match(learn, /SCS\.articles\.all\(\)/);
+assert.match(article, /SCS\.articles\.bySlug\(slug\)/);
+assert.doesNotMatch(learn, /\bSCS_ARTICLES\b/);
+assert.doesNotMatch(article, /\bSCS_ARTICLES\b/);
 
 console.log('learn-rendering.test.js: ok');

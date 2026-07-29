@@ -3,38 +3,33 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..', '..');
-const home = fs.readFileSync(path.join(root, 'assets', 'js', 'home.js'), 'utf8');
-const css = fs.readFileSync(path.join(root, 'assets', 'css', 'main.css'), 'utf8');
+const homeHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const homeJs = fs.readFileSync(path.join(root, 'assets', 'js', 'home.js'), 'utf8');
+const community = fs.readFileSync(path.join(root, 'community.html'), 'utf8');
+const makers = fs.readFileSync(path.join(root, 'data', 'makers.js'), 'utf8');
+const visibleClaims = `${homeHtml}\n${homeJs}\n${community}\n${makers}`;
 
-assert.match(
-  home,
-  /const makerProductTargets\s*=\s*\[[\s\S]*category:\s*'cutting'[\s\S]*category:\s*'kits'[\s\S]*category:\s*'molds'[\s\S]*category:\s*'packaging'/,
-  'homepage maker stories should use four relevant catalog categories',
-);
-assert.match(
-  home,
-  /SCS\.products\.byCategory\(target\.category\)/,
-  'maker story imagery should come through the catalog API abstraction',
-);
-assert.match(
-  home,
-  /<img src="\$\{story\.product\.image\}"/,
-  'homepage maker stories should use real imported catalog photography',
-);
-assert.match(
-  css,
-  /\.home-maker-grid\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1\.15fr\)\s+minmax\(360px,\s*\.85fr\)/s,
-  'maker stories should use an editorial featured-plus-list layout',
-);
-assert.match(
-  css,
-  /\.home-maker-grid\s+\.maker-card:first-child\s*\{[^}]*grid-row:\s*span 3/s,
-  'the first maker story should anchor the section as the featured story',
-);
-assert.match(
-  css,
-  /\.home-maker-grid\s+\.maker-card\s+\.quote\s*\{[^}]*position:\s*static[^}]*background:\s*var\(--paper\)[^}]*color:\s*var\(--bark\)/s,
-  'story copy should sit on a readable solid panel instead of covering the image',
-);
+for (const pattern of [
+  /4\.9 from 12,000\+ makers/i,
+  /Loved by 12,000\+ makers/i,
+  /12 thousand makers supplied/i,
+  /49 states shipped weekly/i,
+  /Marisol V\./i,
+  /Cactus Bloom Soap Co\./i,
+  /real kitchens, real barns/i,
+  /we feature makers every week/i,
+]) {
+  assert.doesNotMatch(
+    visibleClaims,
+    pattern,
+    'unverified ratings, scale claims, and named customer stories must not render',
+  );
+}
+
+assert.match(homeHtml, /150 products/i);
+assert.match(homeHtml, /281 purchasable variants/i);
+assert.match(homeJs, /SCS\.articles\.all\(\)/);
+assert.doesNotMatch(homeJs, /SCS_MAKERS/);
+assert.match(community, /SCS\.articles\.all\(\)/);
 
 console.log('home-maker-stories.test.js: ok');

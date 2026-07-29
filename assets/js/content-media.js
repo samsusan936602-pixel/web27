@@ -1,6 +1,5 @@
 /* Shared editorial image selection.
-   Content pages reuse catalog photography through the public product API so
-   maker stories and learning guides never fall back to decorative placeholders. */
+   Learning pages reuse relevant catalog photography through the public API. */
 window.SCS_CONTENT_MEDIA = (function () {
   const articleTargets = {
     'how-to-make-soap-at-home': {
@@ -16,8 +15,8 @@ window.SCS_CONTENT_MEDIA = (function () {
       match: /olympus/i,
     },
     'pricing-handmade-soap-for-etsy': {
-      category: 'business',
-      match: /scale|organizer|professional digital/i,
+      category: 'packaging',
+      match: /kraft brown soap boxes with rectangle window/i,
     },
     'packaging-that-sells': {
       category: 'packaging',
@@ -25,28 +24,17 @@ window.SCS_CONTENT_MEDIA = (function () {
     },
     'first-farmers-market-checklist': {
       category: 'packaging',
-      match: /basket shred|market display|\bstand\b|rack/i,
+      match: /soap box - oval window/i,
     },
     'curing-and-storing-bars': {
       category: 'business',
       match: /4 inch stacking tray/i,
     },
     'from-hobby-to-llc': {
-      category: 'business',
-      match: /hdpe achiever 10lbs/i,
+      category: 'mixing',
+      match: /164 quart pot tipper/i,
     },
   };
-
-  const makerTargets = [
-    { category: 'cutting', match: /olympus/i },
-    { category: 'kits', match: /10 piece decorating kit/i },
-    { category: 'molds', match: /square basic silicone mold/i },
-    { category: 'packaging', match: /sleeve and tray/i },
-    { category: 'mixing', match: /stainless steel spring whisk/i },
-    { category: 'packaging', match: /oval window/i },
-    { category: 'kits', match: /goliath/i },
-    { category: 'cutting', match: /^stainless steel heavy gauge soap cutter$/i },
-  ];
 
   function pick(target) {
     const categoryProducts = SCS.products.byCategory(target.category)
@@ -60,12 +48,9 @@ window.SCS_CONTENT_MEDIA = (function () {
   return {
     articleProduct(article) {
       return pick(articleTargets[article.slug] || {
-        category: 'kits',
-        match: /kit|mold/i,
+        category: 'mixing',
+        match: /measuring cup|pitcher/i,
       });
-    },
-    makerProduct(maker, index) {
-      return pick(makerTargets[index % makerTargets.length]);
     },
   };
 })();

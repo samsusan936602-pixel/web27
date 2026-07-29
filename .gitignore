@@ -1,8 +1,1 @@
-.playwright-cli/
-.worktrees/
-__pycache__/
-*.py[cod]
-
-# Reproducible scraper working data and pre-import backups.
-scraper/out/backup/
-scraper/out/staged-images/
+node_modules/

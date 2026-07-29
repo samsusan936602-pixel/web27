@@ -4230,8 +4230,8 @@ window.SCS_PRODUCTS = [
     "sku": "SM-RND-KLDSCPE-SET5",
     "slug": "kaleidoscope-set-5-round-silicone-column-mold-49",
     "title": "Kaleidoscope Set (5) + Round Silicone Column Mold",
-    "category": "molds",
-    "sub": "Shape Molds",
+    "category": "kits",
+    "sub": "Multi-Piece Sets",
     "price": 88.0,
     "compareAt": null,
     "rating": 0,
@@ -4239,20 +4239,20 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/molds/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
+    "image": "assets/img/products/kits/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
     "gallery": [
-      "assets/img/products/molds/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
-      "assets/img/products/molds/kaleidoscope-set-5-round-silicone-column-mold-49-2.webp"
+      "assets/img/products/kits/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
+      "assets/img/products/kits/kaleidoscope-set-5-round-silicone-column-mold-49-2.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/molds/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
+        "path": "assets/img/products/kits/kaleidoscope-set-5-round-silicone-column-mold-49-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Kaleidoscope-Set_5_-Round-Mold.jpg?v=1734126271",
         "width": 1800,
         "height": 1800
       },
       {
-        "path": "assets/img/products/molds/kaleidoscope-set-5-round-silicone-column-mold-49-2.webp",
+        "path": "assets/img/products/kits/kaleidoscope-set-5-round-silicone-column-mold-49-2.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Round-Column-Mold.jpg?v=1734126280",
         "width": 1800,
         "height": 1800
@@ -4305,8 +4305,8 @@ window.SCS_PRODUCTS = [
     "sku": "SM-SQR-KLDSCPE-SET5",
     "slug": "kaleidoscope-set-4-square-silicone-column-mold-50",
     "title": "Kaleidoscope Set (4) + Square Silicone Column Mold",
-    "category": "molds",
-    "sub": "Texture & Column Molds",
+    "category": "kits",
+    "sub": "Multi-Piece Sets",
     "price": 78.0,
     "compareAt": null,
     "rating": 0,
@@ -4314,20 +4314,20 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/molds/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
+    "image": "assets/img/products/kits/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
     "gallery": [
-      "assets/img/products/molds/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
-      "assets/img/products/molds/kaleidoscope-set-4-square-silicone-column-mold-50-2.webp"
+      "assets/img/products/kits/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
+      "assets/img/products/kits/kaleidoscope-set-4-square-silicone-column-mold-50-2.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/molds/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
+        "path": "assets/img/products/kits/kaleidoscope-set-4-square-silicone-column-mold-50-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Kaleidoscope-Set_4_-Square-Mold.jpg?v=1734125955",
         "width": 1800,
         "height": 1800
       },
       {
-        "path": "assets/img/products/molds/kaleidoscope-set-4-square-silicone-column-mold-50-2.webp",
+        "path": "assets/img/products/kits/kaleidoscope-set-4-square-silicone-column-mold-50-2.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/2163/6633/files/Love-Your-Suds-Silicone-Square-Column-Mold.jpg?v=1734125972",
         "width": 1800,
         "height": 1800
@@ -6383,8 +6383,8 @@ window.SCS_PRODUCTS = [
     "sku": "ELYSIANA-0E371717EC",
     "slug": "soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70",
     "title": "Soapmaking Tools: 2-in-1 Soap Beveling Set for straight-edged bars",
-    "category": "cutting",
-    "sub": "Finishing Tools",
+    "category": "kits",
+    "sub": "Multi-Piece Sets",
     "price": 11.0,
     "compareAt": null,
     "rating": 0,
@@ -6392,34 +6392,34 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
+    "image": "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
     "gallery": [
-      "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
-      "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-2.webp",
-      "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-3.webp",
-      "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-4.webp"
+      "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
+      "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-2.webp",
+      "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-3.webp",
+      "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-4.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
+        "path": "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL-20250106_201539990.PORTRAIT_3.jpg?v=1736195354",
         "width": 3072,
         "height": 3074
       },
       {
-        "path": "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-2.webp",
+        "path": "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-2.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/files/PXL-20250106_201844302.PORTRAIT_3.jpg?v=1736195354",
         "width": 3071,
         "height": 3072
       },
       {
-        "path": "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-3.webp",
+        "path": "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-3.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/products/PXL_20230211_192934045.PORTRAIT_2.jpg?v=1676307419",
         "width": 3072,
         "height": 4080
       },
       {
-        "path": "assets/img/products/cutting/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-4.webp",
+        "path": "assets/img/products/kits/soapmaking-tools-2-in-1-soap-beveling-set-for-straight-edged-bars-70-4.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0632/7707/2636/products/PXL_20230212_174300384.PORTRAIT_2.jpg?v=1676307419",
         "width": 2696,
         "height": 2696
@@ -6571,8 +6571,8 @@ window.SCS_PRODUCTS = [
     "sku": "LILUSOAP-542BB0CCE7",
     "slug": "stainless-steel-cutting-strings-5-pack-72",
     "title": "Stainless Steel Cutting Strings (5 pack)",
-    "category": "cutting",
-    "sub": "Finishing Tools",
+    "category": "kits",
+    "sub": "Multi-Piece Sets",
     "price": 5.0,
     "compareAt": null,
     "rating": 0,
@@ -6580,13 +6580,13 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/cutting/stainless-steel-cutting-strings-5-pack-72-1.webp",
+    "image": "assets/img/products/kits/stainless-steel-cutting-strings-5-pack-72-1.webp",
     "gallery": [
-      "assets/img/products/cutting/stainless-steel-cutting-strings-5-pack-72-1.webp"
+      "assets/img/products/kits/stainless-steel-cutting-strings-5-pack-72-1.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/cutting/stainless-steel-cutting-strings-5-pack-72-1.webp",
+        "path": "assets/img/products/kits/stainless-steel-cutting-strings-5-pack-72-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0521/5544/9514/files/strings_be7b4a2e-34cd-40b7-9f31-ce28b91e6c07.png?v=1770666974",
         "width": 2048,
         "height": 2048
@@ -8108,8 +8108,8 @@ window.SCS_PRODUCTS = [
     "sku": "80QPT",
     "slug": "80-quart-pot-tipper-92",
     "title": "80 Quart Pot Tipper",
-    "category": "mixing",
-    "sub": "Measuring & Pouring",
+    "category": "business",
+    "sub": "Production Equipment",
     "price": 1200.0,
     "compareAt": null,
     "rating": 0,
@@ -8117,20 +8117,20 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/mixing/80-quart-pot-tipper-92-1.webp",
+    "image": "assets/img/products/business/80-quart-pot-tipper-92-1.webp",
     "gallery": [
-      "assets/img/products/mixing/80-quart-pot-tipper-92-1.webp",
-      "assets/img/products/mixing/80-quart-pot-tipper-92-2.webp"
+      "assets/img/products/business/80-quart-pot-tipper-92-1.webp",
+      "assets/img/products/business/80-quart-pot-tipper-92-2.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/mixing/80-quart-pot-tipper-92-1.webp",
+        "path": "assets/img/products/business/80-quart-pot-tipper-92-1.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2020/12/PotTipper2.jpg",
         "width": 1080,
         "height": 1080
       },
       {
-        "path": "assets/img/products/mixing/80-quart-pot-tipper-92-2.webp",
+        "path": "assets/img/products/business/80-quart-pot-tipper-92-2.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/08/81.jpg",
         "width": 1080,
         "height": 1080
@@ -8183,8 +8183,8 @@ window.SCS_PRODUCTS = [
     "sku": "164QPT",
     "slug": "164-quart-pot-tipper-93",
     "title": "164 Quart Pot Tipper",
-    "category": "mixing",
-    "sub": "Measuring & Pouring",
+    "category": "business",
+    "sub": "Production Equipment",
     "price": 1945.0,
     "compareAt": null,
     "rating": 0,
@@ -8192,27 +8192,27 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/mixing/164-quart-pot-tipper-93-1.webp",
+    "image": "assets/img/products/business/164-quart-pot-tipper-93-1.webp",
     "gallery": [
-      "assets/img/products/mixing/164-quart-pot-tipper-93-1.webp",
-      "assets/img/products/mixing/164-quart-pot-tipper-93-2.webp",
-      "assets/img/products/mixing/164-quart-pot-tipper-93-3.webp"
+      "assets/img/products/business/164-quart-pot-tipper-93-1.webp",
+      "assets/img/products/business/164-quart-pot-tipper-93-2.webp",
+      "assets/img/products/business/164-quart-pot-tipper-93-3.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/mixing/164-quart-pot-tipper-93-1.webp",
+        "path": "assets/img/products/business/164-quart-pot-tipper-93-1.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper-1.png",
         "width": 1080,
         "height": 1080
       },
       {
-        "path": "assets/img/products/mixing/164-quart-pot-tipper-93-2.webp",
+        "path": "assets/img/products/business/164-quart-pot-tipper-93-2.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper-2.png",
         "width": 1080,
         "height": 1080
       },
       {
-        "path": "assets/img/products/mixing/164-quart-pot-tipper-93-3.webp",
+        "path": "assets/img/products/business/164-quart-pot-tipper-93-3.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2025/10/Pot-Tipper.png",
         "width": 1080,
         "height": 1080
@@ -8265,8 +8265,8 @@ window.SCS_PRODUCTS = [
     "sku": "MtyMix",
     "slug": "mighty-mixer-94",
     "title": "Mighty Mixer",
-    "category": "mixing",
-    "sub": "Measuring & Pouring",
+    "category": "business",
+    "sub": "Production Equipment",
     "price": 1390.0,
     "compareAt": null,
     "rating": 0,
@@ -8274,20 +8274,20 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/mixing/mighty-mixer-94-1.webp",
+    "image": "assets/img/products/business/mighty-mixer-94-1.webp",
     "gallery": [
-      "assets/img/products/mixing/mighty-mixer-94-1.webp",
-      "assets/img/products/mixing/mighty-mixer-94-2.webp"
+      "assets/img/products/business/mighty-mixer-94-1.webp",
+      "assets/img/products/business/mighty-mixer-94-2.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/mixing/mighty-mixer-94-1.webp",
+        "path": "assets/img/products/business/mighty-mixer-94-1.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Mighty-Mixer-in-PT.jpg",
         "width": 1080,
         "height": 1080
       },
       {
-        "path": "assets/img/products/mixing/mighty-mixer-94-2.webp",
+        "path": "assets/img/products/business/mighty-mixer-94-2.webp",
         "sourceUrl": "https://soapequipment.com/wp-content/uploads/2021/10/Mighty-Mixer-in-tank.jpg",
         "width": 1080,
         "height": 1080
@@ -8340,8 +8340,8 @@ window.SCS_PRODUCTS = [
     "sku": "MINICUP3",
     "slug": "mini-measuring-cups-3-pack-95",
     "title": "Mini Measuring Cups - 3 Pack",
-    "category": "mixing",
-    "sub": "Measuring & Pouring",
+    "category": "kits",
+    "sub": "Multi-Piece Sets",
     "price": 1.75,
     "compareAt": 2.0,
     "rating": 0,
@@ -8349,13 +8349,13 @@ window.SCS_PRODUCTS = [
     "stock": 1,
     "availability": "In stock",
     "badge": null,
-    "image": "assets/img/products/mixing/mini-measuring-cups-3-pack-95-1.webp",
+    "image": "assets/img/products/kits/mini-measuring-cups-3-pack-95-1.webp",
     "gallery": [
-      "assets/img/products/mixing/mini-measuring-cups-3-pack-95-1.webp"
+      "assets/img/products/kits/mini-measuring-cups-3-pack-95-1.webp"
     ],
     "imageMeta": [
       {
-        "path": "assets/img/products/mixing/mini-measuring-cups-3-pack-95-1.webp",
+        "path": "assets/img/products/kits/mini-measuring-cups-3-pack-95-1.webp",
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0271/3537/7545/files/ChatGPTImageApr6_2026_02_01_00PM.png?v=1775505250",
         "width": 1024,
         "height": 1024

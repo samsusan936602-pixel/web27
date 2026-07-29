@@ -245,8 +245,8 @@ def refresh_candidate_materials(
         override_key = f"{source.get('site', '')}:{source.get('productId', '')}"
         inferred = category_from_source({**updated, "category": ""})
         category = (
-            inferred
-            or category_overrides.get(override_key)
+            category_overrides.get(override_key)
+            or inferred
             or updated.get("category")
         )
         if not category or not is_catalog_relevant(updated, category):

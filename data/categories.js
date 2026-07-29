@@ -2,19 +2,20 @@ window.SCS_CATEGORIES = [
   {
     "id": "kits",
     "name": "Soap Making Kits",
-    "blurb": "Multi-piece tool and decorating sets sold together.",
+    "blurb": "Multi-piece tool sets, bundles and decorating kits sold together.",
     "archetypes": [
       "kitBox"
     ],
     "price": [
-      14.95,
-      14.95
+      1.75,
+      88.0
     ],
     "subs": [
-      "Decorating Kits"
+      "Decorating Kits",
+      "Multi-Piece Sets"
     ],
     "image": "assets/img/scenes/kits-1.svg",
-    "count": 1
+    "count": 6
   },
   {
     "id": "molds",
@@ -34,7 +35,7 @@ window.SCS_CATEGORIES = [
       "Texture & Column Molds"
     ],
     "image": "assets/img/scenes/molds-1.svg",
-    "count": 70
+    "count": 68
   },
   {
     "id": "cutting",
@@ -46,7 +47,7 @@ window.SCS_CATEGORIES = [
       "ruler"
     ],
     "price": [
-      5.0,
+      6.0,
       987.0
     ],
     "subs": [
@@ -54,7 +55,7 @@ window.SCS_CATEGORIES = [
       "Finishing Tools"
     ],
     "image": "assets/img/scenes/cutting-1.svg",
-    "count": 27
+    "count": 25
   },
   {
     "id": "mixing",
@@ -66,14 +67,14 @@ window.SCS_CATEGORIES = [
     ],
     "price": [
       1.65,
-      1945.0
+      434.4
     ],
     "subs": [
       "Temperature",
       "Measuring & Pouring"
     ],
     "image": "assets/img/scenes/mixing-1.svg",
-    "count": 26
+    "count": 22
   },
   {
     "id": "packaging",
@@ -99,7 +100,7 @@ window.SCS_CATEGORIES = [
   {
     "id": "business",
     "name": "Commercial Production",
-    "blurb": "Production organization, curing and storage equipment.",
+    "blurb": "Production-scale equipment for mixing, curing and storage.",
     "archetypes": [
       "stand",
       "organizer",
@@ -107,12 +108,13 @@ window.SCS_CATEGORIES = [
     ],
     "price": [
       39.36,
-      39.36
+      1945.0
     ],
     "subs": [
+      "Production Equipment",
       "Curing & Storage"
     ],
     "image": "assets/img/scenes/business-1.svg",
-    "count": 1
+    "count": 4
   }
 ];

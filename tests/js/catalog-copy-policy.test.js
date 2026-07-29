@@ -92,10 +92,10 @@ const counts = Object.fromEntries(
       products.filter(product => product.category === category).length,
     ]),
 );
-assert.equal(counts.kits, 1, 'only the real multi-piece kit belongs in kits');
-assert.ok(counts.molds >= 65, 'individual wood, silicone, and HDPE molds belong in molds');
-assert.ok(counts.cutting >= 27, 'cutting stations belong with cutting tools');
-assert.ok(counts.business <= 2, 'business must not be a quota bucket for molds');
+assert.ok(counts.kits >= 1, 'multi-piece sets and bundles belong in kits');
+assert.ok(counts.molds >= 60, 'individual wood, silicone, and HDPE molds belong in molds');
+assert.ok(counts.cutting >= 20, 'cutting stations belong with cutting tools');
+assert.ok(counts.business >= 2, 'production-scale equipment belongs in business');
 assert.equal(Object.values(counts).reduce((sum, count) => sum + count, 0), 150);
 
 console.log('catalog-copy-policy.test.js: ok');

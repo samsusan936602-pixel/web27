@@ -92,14 +92,17 @@ CATEGORY_PATTERNS = (
     (
         "kits",
         r"\bkit\b|\bbundle\b|\bequipment pack\b|\btool set\b|"
-        r"\bdecorating set\b|\bcomplete tool set\b",
+        r"\bdecorating set\b|\bcomplete tool set\b|"
+        r"\bset\s*\(\d+\)\s*\+|\b\d+-in-\d+\b.*\bset\b|"
+        r"\b2-in-1\b.*\bset\b",
     ),
     (
         "business",
         r"\bcommercial production\b|\bproduction organization\b|"
         r"\bdrying tray\b|\bstacking tray\b|\bmarket display\b|"
         r"\borganizer\b|\bregulations book\b|\bdolly\b|\bstorage rack\b|"
-        r"\bfilling tray\b|\bwork bench\b|\bfloor scale\b|\btank scale\b",
+        r"\bfilling tray\b|\bwork bench\b|\bfloor scale\b|\btank scale\b|"
+        r"\bpot tipper\b|\bmighty mixer\b",
     ),
 )
 

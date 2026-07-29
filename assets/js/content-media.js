@@ -31,7 +31,7 @@ window.SCS_CONTENT_MEDIA = (function () {
       match: /4 inch stacking tray/i,
     },
     'from-hobby-to-llc': {
-      category: 'mixing',
+      category: 'business',
       match: /164 quart pot tipper/i,
     },
   };

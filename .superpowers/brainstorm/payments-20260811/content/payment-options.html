@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment mark directions</title>
+  <style>
+    :root { --ink:#2b2620; --cream:#f8f5ef; --footer:#29251f; --line:rgba(255,255,255,.14); --olive:#66784e; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:34px; font-family:Inter,Arial,sans-serif; color:var(--ink); background:var(--cream); }
+    h1 { margin:0 0 8px; font-family:Georgia,serif; font-size:31px; }
+    p { margin:0; line-height:1.5; color:#665e55; }
+    .choices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:28px; }
+    button { appearance:none; width:100%; border:1px solid #d7cfc3; padding:0; background:#fffdf8; text-align:left; cursor:pointer; overflow:hidden; }
+    button:hover, button:focus-visible { border-color:var(--olive); outline:3px solid rgba(102,120,78,.22); outline-offset:2px; }
+    .preview { min-height:182px; padding:24px; display:flex; align-items:flex-end; background:var(--footer); }
+    .payment-row { display:flex; align-items:center; gap:9px; padding:11px 13px; border:1px solid var(--line); border-radius:10px; background:rgba(255,255,255,.035); }
+    .compact { gap:7px; padding:9px 11px; border-radius:8px; background:transparent; border-color:transparent; }
+    .compact svg { height:24px; }
+    .quiet { display:grid; gap:10px; align-items:end; }
+    .quiet .secure { color:rgba(255,255,255,.68); font-size:10px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; }
+    .quiet .payment-row { padding:0; border:0; background:transparent; }
+    svg { display:block; width:auto; height:28px; }
+    .copy { padding:18px 20px 20px; }
+    .letter { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; margin-bottom:10px; border-radius:50%; color:white; background:var(--olive); font-size:12px; font-weight:800; }
+    h2 { margin:0 0 7px; font:700 20px Georgia,serif; }
+    @media (max-width:800px){ body{padding:20px}.choices{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <h1>Which payment treatment feels right?</h1>
+  <p>All retain the same accepted methods. The change is only hierarchy, spacing, and the amount of visual weight in the footer.</p>
+  <div class="choices">
+    <button data-choice="framed" onclick="toggleSelect(this)">
+      <div class="preview"><div class="payment-row"><svg viewBox="0 0 48 30" role="img" aria-label="Visa"><rect width="48" height="30" rx="4" fill="#1A1F71"/><text x="24" y="20" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" font-style="italic" fill="#fff">VISA</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Mastercard"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><circle cx="20" cy="15" r="8" fill="#EB001B"/><circle cx="29" cy="15" r="8" fill="#F79E1B" fill-opacity=".9"/></svg><svg viewBox="0 0 48 30" role="img" aria-label="American Express"><rect width="48" height="30" rx="4" fill="#2E77BC"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="8.5" font-weight="800" fill="#fff">AMEX</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="PayPal"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><text x="14" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#003087">Pay</text><text x="33" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#009CDE">Pal</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Apple Pay"><rect width="48" height="30" rx="4" fill="#000"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="700" fill="#fff">Apple Pay</text></svg></div></div>
+      <div class="copy"><span class="letter">A</span><h2>Framed trust strip</h2><p>One calm container turns six marks into a deliberate, premium group.</p></div>
+    </button>
+    <button data-choice="compact" onclick="toggleSelect(this)">
+      <div class="preview"><div class="payment-row compact"><svg viewBox="0 0 48 30" role="img" aria-label="Visa"><rect width="48" height="30" rx="4" fill="#1A1F71"/><text x="24" y="20" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" font-style="italic" fill="#fff">VISA</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Mastercard"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><circle cx="20" cy="15" r="8" fill="#EB001B"/><circle cx="29" cy="15" r="8" fill="#F79E1B" fill-opacity=".9"/></svg><svg viewBox="0 0 48 30" role="img" aria-label="American Express"><rect width="48" height="30" rx="4" fill="#2E77BC"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="8.5" font-weight="800" fill="#fff">AMEX</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="PayPal"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><text x="14" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#003087">Pay</text><text x="33" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#009CDE">Pal</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Apple Pay"><rect width="48" height="30" rx="4" fill="#000"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="700" fill="#fff">Apple Pay</text></svg></div></div>
+      <div class="copy"><span class="letter">B</span><h2>Compact baseline</h2><p>Smaller marks with a tighter rhythm: the least intrusive option.</p></div>
+    </button>
+    <button data-choice="assurance" onclick="toggleSelect(this)">
+      <div class="preview"><div class="quiet"><span class="secure">Secure checkout · protected payments</span><div class="payment-row compact"><svg viewBox="0 0 48 30" role="img" aria-label="Visa"><rect width="48" height="30" rx="4" fill="#1A1F71"/><text x="24" y="20" text-anchor="middle" font-family="Arial" font-size="11" font-weight="800" font-style="italic" fill="#fff">VISA</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Mastercard"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><circle cx="20" cy="15" r="8" fill="#EB001B"/><circle cx="29" cy="15" r="8" fill="#F79E1B" fill-opacity=".9"/></svg><svg viewBox="0 0 48 30" role="img" aria-label="American Express"><rect width="48" height="30" rx="4" fill="#2E77BC"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="8.5" font-weight="800" fill="#fff">AMEX</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="PayPal"><rect width="48" height="30" rx="4" fill="#F4F1EC"/><text x="14" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#003087">Pay</text><text x="33" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="800" font-style="italic" fill="#009CDE">Pal</text></svg><svg viewBox="0 0 48 30" role="img" aria-label="Apple Pay"><rect width="48" height="30" rx="4" fill="#000"/><text x="24" y="19" text-anchor="middle" font-family="Arial" font-size="9" font-weight="700" fill="#fff">Apple Pay</text></svg></div></div></div>
+      <div class="copy"><span class="letter">C</span><h2>Quiet reassurance</h2><p>Provides a small security cue without making the footer feel like a checkout.</p></div>
+    </button>
+  </div>
+</body>
+</html>

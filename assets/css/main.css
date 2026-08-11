@@ -2745,3 +2745,133 @@ textarea:focus-visible {
     padding: 20px;
   }
 }
+
+/* Homepage practical-guidance workbench collage */
+.home-learning-section {
+  padding-block: clamp(56px, 6vw, 88px);
+}
+
+.home-learning-section .section-head {
+  margin-bottom: clamp(24px, 3vw, 38px);
+}
+
+.home-learning-section .section-head .h-1 {
+  max-width: 15ch;
+  font-size: clamp(2.45rem, 4.3vw, 4.4rem);
+}
+
+.home-learning-section .learn-article-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: clamp(168px, 16vw, 236px);
+  gap: clamp(12px, 1.55vw, 22px);
+}
+
+.home-learning-section .article-card {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--beige);
+  border: 1px solid var(--line-soft);
+}
+
+.home-learning-section .article-card:nth-child(1) {
+  grid-column: span 5;
+  grid-row: span 2;
+}
+
+.home-learning-section .article-card:nth-child(2) {
+  grid-column: span 4;
+}
+
+.home-learning-section .article-card:nth-child(3) {
+  grid-column: span 3;
+}
+
+.home-learning-section .article-card:nth-child(4) {
+  grid-column: span 7;
+}
+
+.home-learning-section .article-card .thumb {
+  display: block;
+  height: 100%;
+  aspect-ratio: auto;
+  border: 0;
+}
+
+.home-learning-section .article-card .thumb img {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  object-fit: cover;
+}
+
+.home-learning-section .article-card .body {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  max-width: 34rem;
+  padding: 13px 15px;
+  background: rgba(255, 252, 246, 0.94);
+  border: 1px solid rgba(57, 50, 42, 0.1);
+}
+
+.home-learning-section .article-card .body p {
+  display: none;
+}
+
+.home-learning-section .article-card h3 {
+  margin: 6px 0 0;
+  font-size: clamp(1rem, 1.35vw, 1.32rem);
+  line-height: 1.14;
+}
+
+@media (max-width: 960px) {
+  .home-learning-section .learn-article-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(210px, 31vw, 290px);
+  }
+
+  .home-learning-section .article-card:nth-child(n) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .home-learning-section .article-card:nth-child(1),
+  .home-learning-section .article-card:nth-child(4) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-learning-section {
+    padding-block: 52px;
+  }
+
+  .home-learning-section .section-head {
+    margin-bottom: 24px;
+  }
+
+  .home-learning-section .section-head .h-1 {
+    max-width: 12ch;
+    font-size: clamp(2.2rem, 10vw, 3.1rem);
+  }
+
+  .home-learning-section .learn-article-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: minmax(230px, 58vw);
+  }
+
+  .home-learning-section .article-card:nth-child(n) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .home-learning-section .article-card .body {
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+    padding: 11px 13px;
+  }
+}

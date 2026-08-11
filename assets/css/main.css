@@ -201,9 +201,19 @@ li.has-mega:hover .mega, li.has-mega:focus-within .mega { opacity: 1; visibility
   border-top: 1px solid rgba(250,246,239,0.12); padding: 26px 0; display: flex; align-items: center;
   justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 0.84rem; position: relative;
 }
-.payment-icons { display: flex; gap: 10px; align-items: center; }
-.payment-icons svg { height: 26px; width: auto; opacity: 0.9; transition: opacity .2s, transform .2s; }
-.payment-icons svg:hover { opacity: 1; transform: translateY(-2px); }
+.payment-icons {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  padding: 11px 13px;
+  border: 1px solid rgba(250,246,239,0.16);
+  border-radius: 10px;
+  background: rgba(250,246,239,0.035);
+}
+.payment-icons svg { height: 24px; width: auto; opacity: 0.94; transition: opacity .2s ease; }
+.payment-icons svg:hover { opacity: 1; transform: none; }
 .footer-legal { display: flex; gap: 18px; flex-wrap: wrap; }
 .footer-legal a:hover { color: var(--cream); }
 
@@ -1788,11 +1798,6 @@ textarea:focus-visible {
 
 .footer-bottom {
   align-items: flex-start;
-}
-
-.payment-icons {
-  min-width: 0;
-  flex-wrap: wrap;
 }
 
 .reveal-l,

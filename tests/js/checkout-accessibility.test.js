@@ -11,15 +11,14 @@ const contactHtml = fs.readFileSync(path.join(root, 'contact.html'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'assets/css/main.css'), 'utf8');
 
 assert.equal((checkoutHtml.match(/<h1\b/gi) || []).length, 1);
-assert.match(checkoutHtml, /Demo checkout/i);
-assert.doesNotMatch(checkoutJs, /256-bit SSL/i);
-assert.doesNotMatch(checkoutJs, /!state\.address\.state && s === 'CO'/);
-assert.match(checkoutJs, /<option value="">Select a state<\/option>/);
-assert.match(checkoutJs, /aria-describedby="\$\{id\}-error"/);
-assert.match(checkoutJs, /aria-invalid/);
-assert.match(checkoutJs, /\.field\.invalid (?:input|select)/);
-assert.match(checkoutJs, /\.focus\(\)/);
-assert.match(checkoutJs, /Tax calculated after address/i);
+assert.doesNotMatch(checkoutHtml, /Demo checkout/i);
+assert.match(checkoutHtml, /https:\/\/js\.stripe\.com\/dahlia\/stripe\.js/);
+assert.match(checkoutJs, /createEmbeddedCheckoutPage/);
+assert.match(checkoutJs, /aria-live="polite"/);
+assert.match(checkoutJs, /role="alert"/);
+assert.doesNotMatch(checkoutJs, /ccnum|cccvc|ccexp|Place Order ·/i);
+assert.match(checkoutJs, /Calculated in secure checkout/i);
+assert.match(checkoutJs, /US shipping only/i);
 assert.doesNotMatch(cartJs, /Est\. tax \(CO\)/i);
 assert.doesNotMatch(cartJs, /Ships in 1–2 days/i);
 

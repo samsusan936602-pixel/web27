@@ -412,6 +412,30 @@ li.has-mega:hover .mega, li.has-mega:focus-within .mega { opacity: 1; visibility
 .order-ok { text-align: center; padding: clamp(40px, 7vw, 90px) 0; }
 .order-ok .check { width: 96px; height: 96px; border-radius: 50%; background: rgba(107,127,78,0.14); display: flex; align-items: center; justify-content: center; margin: 0 auto 28px; }
 .order-ok .check svg { width: 46px; height: 46px; color: var(--olive); }
+.checkout-live-cols { align-items: start; }
+.checkout-live-panel { min-width: 0; }
+.checkout-live-intro { margin-bottom: 20px; }
+.checkout-live-intro h2 { margin-bottom: 8px; }
+.checkout-live-intro p,
+.checkout-summary-note { color: var(--bark-soft); font-size: 0.88rem; line-height: 1.5; }
+#stripeEmbeddedCheckout { min-height: 560px; }
+.checkout-error { margin-bottom: 18px; padding: 13px 15px; border: 1px solid #d8a294; border-left: 4px solid #b4492f; border-radius: 8px; background: #fff8f5; color: #7f2f20; line-height: 1.45; }
+.checkout-summary-lines { max-height: 340px; overflow-y: auto; margin-bottom: 12px; }
+.checkout-summary-line { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line-soft); }
+.checkout-summary-line img { width: 52px; height: 52px; object-fit: cover; border-radius: 7px; background: var(--beige); }
+.checkout-summary-line b,
+.checkout-summary-line span,
+.checkout-summary-line small { display: block; }
+.checkout-summary-line b { font-size: 0.9rem; line-height: 1.25; }
+.checkout-summary-line span,
+.checkout-summary-line small { color: var(--bark-soft); font-size: 0.76rem; line-height: 1.4; }
+.checkout-summary-line strong { font-size: 0.86rem; text-align: right; }
+.checkout-success-panel { min-height: min(560px, 65vh); display: grid; place-items: center; }
+@media (max-width: 900px) {
+  .checkout-live-cols { grid-template-columns: 1fr; }
+  .checkout-summary { position: static; order: 2; }
+  #stripeEmbeddedCheckout { min-height: 480px; }
+}
 
 /* ---------- auth ---------- */
 .auth-wrap { min-height: 70vh; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }

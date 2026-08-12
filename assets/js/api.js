@@ -24,8 +24,6 @@ window.SCS_CONFIG = {
   BASE_URL: null, // e.g. 'https://api.soapcraftstudio.com/v1'
   FREE_SHIP_THRESHOLD: 75,
   SHIPPING_FLAT: 6.95,
-  TAX_RATE: 0.029, // Colorado state sales tax (placeholder estimate)
-  PROMOS: { MAKER10: 0.10, FIRSTBATCH: 0.15, STUDIO5: 0.05 },
 };
 
 window.SCS = (function () {
@@ -258,33 +256,20 @@ window.SCS = (function () {
       document.dispatchEvent(new CustomEvent('scs:cart'));
     },
     remove(lineId) { LS.write('cart', LS.read('cart', []).filter(l => l.lineId !== lineId)); document.dispatchEvent(new CustomEvent('scs:cart')); },
-    clear() { LS.write('cart', []); LS.write('promo', null); document.dispatchEvent(new CustomEvent('scs:cart')); },
-    promo() { return LS.read('promo', null); },
-    applyPromo(code) {
-      code = (code || '').trim().toUpperCase();
-      if (!SCS_CONFIG.PROMOS[code]) throw new Error('This code is not valid.');
-      LS.write('promo', { code, rate: SCS_CONFIG.PROMOS[code] });
-      return SCS_CONFIG.PROMOS[code];
-    },
-    clearPromo() { LS.write('promo', null); },
-    totals({ state = '' } = {}) {
+    clear() { LS.write('cart', []); LS.del('promo'); document.dispatchEvent(new CustomEvent('scs:cart')); },
+    totals() {
       const sub = LS.read('cart', []).reduce((s, l) => s + l.price * l.qty, 0);
-      const promo = LS.read('promo', null);
-      const discount = promo ? sub * promo.rate : 0;
-      const shipping = sub - discount >= SCS_CONFIG.FREE_SHIP_THRESHOLD || sub === 0 ? 0 : SCS_CONFIG.SHIPPING_FLAT;
-      const tax = state === 'CO'
-        ? Math.round((sub - discount) * SCS_CONFIG.TAX_RATE * 100) / 100
-        : 0;
+      const shipping = sub >= SCS_CONFIG.FREE_SHIP_THRESHOLD || sub === 0 ? 0 : SCS_CONFIG.SHIPPING_FLAT;
       return {
         sub,
-        discount,
+        discount: 0,
         shipping,
-        tax,
-        taxPending: !state,
-        taxEstimateAvailable: state === 'CO',
-        taxJurisdiction: state || null,
-        total: sub - discount + shipping + tax,
-        promo,
+        tax: 0,
+        taxPending: true,
+        taxEstimateAvailable: false,
+        taxJurisdiction: null,
+        total: sub + shipping,
+        promo: null,
       };
     },
   };

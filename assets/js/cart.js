@@ -20,7 +20,7 @@
       return;
     }
     const t = SCS.cart.totals();
-    const away = Math.max(0, SCS_CONFIG.FREE_SHIP_THRESHOLD - (t.sub - t.discount));
+    const away = Math.max(0, SCS_CONFIG.FREE_SHIP_THRESHOLD - t.sub);
     root.innerHTML = `
       <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start" class="cart-cols">
         <div>
@@ -43,20 +43,15 @@
         </div>
         <aside class="summary-card">
           <h3 class="h-3">Order Summary</h3>
-          <div class="promo-row">
-            <input id="promoInput" placeholder="Promo code (try MAKER10)" value="${t.promo ? t.promo.code : ''}">
-            <button class="btn btn-outline btn-sm" id="promoBtn">Apply</button>
-          </div>
           <div class="sum-row"><span>Subtotal</span><span>${SCS.money(t.sub)}</span></div>
-          ${t.discount ? `<div class="sum-row" style="color:var(--olive)"><span>Discount (${t.promo.code})</span><span>−${SCS.money(t.discount)}</span></div>` : ''}
           <div class="sum-row"><span>Shipping</span><span>${t.shipping === 0 ? 'FREE' : SCS.money(t.shipping)}</span></div>
-          <div class="sum-row"><span>Tax calculated at checkout</span><span>—</span></div>
-          <div class="sum-row total"><span>Total</span><span>${SCS.money(t.total)}</span></div>
+          <div class="sum-row"><span>Tax</span><span>Calculated in secure checkout</span></div>
+          <div class="sum-row total"><span>Before tax</span><span>${SCS.money(t.total)}</span></div>
           <a class="btn btn-primary btn-block btn-lg" href="checkout.html" style="margin-top:18px">Proceed to Checkout <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <div class="trust-row">
-            <span>Demo checkout — no charge</span>
+            <span>Secure payment by Stripe</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Processing time shown per item</span>
-            <span>7-day returns</span>
+            <span>US shipping only</span>
           </div>
           <div class="payment-icons" style="justify-content:center;margin-top:14px">${SCS_PAY.visa}${SCS_PAY.mc}${SCS_PAY.amex}${SCS_PAY.paypal}${SCS_PAY.applepay}</div>
         </aside>
@@ -66,12 +61,6 @@
     root.querySelectorAll('[data-inc]').forEach(b => b.onclick = () => { const l = SCS.cart.lines().find(x => x.lineId === b.dataset.inc); SCS.cart.update(b.dataset.inc, l.qty + 1); render(); });
     root.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => { const l = SCS.cart.lines().find(x => x.lineId === b.dataset.dec); SCS.cart.update(b.dataset.dec, l.qty - 1); render(); });
     root.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { SCS.cart.remove(b.dataset.rm); SCS.toast('Removed from cart'); render(); });
-    document.getElementById('promoBtn').onclick = () => {
-      const v = document.getElementById('promoInput').value;
-      if (!v.trim()) { SCS.cart.clearPromo(); render(); return; }
-      try { SCS.cart.applyPromo(v); SCS.toast('Promo applied'); } catch (e) { SCS.toast(e.message, false); }
-      render();
-    };
   }
   render();
 })();

@@ -99,8 +99,9 @@ assert.equal(
 assert.equal(SCS.cart.totals().sub, 30);
 assert.equal(SCS.cart.totals().tax, 0);
 assert.equal(SCS.cart.totals().taxPending, true);
-assert.equal(SCS.cart.totals({ state: 'CO' }).tax, 0.87);
-assert.equal(SCS.cart.totals({ state: 'CO' }).taxPending, false);
+assert.equal(SCS.cart.totals({ state: 'CO' }).tax, 0);
+assert.equal(SCS.cart.totals({ state: 'CO' }).taxPending, true);
+assert.equal(SCS.cart.totals().discount, 0);
 
 SCS.cart.add(1, 'Large', 1);
 [line] = SCS.cart.lines();

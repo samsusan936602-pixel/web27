@@ -1,0 +1,24 @@
+[Unit]
+Description=Nel Gunnar Stripe Checkout API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nelgunnar-checkout
+Group=nelgunnar-checkout
+WorkingDirectory=/opt/nelgunnar-checkout-api
+EnvironmentFile=/etc/nelgunnar/checkout-api.env
+ExecStart=/usr/bin/node src/server.js
+Restart=on-failure
+RestartSec=3
+StateDirectory=nelgunnar-checkout
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/nelgunnar-checkout
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

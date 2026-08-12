@@ -62,7 +62,7 @@ export function readConfig(env = process.env) {
     allowedCountries: Object.freeze(['US']),
     maxLineItems: 20,
     maxQuantity: 99,
-    cataloguePath: path.resolve(sourceDirectory, '..', '..', '..', 'data', 'products.js'),
+    cataloguePath: path.resolve(env.CATALOGUE_PATH || path.resolve(sourceDirectory, '..', '..', '..', 'data', 'products.js')),
     databasePath: path.resolve(databasePath),
     stripePublishableKey: values.STRIPE_PUBLISHABLE_KEY,
     stripeSecretKey: values.STRIPE_SECRET_KEY,

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import path from 'node:path';
 import test from 'node:test';
 
 import { readConfig } from '../src/env.js';
@@ -34,4 +35,13 @@ test('uses immutable USD and United States checkout rules', () => {
   assert.equal(config.maxLineItems, 20);
   assert.equal(config.maxQuantity, 99);
   assert.equal(config.stripePublishableKey, required.STRIPE_PUBLISHABLE_KEY);
+});
+
+test('uses an explicitly configured immutable catalogue path for deployed static sites', () => {
+  const config = readConfig({
+    ...required,
+    PUBLIC_ORIGIN: 'https://nelgunnar.com',
+    CATALOGUE_PATH: '/var/www/nelgunnar/data/products.js',
+  });
+  assert.equal(config.cataloguePath, path.resolve('/var/www/nelgunnar/data/products.js'));
 });

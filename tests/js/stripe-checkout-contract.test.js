@@ -9,6 +9,7 @@ const successHtml = fs.readFileSync(path.join(root, 'checkout-success.html'), 'u
 const successJs = fs.readFileSync(path.join(root, 'assets', 'js', 'checkout-success.js'), 'utf8');
 
 assert.match(checkoutHtml, /https:\/\/js\.stripe\.com\/dahlia\/stripe\.js/);
+assert.match(checkoutHtml, /assets\/js\/checkout\.js\?v=20260812-stripe-checkout-2/);
 assert.match(checkoutJs, /createEmbeddedCheckoutPage/);
 assert.match(checkoutJs, /id="stripeEmbeddedCheckout" aria-live="polite"><\/div>/);
 assert.match(checkoutJs, /\/api\/stripe\/checkout-session/);

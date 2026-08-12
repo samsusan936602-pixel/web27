@@ -20,6 +20,7 @@ for (const route of ['/api/stripe/checkout-session', '/api/stripe/session-status
 assert.match(proxy, /proxy_pass http:\/\/127\.0\.0\.1:4242/);
 assert.match(proxy, /https:\/\/js\.stripe\.com/);
 assert.match(proxy, /https:\/\/checkout\.stripe\.com/);
+assert.match(proxy, /frame-src https:\/\/js\.stripe\.com https:\/\/checkout\.stripe\.com/);
 assert.match(proxy, /https:\/\/fonts\.googleapis\.com/);
 assert.match(proxy, /https:\/\/fonts\.gstatic\.com/);
 

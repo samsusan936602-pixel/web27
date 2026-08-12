@@ -83,6 +83,7 @@
 
       const checkout = await stripe.createEmbeddedCheckoutPage({ fetchClientSecret });
       checkout.mount('#stripeEmbeddedCheckout');
+      root.querySelector('#stripeCheckoutLoading')?.remove();
     } catch (error) {
       renderError(error?.message || 'Checkout could not start. Please try again.');
     }
@@ -99,7 +100,8 @@
             <p>Stripe securely collects your email, US delivery address, shipping choice, tax, and payment details.</p>
           </div>
           <div id="stripeCheckoutError" class="checkout-error" role="alert" hidden></div>
-          <div id="stripeEmbeddedCheckout" aria-live="polite"><div class="veil-loading"><div class="spinner"></div></div></div>
+          <div id="stripeCheckoutLoading" class="veil-loading"><div class="spinner"></div></div>
+          <div id="stripeEmbeddedCheckout" aria-live="polite"></div>
         </section>
         ${summary(lines)}
       </div>`;

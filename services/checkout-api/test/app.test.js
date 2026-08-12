@@ -93,6 +93,7 @@ test('creates an embedded USD session from IDs only', async () => {
   });
   assert.equal(created[0].ui_mode, 'embedded_page');
   assert.equal(created[0].automatic_tax.enabled, true);
+  assert.deepEqual(created[0].adaptive_pricing, { enabled: false });
   assert.deepEqual(created[0].shipping_address_collection.allowed_countries, ['US']);
   assert.equal(created[0].line_items[0].price_data.unit_amount, 4950);
   store.close();

@@ -141,6 +141,7 @@ export function createApp({ config, catalogue, store, stripe, mailer, notificati
         billing_address_collection: 'required',
         shipping_address_collection: { allowed_countries: config.allowedCountries },
         automatic_tax: { enabled: true },
+        adaptive_pricing: { enabled: false },
         line_items: cart.lineItems,
         shipping_options: cart.shippingOptions,
         return_url: `${config.publicOrigin}/checkout-success.html?session_id={CHECKOUT_SESSION_ID}`,

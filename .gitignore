@@ -1,1 +1,14 @@
 node_modules/
+
+# Local tooling state and generated artifacts
+.playwright-cli/
+.superpowers/
+.workbench/
+.workbuddy/
+.pytest_cache/
+scraper/__pycache__/
+scraper/tests/__pycache__/
+scraper/out/backup/
+scraper/out/staged-images/
+output/playwright/
+gcm-diagnose.log

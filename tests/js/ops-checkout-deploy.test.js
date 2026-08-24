@@ -9,7 +9,7 @@ const proxy = fs.readFileSync(path.join(root, 'ops', 'nginx', 'nelgunnar-checkou
 
 assert.match(unit, /User=nelgunnar-checkout/);
 assert.match(unit, /EnvironmentFile=\/etc\/nelgunnar\/checkout-api\.env/);
-assert.match(unit, /WorkingDirectory=\/opt\/checkout-api/);
+assert.match(unit, /WorkingDirectory=\/opt\/nelgunnar-checkout-api/);
 assert.match(unit, /StateDirectory=nelgunnar-checkout/);
 assert.match(unit, /ProtectSystem=strict/);
 assert.match(unit, /ReadWritePaths=\/var\/lib\/nelgunnar-checkout/);

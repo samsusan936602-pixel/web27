@@ -30,3 +30,5 @@ for item in m['archived_files']:
 Runtime credentials and live server databases are outside this source backup.
 Install dependencies with npm ci (also in services/checkout-api) and the
 scraper requirements as needed. See ops/README-checkout-deploy.md for deployment.
+
+Exact local line endings can be restored by extracting working-tree-overrides.zip at the repository root after restoring other artifacts. The manifest includes hashes for canonical Git files and these local overrides.
